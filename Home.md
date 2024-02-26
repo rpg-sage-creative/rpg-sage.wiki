@@ -2,7 +2,7 @@
 @todo Replace the guides at https://rpgsage.io with Wiki documents
 
 ## Important Links
-[RPG Sage Invite](https://discord.com/api/oauth2/authorize?client_id=644942473315090434&permissions=535529122897&scope=bot%20applications.commands)
+[Invite RPG Sage](https://github.com/rpg-sage-creative/rpg-sage/wiki/Invite)
 <br>[RPG Sage Patreon](https://www.patreon.com/rpgsage)
 <br>[RPG Sage Discord](https://discord.com/invite/pfAcUMN)
 <br>[RPG Sage BSky](https://bsky.app/profile/rpgsage.io)
