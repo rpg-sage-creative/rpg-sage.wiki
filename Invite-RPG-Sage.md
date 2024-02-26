@@ -4,44 +4,44 @@ To invite RPG Sage to your Discord Server, [click here](https://discord.com/api/
 
 ![Approve Access Example](https://rpgsage.io/images/docs/invite-permission-list.jpg)
 
-### Manage Roles
+**Manage Roles**
 > A future Sage feature will create/manage roles for games. *(in development)*
 
-### Manage Channels
+**Manage Channels**
 > A future Sage feature will create/manage channels for games. *(in development)*
 
-### Create Invite
+**Create Invite**
 > A future Sage feature will create invites for games posted as looking for players. *(not yet in development)*
 
-### Manage Emojis and Stickers
+**Manage Emojis and Stickers**
 > A future Sage feature may allow custom emojis for games. *(not yet in development)*
 
-### Manage Webhooks
+**Manage Webhooks**
 > This is how Sage posts dialog as characters instead of their players.
 
-### Read Messages
+**Read Messages**
 > Sage needs to be able to read messages to parse commands.
 
-### Send Messages
+**Send Messages**
 > Sage needs to be able to send messages to respond to commands.
 
-### Manage Messages
+**Manage Messages**
 > Sage needs to be able to manage messages to function (such as edit, pin, or delete messages).
 
-### Embed Links
+**Embed Links**
 > Sage needs to be able to embed links to link game material to their source (such as Archives of Nethys).
 
-### Attach Files
+**Attach Files**
 > Sage's import command can attach a .txt of your character formatted in markdown.
 
-### Read Message History
+**Read Message History**
 > Sage needs to be able to search messages to function. A future Sage feature may allow for more enhanced game/dialog specific search. *(not yet in development)*
 
-### Add Reactions
+**Add Reactions**
 > Sage needs to be able to add reactions to inform and interact with users.
 
-### Use External Emojis
+**Use External Emojis**
 > Sage needs access to the default emoji set on RPG Sage's Discord server.
 
-### Use Application Commands
+**Use Application Commands**
 > We are working towards moving most of the commands from posting as a message to Slash Commands!
