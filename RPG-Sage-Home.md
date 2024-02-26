@@ -1,5 +1,5 @@
-# RPG Sage
-@todo Replace the guides at https://rpgsage.io with Wiki documents
+# Initial @TODO List
+*(Replace the guides at https://rpgsage.io with Wiki documents)*
 
 1. [Invite RPG Sage](https://github.com/rpg-sage-creative/rpg-sage/wiki/Invite-RPG-Sage)
 2. Feature Guide
