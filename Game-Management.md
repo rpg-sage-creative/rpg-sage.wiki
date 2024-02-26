@@ -5,7 +5,7 @@ Archive the active Game in the current channel
 > `sage! game archive`
 
 Create a new Game
-> `sage! game create optionKey="optionValue"`
+> `sage! game create name="Dragon Saga: Questbound!" optionKey="optionValue"`
 
 View Game details for the Game in the current channel
 > `sage! game details`
