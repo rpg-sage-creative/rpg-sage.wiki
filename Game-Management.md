@@ -15,7 +15,8 @@ Modify Game options for the Game in the current channel
 
 ***
 
-### Game Options *(multiple options can be set at the same time)*
+### Game Options
+*(multiple options can be set at the same time)*
 
 `name=""`
 <br>This sets the name of the Game.
