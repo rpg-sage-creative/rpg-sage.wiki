@@ -1,8 +1,6 @@
-# Invite RPG Sage
-
 To invite RPG Sage to your Discord Server, [click here](https://discord.com/api/oauth2/authorize?client_id=644942473315090434&permissions=535529122897&scope=bot%20applications.commands).
 
-## Approve Access
+**Approve Access**
 
 ![Approve Access Example](https://rpgsage.io/images/docs/invite-permission-list.jpg)
 
