@@ -4,19 +4,19 @@ To invite RPG Sage to your Discord Server, [click here](https://discord.com/api/
 
 ## Approve Access
 
-<img src="https://rpgsage.io/images/docs/invite-permission-list.jpg" style="float:right;"/>
+![Approve Access Example](https://rpgsage.io/images/docs/invite-permission-list.jpg)
 
 ### Manage Roles
-> A future Sage feature will create/manage roles for games. in development
+> A future Sage feature will create/manage roles for games. *(in development)*
 
 ### Manage Channels
-> A future Sage feature will create/manage channels for games. in development
+> A future Sage feature will create/manage channels for games. *(in development)*
 
 ### Create Invite
-> A future Sage feature will create invites for games posted as looking for players. not yet in development
+> A future Sage feature will create invites for games posted as looking for players. *(not yet in development)*
 
 ### Manage Emojis and Stickers
-> A future Sage feature may allow custom emojis for games. not yet in development
+> A future Sage feature may allow custom emojis for games. *(not yet in development)*
 
 ### Manage Webhooks
 > This is how Sage posts dialog as characters instead of their players.
@@ -37,7 +37,7 @@ To invite RPG Sage to your Discord Server, [click here](https://discord.com/api/
 > Sage's import command can attach a .txt of your character formatted in markdown.
 
 ### Read Message History
-> Sage needs to be able to search messages to function. A future Sage feature may allow for more enhanced game/dialog specific search. (not yet in development)
+> Sage needs to be able to search messages to function. A future Sage feature may allow for more enhanced game/dialog specific search. *(not yet in development)*
 
 ### Add Reactions
 > Sage needs to be able to add reactions to inform and interact with users.
@@ -46,4 +46,4 @@ To invite RPG Sage to your Discord Server, [click here](https://discord.com/api/
 > Sage needs access to the default emoji set on RPG Sage's Discord server.
 
 ### Use Application Commands
-> I am currently moving most of the commands from posting as a message to Slash Commands!
+> We are working towards moving most of the commands from posting as a message to Slash Commands!
