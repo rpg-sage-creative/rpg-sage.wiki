@@ -3,10 +3,10 @@
 
 ## Important Links
 [RPG Sage Invite](https://discord.com/api/oauth2/authorize?client_id=644942473315090434&permissions=535529122897&scope=bot%20applications.commands)
-[RPG Sage Patreon](https://www.patreon.com/rpgsage)
-[RPG Sage Discord](https://discord.com/invite/pfAcUMN)
-[RPG Sage BSky](https://bsky.app/profile/rpgsage.io)
-[RPG Sage Twitter](https://twitter.com/rpgsage_official)
+<br>[RPG Sage Patreon](https://www.patreon.com/rpgsage)
+<br>[RPG Sage Discord](https://discord.com/invite/pfAcUMN)
+<br>[RPG Sage BSky](https://bsky.app/profile/rpgsage.io)
+<br>[RPG Sage Twitter](https://twitter.com/rpgsage_official)
 
 1. Feature Guide
 > Overview of all the features
