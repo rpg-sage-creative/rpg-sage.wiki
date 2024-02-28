@@ -1,4 +1,5 @@
-# Important Links
+**Important Links**
+
 [RPG Sage Patreon](https://www.patreon.com/rpgsage)
 
 [RPG Sage Discord](https://discord.com/invite/pfAcUMN)
