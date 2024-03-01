@@ -111,6 +111,9 @@ Weapon Proficiency Modifiers
 <br> Unarmed
 
 ## Other Character Sheet Info Available in Dice
+`name`
+> The name of the character. *(For all you macro junkies out there.)*
+
 `activeExploration`
 > The exploration mode, as set by the character sheet dropdown.
 
