@@ -1,9 +1,6 @@
 ### Game Commands
 These commands let a Server Owner, "SageAdmin", or "Game Admin" manage games.
 
-Archive the active Game in the current channel
-> `sage! game archive`
-
 Create a new Game
 > `sage! game create name="Dragon Saga: Questbound!" optionKey="optionValue"`
 
@@ -12,6 +9,9 @@ View Game details for the Game in the current channel
 
 Modify Game options for the Game in the current channel
 > `sage! game set optionKey="optionValue"`
+
+Archive the active Game in the current channel
+> `sage! game archive`
 
 ***
 
