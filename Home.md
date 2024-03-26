@@ -1,6 +1,11 @@
 # Initial @TODO List
-*(Replace the guides at https://rpgsage.io with Wiki documents)*
+1. Replace the guides at https://rpgsage.io with Wiki documents
+2. Update wiki to represent current commands
+3. Reformat to work better as a wiki *(vs previous docs page)*
+4. Work with community to find better layout and wording for the wiki
+ - It needs to be easier to understand for the majority of users
 
+# Proposed Outline for New Home Page
 1. [Invite RPG Sage](https://github.com/rpg-sage-creative/rpg-sage/wiki/Invite-RPG-Sage)
 2. Feature Guide
 > Overview of all the features
