@@ -1,22 +1,45 @@
-By default, Sage commands that start with ! or ? require a prefix.
+## What is a Command Prefix?
+By default, RPG Sage commands that use `!` or `?` require a prefix.
 > `sage! help`
 <br>`sage! user details`
 
 When the prefix is unset, commands look like:
 > `! help`
 
+<br>
+
+## How to Change the Command Prefix
+
+These commands let a Server Owner or "SageAdmin" manage RPG Sage command prefixes.
+
 ***
 
-These commands let a Server Owner or "SageAdmin" manage Sage command prefixes.
+<br>
 
-Get the current Sage Prefix for the server.
-> `sage!! prefix get`
+```
+sage! prefix unset
+```
 
-Set the Sage Prefix for the server.
-> `sage!! prefix set NEW_PREFIX`
+This command makes the `sage` prefix optional for the server. This means you no longer need to add `sage` before a command that use `!` or `?`, as seen above under "What is a Command Prefix?". RPG Sage will still respond to commands with the `sage` prefix even when it isn't required.
 
-Synchronizes the Sage Prefix with the bot's default.
-> `sage!! prefix sync`
+***
 
-Unsets the Sage Prefix for the server.
-> `sage!! prefix unset`
+<br>
+
+```
+sage! prefix get
+```
+
+This command responds with the current RPG Sage Prefix for the server.
+This will tell you if the `sage` prefix is required or if you have made it optional with the `unset` command above.
+
+***
+
+<br>
+
+```
+sage! prefix sync
+```
+
+This command undoes the `unset` command above, making the `sage` prefix required for the server.
+
