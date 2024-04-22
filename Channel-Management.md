@@ -1,18 +1,29 @@
 ### Channel Commands
+
 These commands let a Server Owner or "SageAdmin" manage channels.
 These commands also let a "GameAdmin" or GameMaster manage game channels.
 
 Add a channel to a Game
-> `sage! channel add #ChannelReference optionKey="optionValue"`
+```
+sage! channel add #ChannelReference optionKey="optionValue"
+```
 
 View Channel details for the current channel
-> `sage! channel details`
+```
+sage! channel details
+```
 
 Remove a channel from a Game
-> `sage! channel remove #ChannelReference`
+```
+sage! channel remove #ChannelReference
+```
 
 Modify Channel options for the current channel
-> `sage! channel set optionKey="optionValue"`
+```
+sage! channel set optionKey="optionValue"
+```
+
+<br>
 
 ***
 
@@ -64,11 +75,12 @@ Modify Channel options for the current channel
 - `VTM5E` Vampire: The Masquerade (5e)
 - `NONE` *(default)*
 
-`type="ic|ooc|gm|unset"`
+`type="ic|ooc|misc|gm|unset"`
 <br>This determines how Sage handles certain features, such as Dialog and Dice.
 - `IC` denotes an In Character channel, thus only Dialog and Dice are allowed for GMs and Players. 
 - `OOC` denotes an Out of Character channel, thus all Sage commands are allowed for GMs and Players. 
 - `MISC` denotes an Miscellaneous channel, thus all Sage commands are allowed for GMs and Players. 
 - `GM` denotes an Game Master channel, thus all Sage commands are allowed for only GMs. 
 - `UNSET` tells Sage that this isn't a specific channel type, allowing you to customize the options. 
-<br>*Note: A GM only channel is where secret dice rolls are sent!*
+
+*Note: A GM only channel is where secret dice rolls are sent!*
