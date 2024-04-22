@@ -18,19 +18,19 @@ If this is your first time using RPG Sage, you should ...
 
 *say anything here, or just let them read all about it in the linked page?*
 
-[Invite RPG Sage](Invite-RPG-Sage.md)
+[Invite RPG Sage](./Invite-RPG-Sage.md)
 
 ### Command Prefix
 
 If you want the command prefix to be optional, see how to do it here.
 
-[Command Prefix](Command-Prefix.md)
+[Command Prefix](./Command-Prefix.md)
 
 ### Configure Sage Admins
 
 If you want to delegate RPG Sage admin tasks, see how to do it here.
 
-[Admin Tiers](Sage-Admin-Tiers.md)
+[Admin Tiers](./Sage-Admin-Tiers.md)
 
 <br>
 
@@ -56,33 +56,33 @@ Create demos and link them here.
 
 ## Commands
 
-[Command List](Command-List.md)
+[Command List](./Command-List.md)
 
-[Pathfinder / Starfinder Commands](Pathfinder-Starfinder.md)
+[Pathfinder / Starfinder Commands](./Pathfinder-Starfinder.md)
 
 <br>
 
 ## Games
 
-[Game Management](Game-Management.md)
+[Game Management](./Game-Management.md)
 
-[Channel Management](Channel-Management.md)
+[Channel Management](./Channel-Management.md)
 
-[User Management](Game-Users.md)
+[User Management](./Game-Users.md)
 
 <br>
 
 ## Characters
 
-[Character Management (Basics)](Char-Mgmt-Basics.md)
+[Character Management (Basics)](./Char-Mgmt-Basics.md)
 
-[Character Management (PC)](Char-Mgmt-PC.md)
+[Character Management (PC)](./Char-Mgmt-PC.md)
 
 ### Character Stats
 
-[Manual Stats](Manual-Stats.md)
+[Manual Stats](./Manual-Stats.md)
 
-[Pathbuilder Stats](Pathbuilder-Stats.md)
+[Pathbuilder Stats](./Pathbuilder-Stats.md)
 
-[Using Stats in Dice Rolls](Using-Stats-in-Dice-Rolls.md)
+[Using Stats in Dice Rolls](./Using-Stats-in-Dice-Rolls.md)
 

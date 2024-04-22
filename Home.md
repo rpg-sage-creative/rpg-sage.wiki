@@ -2,7 +2,7 @@
 
 1. Replace the guides at https://rpgsage.io with links the the Wiki documents here.
 
-2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from Old Docs](Missing-From-Old-Docs.md) page.
+2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from Old Docs](./Missing-From-Old-Docs.md) page.
 
 3. Reformat to work better as a wiki *(vs previous docs page)*
 
@@ -12,4 +12,4 @@
 
 # Proposed Outline for New Home Page
 
-The Latest Home Page can be found [here](Home-2.0.md)
+The Latest Home Page can be found [here](./Home-2.0.md)
