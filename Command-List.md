@@ -114,7 +114,7 @@ If this value is set to `true` then the imported character will be attached as a
 
 # Importing a Map
 
-RPG Sage has the ability to render maps and allow GMs and Players to move tokens on that map. The images must be publicly available on the internet via url (http/https). You can build a map at https://rpgsage.io/maps and export the file needed to import your map. By posting that file as an attachment, RPG Sage will attempt to import and render your map.
+RPG Sage has the ability to render maps and allow GMs and Players to move tokens on that map. The images must be publicly available on the internet via url (http/https). You can build a map at https://rpgsage.io/maps/ and export the file needed to import your map. By posting that file as an attachment, RPG Sage will attempt to import and render your map.
 
 ## Selecting / Moving Tokens
 
