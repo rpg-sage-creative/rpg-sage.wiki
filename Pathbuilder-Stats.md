@@ -6,31 +6,75 @@ When using a linked Pathbuilder import, you can get a bunch of info. Some of it 
 
 When using most stats, such as Perception, lores, saving throws, and skills ... referencing the name will return the total modifier (which should include level, proficiency, and stat mods). If you want other info, you can use the following prefixes: `dc`, `mod`, `prof`, `proficiency`
 
-`dc` (adds 10 to the modifier)
-> example for a character with +12 Reflex
-<br> `[1d20 dc {char::dc.reflex}]`
-<br> becomes
-<br> `[1d20 dc 22]`
+<br>
 
-`mod` (basic modifier to a roll for skills, lores, and saving throws)
-> example for a character with +7 Medicine
-<br> `[1d20 + {char::mod.medicine}]`
-<br> same as 
-<br> `[1d20 + {char::medicine}]`
-<br> becomes
-<br> `[1d20 + 7]`
+### `dc`
+***
 
-`prof` (uses only the proficiency modifier)
-> example for a character trained in Medicine
-<br> `[1d20 + {char::prof.medicine}]`
-<br> becomes
-<br> `[1d20 + 2]`
+*(adds 10 to the modifier)*
 
-`proficiency` (returns the string value of the proficiency for descriptions)
-> example for a level 3 character trained in Medicine (+3 Wis)
-<br> `[1d20 + {char::medicine} Medicine ({char::proficiency.medicine})]`
-<br> becomes
-<br> `[1d20 + 8 Medicine (Trained)]`
+Example: for a character with +12 Reflex
+```
+[1d20 dc {char::dc.reflex}]
+```
+... becomes ...
+```
+[1d20 dc 22]
+```
+
+<br>
+
+### `mod`
+***
+
+*(basic modifier to a roll for skills, lores, and saving throws)*
+
+Example: for a character with +7 Medicine
+```
+[1d20 + {char::mod.medicine}]
+```
+... same as ...
+```
+[1d20 + {char::medicine}]
+```
+... becomes ...
+```
+[1d20 + 7]
+```
+
+<br>
+
+### `prof`
+***
+
+*(uses only the proficiency modifier)*
+
+Example: for a character trained in Medicine
+```
+[1d20 + {char::prof.medicine}]
+```
+... becomes ...
+```
+[1d20 + 2]
+```
+
+<br>
+
+### `proficiency`
+***
+
+*(returns the string value of the proficiency for descriptions)*
+
+Example: for a level 3 character trained in Medicine (+3 Wis)
+```
+[1d20 + {char::medicine} Medicine ({char::proficiency.medicine})]
+```
+... becomes ...
+```
+[1d20 + 8 Medicine (Trained)]
+```
+
+<br>
 
 ## Saving Throws
 
@@ -44,6 +88,8 @@ Reflex
 
 Will
 - `will`
+
+<br>
 
 ## Ability Scores
 
@@ -150,10 +196,10 @@ Armor Proficiency Modifiers
 - `unarmored`
 
 Weapon Proficiency Modifiers
-- Advanced
-- Martial
-- Simple
-- Unarmed
+- `advanced`
+- `martial`
+- `simple`
+- `unarmed`
 
 ## Other Character Sheet Info Available in Dice
 
