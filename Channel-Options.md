@@ -6,6 +6,7 @@ These options are set when configuring a Channel, using the format `option="valu
 
 ### `crit=""` *(DnD5e and PF2e only)*
 ***
+
 This sets how Critical Hit damage is calculated.
 
 Valid `crit` values:
@@ -24,6 +25,7 @@ sage! channel update crit="unset"
 
 ### `dialogType=""`
 ***
+
 This determines how RPG Sage's dialog posts are handled.
 
 Valid `dialogType` values:
@@ -41,6 +43,7 @@ sage! channel update dialogtype="unset"
 
 ### `diceOutput=""`
 ***
+
 This determines how compact or verbose the dice results are displayed.
 
 Valid `diceOutput` values:
@@ -61,6 +64,7 @@ sage! channel update diceoutput="unset"
 
 ### `dicePost=""`
 ***
+
 This determines how RPG Sage posts dice results.
 
 Valid `dicePost` valus:
@@ -78,6 +82,7 @@ sage! channel update dicepost="unset"
 
 ### `diceSecret=""`
 ***
+
 This determines how RPG Sage reacts to dice with the word "secret" in them.
 
 Valid `diceSecret` values:
@@ -97,6 +102,7 @@ sage! channel update dicesecret="unset"
 
 ### `gameType=""` *(Non-Game Channels only)*
 ***
+
 This is the Game System, which determines how RPG Sage handles certain features, such as Dice and Search.
 
 Valid `gameType` values:
@@ -120,6 +126,7 @@ sage! channel update gametype="pf2e"
 
 ### `type=""`
 ***
+
 This sets the type of channel, which determines how RPG Sage handles certain features, such as Dialog and Dice.
 
 Valid `type` values:

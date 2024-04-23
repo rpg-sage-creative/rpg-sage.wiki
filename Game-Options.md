@@ -6,6 +6,7 @@ These options are set when configuring a game, using the format `option="value"`
 
 ### `name=""`
 ***
+
 This sets the name of the Game.
 
 Examples:
@@ -18,6 +19,7 @@ sage! game update name="Questbound"
 
 ### `crit=""` *(DnD5e and PF2e only)*
 ***
+
 This sets how Critical Hit damage is calculated.
 
 Valid `crit` values:
@@ -36,6 +38,7 @@ sage! game update crit="unset"
 
 ### `dialogType=""`
 ***
+
 This determines how RPG Sage's dialog posts are handled.
 
 Valid `dialogType` values:
@@ -53,6 +56,7 @@ sage! game update dialogtype="unset"
 
 ### `diceOutput=""`
 ***
+
 This determines how compact or verbose the dice results are displayed.
 
 Valid `diceOutput` values:
@@ -73,6 +77,7 @@ sage! game update diceoutput="unset"
 
 ### `dicePost=""`
 ***
+
 This determines how RPG Sage posts dice results.
 
 Valid `dicePost` valus:
@@ -90,6 +95,7 @@ sage! game update dicepost="unset"
 
 ### `diceSecret=""`
 ***
+
 This determines how RPG Sage reacts to dice with the word "secret" in them.
 
 Valid `diceSecret` values:
@@ -109,6 +115,7 @@ sage! game update dicesecret="unset"
 
 ### `type=""`
 ***
+
 This is the Game System, which determines how RPG Sage handles certain features, such as Dice and Search.
 
 Valid `type` values:

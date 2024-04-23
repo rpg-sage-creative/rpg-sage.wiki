@@ -6,6 +6,7 @@ These options are set when configuring a Character, using the format `option="va
 
 ### `alias=""`
 ***
+
 This value is a short name used for accessing the character without needing to type their entire name.
 An alias is often a nickname, or sometimes just a short code.
 Whatever you use for the alias, it can only contain letters and numbers.
@@ -20,6 +21,7 @@ sage! npc update name="Super Awesome Powerful Wizard" alias="sapw"
 
 ### `avatar=""`
 ***
+
 This value is the url for the image on the right side of Dialog when using an embeds to display Dialog.
 
 Example:
@@ -31,6 +33,7 @@ sage! pc create name="Mal" avatar="https://img.rpgsage.io/253330271678627841/cha
 
 ### `charName=""`
 ***
+
 This is used to link the Companion or Minion to a parent Character.
 The name must be for a Character accessible by the User.
 
@@ -44,6 +47,7 @@ sage! minion create name="Sluggo" charName="Gobbo the Goblin"
 
 ### `color=""`
 ***
+
 This value sets the color on the left side of the embed when Character Dialog is displayed using an Embed.
 Valid colors use the hexidecimal formats `0xAA00FF` or `#AA00FF`.
 
@@ -57,6 +61,7 @@ sage! companion create charName="Bob the Fighter" name="Squire Stan" color="#ff0
 
 ### `name=""`
 ***
+
 This sets the name of the Character.
 
 Examples:
@@ -69,6 +74,7 @@ sage! npc create name="Gobbo the Goblin"
 
 ### `newName=""` and `oldName=""`
 ***
+
 These two options are required when renaming a Character.
 
 Examples:
@@ -81,6 +87,7 @@ sage! minion update char="Gobbo the Goblin oldName="Sluggo" newName="Sluggy"
 
 ### `newUser=""`
 ***
+
 This option allows a GM to reassign a Character to a different Player.
 It can be a User Mention or the full ID of a User.
 *Note: If using a User Mention, it is best to add a space after the first `"` and before the `@`.*
@@ -95,6 +102,7 @@ sage! pc update name="Mal" newUser="253330271678627841"
 
 ### `token=""`
 ***
+
 This value is the url for the image on the left side of Dialog.
 It is also the image used for maps.
 
