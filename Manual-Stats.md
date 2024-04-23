@@ -12,12 +12,19 @@ Stats are set using the format `key="value"`.
 
 *Mobile devices often use curly quotes and it can be easy to get mismatched quote characters.*
 
-Common stats examples:
+Common Examples:
 ```
 sage! pc stats name="Bardok" level="2"
 sage! pc stats name="Bardok" hp="10" maxHp="20"
 sage! pc stats name="Bardok" mod.dex="+3" dexterity="16"
 sage! pc stats name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
+```
+
+Removing / Unsetting a Stat is done by setting the stat to an empty value.
+Unset Example:
+```
+sage! pc stats name="Bardok" level=""
+sage! pc stats name="Bardok" proficiency.Stealth=""
 ```
 
 <br>
