@@ -158,4 +158,5 @@ You can read about Character Management [here](./Character-Management).
 
 ### Game Management Notes
 ***
+
 These commands do not work in an IC (in-character) channel, as those channels are designed to avoid clutter by only responding to Dialog and Dice commands.
