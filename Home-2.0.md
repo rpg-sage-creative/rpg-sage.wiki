@@ -68,7 +68,7 @@ Create demos and link them here.
 
 [Channel Management](./Channel-Management)
 
-[User Management](./Game-Users)
+[Character Management](./Character-Management)
 
 <br>
 
