@@ -58,6 +58,10 @@ Create demos and link them here.
 
 [Command List](./Command-List)
 
+[Dialog](./Dialog)
+
+[Dice](./Dice)
+
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
 
 <br>
@@ -68,17 +72,11 @@ Create demos and link them here.
 
 [Channel Management](./Channel-Management)
 
-[Character Management](./Character-Management)
-
 <br>
 
 ## Characters
 
-[Character Management (Basics)](./Char-Mgmt-Basics)
-
-[Character Management (PC)](./Char-Mgmt-PC)
-
-### Character Stats
+[Character Management](./Character-Management)
 
 [Manual Stats](./Manual-Stats)
 

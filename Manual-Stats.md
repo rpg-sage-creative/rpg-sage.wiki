@@ -1,6 +1,26 @@
 # Manual Stats in Dice Rolls
 
-When playing your character, you can save pretty much any information you want as a "stat" by using the `sage! pc stats name="" key="value"` command. This allows you to access these values in your dice rolls (and most importantly, macros).
+When managing your Character, you can save pretty much any information you want as a "stat" by using the `pc stats` command.
+These stats are visible when you view your character details.
+They are also accessible in your dice rolls (and most importantly, macros).
+
+## Basic Example
+
+Stats are set using the format `key="value"`.
+- `key` can only have letters, numbers and periods
+- `value` can be anything, as long as it is quoted
+
+*Mobile devices often use curly quotes and it can be easy to get mismatched quote characters.*
+
+Common stats examples:
+```
+sage! pc stats name="Bardok" level="2"
+sage! pc stats name="Bardok" hp="10" maxHp="20"
+sage! pc stats name="Bardok" mod.dex="+3" dexterity="16"
+sage! pc stats name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
+```
+
+<br>
 
 ## Simple Dice Example: Initiative
 
