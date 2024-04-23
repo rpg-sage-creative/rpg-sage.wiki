@@ -58,9 +58,13 @@ Create demos and link them here.
 
 [Command List](./Command-List)
 
+[Color Management](./Color-Management)
+
 [Dialog](./Dialog)
 
 [Dice](./Dice)
+
+[Emoji Management](./Emoji-Management)
 
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
 
