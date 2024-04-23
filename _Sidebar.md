@@ -4,7 +4,7 @@
 
 [RPG Sage Discord](https://discord.com/invite/pfAcUMN)
 
-[RPG Sage Map Buidler](https://rpgsage.io/maps/)
+[RPG Sage Map Builder](https://rpgsage.io/maps/)
 
 <br>
 
