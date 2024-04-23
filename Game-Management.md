@@ -1,77 +1,161 @@
-### Game Commands
+# Game Management
+
 These commands let a Server Owner, "SageAdmin", or "Game Admin" manage games.
+Once a user is added to a Game as a Game Master, they are allowed to manage their own game.
 
-Create a new Game
+## Game Lifecycle
+
+These commands are used to create, view, update, and archive a Game.
+
+### Create a Game
+***
+
+Creating a Game requires a `name`.
+If a channel is not provided, the current channel will be added to the game.
+All other settings are optional and are set using the argument format of `setting="value"`.
+Game Options are detailed [here](./Game-Options).
+
+Example:
 ```
-sage! game create name="Dragon Saga: Questbound!" optionKey="optionValue"
+sage! game create name="Dragon Saga: Questbound!"
+sage! game create name="Dragon Saga" game="dnd5e"
+sage! game create name="Questbound!" game="pf2e" dicesecret="gm"
 ```
 
-View Game details for the Game in the current channel
+### View Game Details
+***
+
+This command displays information about the Game the current channel is a part of.
+It lists things like the Game's name, channels (and their types), and the users in the Game.
+Users are listed as either Game Masters or Players (and PCs are listed if a Player has one).
+
+Example:
 ```
 sage! game details
 ```
 
-Modify Game options for the Game in the current channel
+### Update a Game
+***
+
+This command allows you to change a Game's settings.
+Much like creating a Game, you only need to include the settings you want to change.
+You are also able to `unset` a setting to return it to the default.
+Game Options are detailed [here](./Game-Options).
+
+Examples:
 ```
-sage! game set optionKey="optionValue"
+sage! game update name="Oops, all bards!"
+sage! game update game="pf2e" dicesecret="unset"
 ```
 
-Archive the active Game in the current channel
+### Archive a Game
+***
+
+This command lets you archive a Game.
+Archiving a Game tells RPG Sage that you are done with the Game, but it does not delete the Game from the system.
+This frees up the channels to be used for other Games, but keeps the information about the Game for later reference.
+
+Example:
 ```
 sage! game archive
 ```
 
-<br>
+## Channels
 
+These commands are used to add or remove a Channel.
+
+### Add a Channel
 ***
 
-### Game Options
-*(multiple options can be set at the same time)*
+This command allows you to add a Channel to a Game.
+You should see the 👍 if successful, or 👎 if not.
+You may set the Channel's type and other options at the same time.
+Channel Options are detailed [here](./Channel-Options).
 
-`name=""`
-<br>This sets the name of the Game.
+Examples:
+```
+sage! channel add #gm-only type="gm"
+sage! channel add #player-chat type="ooc" dicesecret="gm"
+```
 
-`crit="timestwo|rolltwice|addmax|unset"`
-<br>This sets how Critical Hit damage is calculated *(DnD5e and PF2e only)*
-- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
-- `ROLLTWICE` rolls the damage twice and adds the results together.
-- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
-- `UNSET` uses the crit method inherited from either the Game or the Server.
+### Remove a Channel
+***
 
-`dialogtype="embed|post|unset"`
-<br>This determines how Sage's dialog posts are handled.
-- `EMBED` uses an embed that includes the character's avatar on the right. *(default)*
-- `POST` uses a simple message post some screen readers cannot read Discord embeds.
-- `UNSET` uses the dialogtype method inherited from either the User, Game, or Server.
+This command removes the referenced Channel(s) from its current Game.
+You should see the 👍 if successful, or 👎 if not.
 
-`diceoutput="xxs|xs|s|m|l|xl|xxl|rollem|unset"`
-<br>This determines how compact or expanded the dice results are displayed.
-- `M` *(default)*
-- `ROLLEM` uses the diceoutput method that most closely emulates what Rollem uses.
-- `UNSET` uses the diceoutput method inherited from either the Game or the Server.
+Examples:
+```
+sage! channel remove #player-chat
+sage! channel remove #player-chat #peanut-gallery
+```
 
-`dicepost="post|embed|unset"`
-<br>This determines how Sage posts dice results.
-- `POST` will output dice results in a simple post.
-- `EMBED` will output dice results in an embed in a post. *(default)*
-- `UNSET` uses the dicepost method inherited from either the Game or the Server.
+## Game Masters
 
-`dicesecret="dm|gm|hide|ignore|unset"`
-<br>This determines how Sage reacts to dice with the word "secret" in them.
-- `DM` tells Sage to find the first available GM and send the dice results to them as a DM.
-- `GM` tells Sage to find a GM channel and send the dice results there. If no GM channel exists, this is treated as DM.
-- `HIDE` tells Sage to hide/redact the results using spoiler tags.
-- `IGNORE` simply ignores them. *(default)*
-- `UNSET` uses the dicesecret method inherited from either the Game or Server.
+These commands let you add or remove Game Masters.
 
-`type="dnd5e|e20|pf1e|pf2e|quest|sf|none"`
-<br>This determines how Sage handles certain features, such as Dice and Search.
-- `CNC` Coyote & Crow
-- `DND5E` Dungeons & Dragons 5e
-- `E20` Essence 20 system (G.I. Joe, Power Rangers, Transformers, etc.)
-- `PF1E` Pathfinder RPG
-- `PF2E` Pathfinder 2e
-- `QUEST` Quest RPG
-- `SF1E` Starfinder
-- `VTM5E` Vampire: The Masquerade (5e)
-- `NONE` *(default)*
+### Add a Game Master
+***
+
+This command adds the referenced Users to the current Game as Game Masters.
+You should see the 👍 if successful, or 👎 if not.
+
+Examples:
+```
+sage! gm add @forever-gm
+sage! gm add @dunge @onmaster
+```
+
+### Remove a Game Master
+***
+
+This command removes the mentioned Game Master(s) from the current Game.
+You should see the 👍 if successful, or 👎 if not.
+
+Examples:
+```
+sage! gm remove @forever-gm
+sage! gm remove @dunge @onmaster
+```
+
+## Players
+
+These commands let you add or remove Players.
+
+### Add a Player
+***
+
+This command adds the referenced Users to the current Game as Players.
+You should see the 👍 if successful, or 👎 if not.
+
+Examples:
+```
+sage! player add @bob-villa
+sage! player add @ren @stimpy
+```
+
+### Remove a Player
+***
+
+This command removes the mentioned Player(s)from the current Game.
+You should see the 👍 if successful, or 👎 if not.
+
+Examples:
+```
+sage! player remove @bob-villa
+sage! player remove @ren @stimpy
+```
+
+## Characters
+
+When Character Management commands are used within a Game, they only affect characters within that Game.
+Characters created in a Game cannot be accessed outside that Game.
+Characters created outside a Game cannot be accessed from within one.
+*"Used within a Game" simply means the command was used in a Channel that belongs to a Game.*
+You can read about Character Management [here](./Character-Management).
+
+<br>
+
+### Game Management Notes
+***
+These commands do not work in an IC (in-character) channel, as those channels are designed to avoid clutter by only responding to Dialog and Dice commands.
