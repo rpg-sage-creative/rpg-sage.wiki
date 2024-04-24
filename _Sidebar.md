@@ -2,9 +2,9 @@
 
 [Home](https://rpgsage.io)
 <br>
-[GitHub](https://github.com/rpg-sage-creative/rpg-sage)
+[Docs / Wiki](./Home)
 <br>
-[Wiki](https://github.com/rpg-sage-creative/rpg-sage/wiki)
+[GitHub Repo](https://github.com/rpg-sage-creative/rpg-sage)
 
 
 [Patreon](https://www.patreon.com/rpgsage)
