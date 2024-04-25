@@ -16,23 +16,23 @@ Valid proficiency values:
 
 Simple DC Examples:
 ```
-sage!simple dc t
-sage!simple dc trained
+sage! simple dc t
+sage! simple dc trained
 ```
 
 DCs by Level Example:
 ```
-sage!dcs by level
+sage! dcs by level
 ```
 
 DC by Level Example:
 ```
-sage!dc by level 5
+sage! dc by level 5
 ```
 
 DC by Spell Level Example:
 ```
-sage!dc by spell level 2
+sage! dc by spell level 2
 ```
 
 Slash Command:

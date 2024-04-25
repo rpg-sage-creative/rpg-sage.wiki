@@ -80,8 +80,8 @@ You can list all your Dice Macros, grouped by `category`, or you can list all th
 
 Examples:
 ```
-sage!! macro list
-sage!! macro list category="Bob the Farmer"
+sage! macro list
+sage! macro list category="Bob the Farmer"
 ```
 
 # Dice Macro Arguments
@@ -100,7 +100,7 @@ Valid Values: `{0}`, `{1}`, `{2}`, etc
 
 Example Create:
 ```
-sage!macro set name="attack" dice="[1d20 {0} atk; 1d6 {1} dmg]"
+sage! macro set name="attack" dice="[1d20 {0} atk; 1d6 {1} dmg]"
 ```
 Example Usage:
 ```
@@ -118,7 +118,7 @@ Valid Example: `{bless_bonus}`
 
 Example Create:
 ```
-sage!macro set name="attack" dice="[1d20 {bless_bonus} atk; 1d6 {bless_bonus} dmg]"
+sage! macro set name="attack" dice="[1d20 {bless_bonus} atk; 1d6 {bless_bonus} dmg]"
 ```
 Example Usage:
 ```
@@ -136,7 +136,7 @@ Valid Default Examples: `{atk_bonus:+0}`, `{dmg_type:P}`
 
 Example Create:
 ```
-sage!macro set name="dagger" dice="[1d20 {atk_bonus:+0} atk; 1d4 {dmg_type:P} dmg]"
+sage! macro set name="dagger" dice="[1d20 {atk_bonus:+0} atk; 1d4 {dmg_type:P} dmg]"
 ```
 Example Usage:
 ```
@@ -175,7 +175,7 @@ VS is a convenience for setting the roll's target success value in d20 style gam
 
 Example Create:
 ```
-sage!macro set name="attack" dice="[1d20 {ac} atk; 1d6 dmg]"
+sage! macro set name="attack" dice="[1d20 {ac} atk; 1d6 dmg]"
 ```
 Example Usage:
 ```
@@ -192,7 +192,7 @@ Remaining is more advanced- it takes every indexed argument that wasn't explicit
 
 Example Create:
 ```
-sage!macro set name="extras" dice="[1d20 {0} atk; 1d6 {1} {...} dmg]"
+sage! macro set name="extras" dice="[1d20 {0} atk; 1d6 {1} {...} dmg]"
 ```
 Example Usage:
 ```

@@ -22,8 +22,8 @@ This command lists information about the calendars used in Pathfinder and Starfi
 
 Example:
 ```
-sage!cal
-sage!calendar
+sage! cal
+sage! calendar
 ```
 
 Slash Command:
@@ -42,9 +42,9 @@ Valid origin values:
 
 Examples:
 ```
-sage!date 1980-01-31
-sage!date 4300-03-01 Golarion
-sage!date 0427-01-01 Absalom
+sage! date 1980-01-31
+sage! date 4300-03-01 Golarion
+sage! date 0427-01-01 Absalom
 ```
 *Notes: Year must be 4 digits, including a leading zero for some years if needed.*
 
@@ -59,7 +59,7 @@ A shortcut for the `date` command above that uses the current date.
 
 Example:
 ```
-sage!today
+sage! today
 ```
 *Notes: Date used is from Pacific timezone*
 

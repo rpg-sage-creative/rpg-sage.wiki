@@ -12,60 +12,29 @@ Welcome to the RPG Sage Wiki.
 
 4. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
 
+<br>
+
 ## Getting Started
-
-If this is your first time using RPG Sage, you should ...
-
-*more words here about inviting sage and setting up prefix or admins*
-
-*make this a single page and simply link to it, or make each step its own page, or put all steps here and also have a quick start page that includes these steps?*
 
 ### Invite RPG Sage
 
-*say anything here, or just let them read all about it in the linked page?*
-
-[Invite RPG Sage](./Invite-RPG-Sage)
+If you haven't already, [Invite RPG Sage](./Invite-RPG-Sage) to your server.
 
 ### Command Prefix
 
-If you want the command prefix to be optional, see how to do it here.
-
-[Command Prefix](./Command-Prefix)
+If you want the [Command Prefix](./Command-Prefix) to be optional, unset it.
 
 ### Configure Sage Admins
 
-If you want to delegate RPG Sage admin tasks, see how to do it here.
-
-[Admin Tiers](./Sage-Admin-Tiers)
+If you want to configure RPG Sage [Admin Tiers](./Sage-Admin-Tiers), do so now.
 
 ### Enable Direct Messages
 
-This enables RPG Sage to respond to your Direct Messages.
-
-[Direct Messages](./DM)
+If you want, you can use RPG Sage in [Direct Messages](./DM).
 
 <br>
 
-## Quick Start Guide
-
-Talk about a Quick Start Guide.
-Create one and then link to it here.
-
-<br>
-
-## Feature Guide
-
-[Feature Guide](./Feature-Guide)
-
-<br>
-
-## Demos
-
-Create demos and link them here.
-
-<br>
-
-## Commands
+## Reference
 
 [Channel Management](./Channel-Management)
 - [Channel Options](./Channel-Options)
@@ -78,6 +47,9 @@ Create demos and link them here.
 
 [Color Management](./Color-Management)
 
+Demos
+- [Essence 20 Demo](./Demo-E20)
+
 [Dialog Commands](./Dialog)
 
 [Dice Commands](./Dice)
@@ -89,6 +61,10 @@ Create demos and link them here.
 
 [Game Management](./Game-Management)
 - [Game Options](./Game-Options)
+
+Guides
+- [Feature Guide](./Feature-Guide)
+- [Quick Start](./Quick-Start)
 
 [Map Management](./Map-Management)
 
