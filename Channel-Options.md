@@ -45,6 +45,7 @@ sage! channel update dialogtype="unset"
 ***
 
 This determines how compact or verbose the dice results are displayed.
+Read more about Dice Output [here](./Dice-Output).
 
 Valid `diceOutput` values:
 - `XXS`, `XS`, `S`
