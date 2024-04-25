@@ -6,12 +6,32 @@ Welcome to the RPG Sage Wiki.
 
 1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
 
-2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from Old Docs](./Missing-From-Old-Docs) page.
+2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from Old Docs](./Home#missing-from-old-docs) list below.
 
 3. Reformat to work better as a wiki *(vs previous docs page)*
 
 4. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
 
+## Missing from New Wiki
+
+1. 7d. Dice Overrides
+2. 7e. Game Specific Dice Features
+3. 7f. DnD 5e Dice Features
+4. 7g. Essence20 Dice Features
+5. 7h. Pathfinder 2e Dice Features
+6. 7i. Quest Dice Features
+7. 7j. Random Selection
+8. 7k. Simple Math
+9. 8_. Dice Macros
+10. 8a. Dice Macro Arguments
+11. 9_. Maps prototype
+12. 9a. Map Controls
+13. 9b. Map File Contents
+14. 9c. Map Command
+15. 11a. Coin / Currency Calculator
+16. 13b. Pathfinder PFS Downtime Rolls
+17. 13c. Pathfinder PFS Scenario Randomizers
+18. 13d. Pathfinder PFS Tier Calculator
 
 ## Getting Started
 
