@@ -61,7 +61,7 @@ If you want, you can use RPG Sage in [Direct Messages](./DM).
 [Game Management](./Game-Management)
 - [Game Options](./Game-Options)
 
-[Map Management](./Map-Management)
+[Map Management](./Map-Management) *(prototype)*
 
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
  - [Pathfinder 2e](./Pathfinder-2e)
