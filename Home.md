@@ -92,6 +92,7 @@ Create demos and link them here.
 
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
  - [Pathfinder 2e](./Pathfinder-2e)
+ - [Pathfinder Society](./Pathfinder-Society)
 
 [Weather Generator](./Weather)
 
@@ -107,6 +108,3 @@ Create demos and link them here.
 8. 7k. Simple Math
 9. 8_. Dice Macros
 10. 8a. Dice Macro Arguments
-16. 13b. Pathfinder PFS Downtime Rolls
-17. 13c. Pathfinder PFS Scenario Randomizers
-18. 13d. Pathfinder PFS Tier Calculator
