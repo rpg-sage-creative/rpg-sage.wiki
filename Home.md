@@ -12,23 +12,6 @@ Welcome to the RPG Sage Wiki.
 
 4. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
 
-## Missing from New Wiki
-
-1. 7d. Dice Overrides
-2. 7e. Game Specific Dice Features
-3. 7f. DnD 5e Dice Features
-4. 7g. Essence20 Dice Features
-5. 7h. Pathfinder 2e Dice Features
-6. 7i. Quest Dice Features
-7. 7j. Random Selection
-8. 7k. Simple Math
-9. 8_. Dice Macros
-10. 8a. Dice Macro Arguments
-15. 11a. Coin / Currency Calculator
-16. 13b. Pathfinder PFS Downtime Rolls
-17. 13c. Pathfinder PFS Scenario Randomizers
-18. 13d. Pathfinder PFS Tier Calculator
-
 ## Getting Started
 
 If this is your first time using RPG Sage, you should ...
@@ -108,5 +91,22 @@ Create demos and link them here.
 [Map Management](./Map-Management)
 
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
+ - [Pathfinder 2e](./Pathfinder-2e)
 
 [Weather Generator](./Weather)
+
+## Missing from New Wiki
+
+1. 7d. Dice Overrides
+2. 7e. Game Specific Dice Features
+3. 7f. DnD 5e Dice Features
+4. 7g. Essence20 Dice Features
+5. 7h. Pathfinder 2e Dice Features
+6. 7i. Quest Dice Features
+7. 7j. Random Selection
+8. 7k. Simple Math
+9. 8_. Dice Macros
+10. 8a. Dice Macro Arguments
+16. 13b. Pathfinder PFS Downtime Rolls
+17. 13c. Pathfinder PFS Scenario Randomizers
+18. 13d. Pathfinder PFS Tier Calculator
