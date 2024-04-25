@@ -55,8 +55,7 @@ Create one and then link to it here.
 
 ## Feature Guide
 
-Talk about a Feature Guide.
-Create one and then link to it here.
+[Feature Guide](./Feature-Guide)
 
 <br>
 

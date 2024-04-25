@@ -15,7 +15,7 @@
 
 **RPG Sage Socials**
 
-[BSky](https://bsky.app/profile/rpgsage.io)
+[Bluesky](https://bsky.app/profile/rpgsage.io)
 <br>
 [Twitter](https://twitter.com/rpgsage_official)
 
