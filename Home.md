@@ -6,11 +6,11 @@ Welcome to the RPG Sage Wiki.
 
 1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
 
-2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from New Wiki](./Home#missing-from-new-wiki) list below.
+2. Reformat to work better as a wiki *(vs previous docs page)*
 
-3. Reformat to work better as a wiki *(vs previous docs page)*
+3. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
 
-4. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
+4. *Add new tasks or missing content to this list as needed*
 
 <br>
 
@@ -73,6 +73,3 @@ Guides
  - [Pathfinder Society](./Pathfinder-Society)
 
 [Weather Generator](./Weather)
-
-## Missing from New Wiki
-- *none currently known*
