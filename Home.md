@@ -1,6 +1,6 @@
 Welcome to the RPG Sage Wiki.
 
-If you are new, check out our [Feature Guide](./Feature-Guide) and [Quick Start](./Quick-Start) and [Essence 20 Demo](./Demo-E20).
+If you are new, check out our [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Start), and [Essence 20 Demo](./Demo-E20).
 
 # @TODO List
 
