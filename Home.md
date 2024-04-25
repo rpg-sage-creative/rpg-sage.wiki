@@ -1,5 +1,7 @@
 Welcome to the RPG Sage Wiki.
 
+If you are new, check out our [Feature Guide](./Feature-Guide) and [Quick Start](./Quick-Start) and [Essence 20 Demo](./Demo-E20).
+
 # @TODO List
 
 1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
@@ -8,7 +10,9 @@ Welcome to the RPG Sage Wiki.
 
 3. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
 
-4. *Add new tasks or missing content to this list as needed*
+4. Add more images!
+
+*Add new tasks or missing content to this list as needed*
 
 <br>
 
@@ -45,9 +49,6 @@ If you want, you can use RPG Sage in [Direct Messages](./DM).
 
 [Color Management](./Color-Management)
 
-Demos
-- [Essence 20 Demo](./Demo-E20)
-
 [Dialog Commands](./Dialog)
 
 [Dice Commands](./Dice)
@@ -59,10 +60,6 @@ Demos
 
 [Game Management](./Game-Management)
 - [Game Options](./Game-Options)
-
-Guides
-- [Feature Guide](./Feature-Guide)
-- [Quick Start](./Quick-Start)
 
 [Map Management](./Map-Management)
 
