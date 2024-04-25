@@ -24,10 +24,6 @@ Welcome to the RPG Sage Wiki.
 8. 7k. Simple Math
 9. 8_. Dice Macros
 10. 8a. Dice Macro Arguments
-11. 9_. Maps prototype
-12. 9a. Map Controls
-13. 9b. Map File Contents
-14. 9c. Map Command
 15. 11a. Coin / Currency Calculator
 16. 13b. Pathfinder PFS Downtime Rolls
 17. 13c. Pathfinder PFS Scenario Randomizers
