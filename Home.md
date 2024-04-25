@@ -82,6 +82,9 @@ Create demos and link them here.
 [Dialog Commands](./Dialog)
 
 [Dice Commands](./Dice)
+- [Dice Output](./Dice-Output)
+- [Dice by Game](./Dice-by-Game)
+- [Dice Macros](./Dice-Macros)
 
 [Emoji Management](./Emoji-Management)
 
@@ -97,14 +100,4 @@ Create demos and link them here.
 [Weather Generator](./Weather)
 
 ## Missing from New Wiki
-
-1. 7d. Dice Overrides
-2. 7e. Game Specific Dice Features
-3. 7f. DnD 5e Dice Features
-4. 7g. Essence20 Dice Features
-5. 7h. Pathfinder 2e Dice Features
-6. 7i. Quest Dice Features
-7. 7j. Random Selection
-8. 7k. Simple Math
-9. 8_. Dice Macros
-10. 8a. Dice Macro Arguments
+- *none currently known*

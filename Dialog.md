@@ -104,6 +104,7 @@ The name of the character to post as.
 ## `display name` *(optional)*
 the name to post as, instead of the character's name
 - defaults to character name or 'Game Master' for GM
+- requires parentheses, ex: `(Voice from the Darkness)`
 
 ## `color` *(optional)*
 The color to override the Dialog embed color with.
