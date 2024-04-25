@@ -1,6 +1,15 @@
-# Basic Dialog
+# Dialog Basics
+
+RPG Sage allows you to post content using a character's name and image, instead of your own.
+This process is often called "proxying", but we just refer to it as "posting Dialog".
 
 The most simple Dialog commands include the type of character, the name of the character, and the content you wish to post as that character.
+
+The examples here assume you already have your Character created and ready.
+You can read more about Character Management [here](./Character-Management).
+
+Some examples refer to being "in a Game" or "outside a Game".
+You can read more about Game Management [here](./Game-Management).
 
 ## Player Character
 
@@ -27,22 +36,42 @@ Examples:
 companion::Stan the Squire::I am a companion.
 ```
 
-The following variants can be used to change the color of embedded dialog for companions: `alt`, `familiar`, and `hireling`.
+The following `companion` variants can be used to change the color of embedded dialog for Companions: `alt`, `familiar`, and `hireling`.
 
 Examples:
 ```
-alt::Stan the Squire::I am an alt.
-familiar::Stan the Squire::I am an familiar.
-hireling::Stan the Squire::I am an hireling.
+alt::Masked Avenger::"I am here to save the day!"
+familiar::Batty::*flaps*
+hireling::Butler::"Your cape, master."
 ```
 
 ## Non-Player Character
 
-Non-Player Character dialog requires the Game Master to include character's name when posting with `npc::`. Also has `ally` and `enemy` variants.
+Non-Player Characters are only available in a Game, and only accessible by the Game Master.
+NPC dialog requires the Game Master to include character's name when posting with `npc::`.
 
 Example:
 ```
 npc::Gobbo the Goblin::"You shall find no honor here, Bob!"
+```
+
+The following `npc` variants can be used to change the color of embedded dialog for NPCs: `ally`, `boss`, `enemy`.
+
+Examples:
+```
+ally::Gobbo the Goblin::"Let's be friends!"
+enemy::Gobbo the Goblin::"Let's be enemies!"
+boss::Gobbo the Goblin::"Foolish, mortals, witness my true form!"
+```
+
+## Minions
+
+Because NPCs need friends, too, you can give them Minions.
+They are functionally identical to a PC's Companions.
+
+Example:
+```
+minion::Sluggo::"Yes boss!"
 ```
 
 ## Game Master
@@ -104,6 +133,18 @@ edit::#ff00ff::updated content
 
 edit::https://img.rpgsage.io/253330271678627841/characters/mal/mal.png::updated content
 ```
+
+# Deleting Dialog
+
+You can delete a dialog message you posted by reacting to it with ❌. A Game Master can delete any message from RPG Sage in a channel in their Game by reacting to it with ❌.
+
+> Note: This emoji can be changed by changing the emoji used for `CommandDelete`. See [Emoji Management](./Emoji-Management) for more information on changing emoji.
+
+# Pinning a Post
+
+You can pin a message in a channel in a Game you are a GM or Player of by reacting to it with 📌. Removing the reaction will unpin the message as long as nobody else has pinned it.
+
+> Note: This emoji can be changed by changing the emoji used for `CommandPin`. See [Emoji Management](./Emoji-Management) for more information on changing emoji.
 
 # Dialog Macros
 

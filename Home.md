@@ -6,7 +6,7 @@ Welcome to the RPG Sage Wiki.
 
 1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
 
-2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from Old Docs](./Home#missing-from-old-docs) list below.
+2. Update wiki to represent current commands. If you find anything in the old docs not here in the new wiki, add them to the [Items Missing from New Wiki](./Home#missing-from-new-wiki) list below.
 
 3. Reformat to work better as a wiki *(vs previous docs page)*
 
@@ -59,6 +59,12 @@ If you want to delegate RPG Sage admin tasks, see how to do it here.
 
 [Admin Tiers](./Sage-Admin-Tiers)
 
+### Enable Direct Messages
+
+This enables RPG Sage to respond to your Direct Messages.
+
+[Direct Messages](./DM)
+
 <br>
 
 ## Quick Start Guide
@@ -83,7 +89,14 @@ Create demos and link them here.
 
 ## Commands
 
-[Command List](./Command-List)
+[Channel Management](./Channel-Management)
+- [Channel Options](./Channel-Options)
+
+[Character Management](./Character-Management)
+- [Character Options](./Character-Options)
+- [Manual Stats](./Manual-Stats)
+- [Pathbuilder Stats](./Pathbuilder-Stats)
+- [Using Stats in Dice Rolls](./Using-Stats-in-Dice-Rolls)
 
 [Color Management](./Color-Management)
 
@@ -93,25 +106,11 @@ Create demos and link them here.
 
 [Emoji Management](./Emoji-Management)
 
+[Game Management](./Game-Management)
+- [Game Options](./Game-Options)
+
+[Map Management](./Map-Management)
+
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
 
-<br>
-
-## Games
-
-[Game Management](./Game-Management)
-
-[Channel Management](./Channel-Management)
-
-<br>
-
-## Characters
-
-[Character Management](./Character-Management)
-
-[Manual Stats](./Manual-Stats)
-
-[Pathbuilder Stats](./Pathbuilder-Stats)
-
-[Using Stats in Dice Rolls](./Using-Stats-in-Dice-Rolls)
-
+[Weather Generator](./Weather)

@@ -126,6 +126,34 @@ sage! pc stats name="Bob the Fighter" init="+1"
 sage! pc stats name="Bob the Fighter" conditions="unconscious"
 ```
 
+## Importing Characters
+
+In addition to creating your characters stats manually, you might be able to import your character.
+Currently, this feature is in early stages and limited in what you can import, but it will continue to expand over time.
+
+This command currently only works with:
+- Pathbuilder 2e Export to JSON
+- Essence 20 form fillable PDF downloaded from Renegade Game Studios
+
+Slash Command:
+```
+/sage import pathbuilder2e-id:
+/sage import e20-pdf:
+```
+Options:
+```
+/sage import pathbuilder2e-id: pin: attach:
+/sage import e20-pdf: pin: attach:
+```
+
+`pin` *(optional)*
+<br>
+If this value is set to `true` then the imported character will be pinned in the channel.
+
+`attach` *(optional)*
+<br>
+If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
+
 ## Character Lists
 
 These commands allow you to list characters of the given type.
