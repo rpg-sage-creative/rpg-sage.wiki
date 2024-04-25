@@ -1,8 +1,6 @@
-# RPG Sage Home
-
 Welcome to the RPG Sage Wiki.
 
-## @TODO List
+# @TODO List
 
 1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
 
@@ -14,7 +12,7 @@ Welcome to the RPG Sage Wiki.
 
 <br>
 
-## Getting Started
+# Getting Started
 
 ### Invite RPG Sage
 
@@ -34,7 +32,7 @@ If you want, you can use RPG Sage in [Direct Messages](./DM).
 
 <br>
 
-## Reference
+# Reference
 
 [Channel Management](./Channel-Management)
 - [Channel Options](./Channel-Options)
