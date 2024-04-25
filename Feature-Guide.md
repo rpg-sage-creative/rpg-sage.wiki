@@ -1,6 +1,6 @@
 # Dice
 
-<img src="https://rpgsage.io/images/docs/dice/dice-feature-dark.png" width="50%" style="float:right;margin:0 10px 10px 0;" />
+<img src="https://rpgsage.io/images/docs/dice/dice-feature-dark.png" width="50%" style="float:right;margin:0 10px 10px 10px;max-width:500px;" />
 
 RPG Sage's Dice Feature, at its most basic, it enables you to roll dice and post the results.
 
@@ -14,9 +14,11 @@ Additionally, we have customized dice for multiple games that automate things li
 
 You can read more about [Dice Basics](./Dice) as well as our [Dice by Game](./Dice-by-Game) features.
 
+<br>
+
 # Dice Macros
 
-<img src="https://rpgsage.io/images/docs/dice/dice-macros-sneak-dagger-dark.png" width="50%" style="float:right;margin:0 10px 10px 0;" />
+<img src="https://rpgsage.io/images/docs/dice/dice-macros-sneak-dagger-dark.png" width="50%" style="float:right;margin:0 10px 10px 10px;max-width:500px;" />
 
 Once you really start using dice rolls in RPG Sage, you will find that you wind up doing a lot of copy/paste actions. To alleviate this, we have implemented a fairly robust Macro Feature. At the basic level, dice macros allow you to avoid copying and pasting long dice commands by creating a short cut (called "macro").
 
@@ -24,9 +26,11 @@ Using our example above of a sneak attack, we can see that it would get annoying
 
 You can read more about [Dice Macros](./Dice-Macros.md).
 
+<br>
+
 # Dialog
 
-<img src="https://rpgsage.io/images/docs/dialog/two-npc-example-dark.png" width="50%" style="float:right;margin:0 10px 10px 0;" />
+<img src="https://rpgsage.io/images/docs/dialog/two-npc-example-dark.png" width="50%" style="float:right;margin:0 10px 10px 10px;max-width:500px;" />
 
 Once configured, RPG Sage's dialog feature allows players and game masters to post as their characters with little more than starting their post with pc:: or gm::, and sometimes even less!
 
@@ -38,16 +42,18 @@ Game masters will generally post their dialog by using the `npc::` command. Beca
 
 You can read more about [Dialog](./Dialog.md).
 
-# Content Search *(Pathfinder and Starfinder only)*
+<br>
 
-<img src="https://rpgsage.io/images/docs/search/search-feature-please-wait-dark.png" width="50%" style="float:right;margin:0 10px 10px 0;" />
+# Search *(Pathfinder and Starfinder only)*
+
+<img src="https://rpgsage.io/images/docs/search/search-feature-please-wait-dark.png" width="50%" style="float:right;margin:0 10px 10px 10px;max-width:500px;" />
+
+<img src="https://rpgsage.io/images/docs/search/search-feature-search-missile-magic-dark.png" width="50%" style="float:right;margin:0 10px 10px 10px;max-width:500px;" />
 
 Yup, we said it, you can ask RPG Sage to look something up on Archives of Nethys and get a list of links to the top 10 (or so) results! We can even render quite a bit of content directly in Discord for you so that you don't always have to click that link and leave your chat to get the content for yourself or your group!
 
 ### Note about content search.
 Currently, we can only search content on Archives of Nethys for Pathfinder 1e, Pathfinder 2e, and Starfinder ... but we are always looking for ways to search content for more games!
-
-<img src="https://rpgsage.io/images/docs/search/search-feature-search-missile-magic-dark.png" width="50%" style="float:right;margin:0 10px 10px 0;" />
 
 ### Note about posting search results.
 Currently, we can only post some things from Pathfinder 2e, but we plan to continue expanding the amount of content we can post directly. When results are determined, if there is only one item that was returned for your search ***and*** the name is exactly what you searched for ***and*** we have the ability to post it directly, we will post it instead of returning a list of results.
@@ -57,9 +63,11 @@ By default, using `sage?magic missile` performs what we call "search"; it search
 
 You can read more about [Search](./Pathfinder-Starfinder#find--search).
 
+<br>
+
 # Maps *(prototype)*
 
-<img src="https://rpgsage.io/images/docs/map/map-overview-dark.png" width="50%" style="float:right;margin:0 10px 10px 0;" />
+<img src="https://rpgsage.io/images/docs/map/map-overview-dark.png" width="50%" style="float:right;margin:0 10px 10px 10px;max-width:500px;" />
 
 Yes, you heard that right, we can do maps! And all you have to do is create a metadata text file that has a name ending in `.map.txt` and then drop the file in the channel you want your map. Sage will take it from there!
 
