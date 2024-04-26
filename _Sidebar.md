@@ -2,9 +2,10 @@
 
 [Home](https://rpgsage.io)
 <br>
-[Docs / Wiki](./Home)
+
+[Repo](https://github.com/rpg-sage-creative/rpg-sage)
 <br>
-[GitHub Repo](https://github.com/rpg-sage-creative/rpg-sage)
+[Wiki](https://github.com/rpg-sage-creative/rpg-sage/wiki)
 
 
 [Patreon](https://www.patreon.com/rpgsage)
@@ -27,3 +28,8 @@
 <br>
 [Ruby Phoenix Team](https://pf2.rpgsage.io/ruby)
 
+**Other**
+
+[Terms of Service](./Terms-of-Service)
+<br>
+[Privacy Policy](./Privacy-Policy)
