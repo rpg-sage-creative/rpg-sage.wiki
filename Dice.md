@@ -1,6 +1,21 @@
-# Dice
+### Table of Contents
+- [Dice Basics](./Dice#dice-basics)
+- [Dice Tests](./Dice#dice-tests)
+- [Dice Groups](./Dice#dice-groups)
+- [Dice Overrides](./Dice#dice-basics)
+- [Dice Manipulation](./Dice#dice-manipulation)
+  - [Drop / Keep](./Dice#drop--keep)
+  - [Fixed Results](./Dice#fixed-results)
+  - [No Sort](./Dice#no-sort)
+- [Table Roller](./Dice#table-roller)
+- [Random Selection](./Dice#random-selection)
+- [Simple Math](./Dice#simple-math)
 
-Dice Output options and examples can be found [here](./Dice-Output).
+### Related Topics
+- [Dice by Game System](./Dice-by-Game)
+- [Dice Output](./Dice-Output)
+
+<br>
 
 # Dice Basics
 
@@ -39,14 +54,52 @@ Dice Output options and examples can be found [here](./Dice-Output).
 [3#1d4 + 1 missile]
 ```
 
-### Simple Tests
+<br>
+
+# Dice Tests
+
+RPG Sage can test your dice results for 5 conditions:
+- `=` equal to
+- `>` greater than
+- `>=` greater than or equal to
+- `<` less than
+- `<=` less than or equal to
+
+Examples:
 ```
-[1d20 >= 10]
-[1d20 + 5 > 15]
-[1d100 < 25]
+[1d2 = 1]
+[1d20 > 10]
+[1d20 >= 11]
+[1d20 + 5 < 15]
+[1d100 <= 25]
 ```
 
-## Dice Groups
+Because it can be annoying trying to find the `=`, `>`, `<` characters on mobile keyboards, RPG Sage will allow the following text equivalents:
+|Test|Text Equivalent|
+|---|---|
+|`=`|`eq`|
+|`>`|`gt`|
+|`>=`|`gteq` or `gte`|
+|`<`|`lt`|
+|`<=`|`lteq` or `lte`|
+
+Examples:
+```
+[1d2 eq 1]
+[1d20 gt 10]
+[1d20 gteq 11]
+[1d20 + 5 lt 15]
+[1d100 lteq 25]
+```
+
+### Success and Failure
+
+When rolling a test, the output will include an emoji to indicate success or failure.
+By default, these are 👍 and 👎.
+
+<br>
+
+# Dice Groups
 
 ### Simple Groups
 ```
@@ -68,28 +121,121 @@ Dice Output options and examples can be found [here](./Dice-Output).
 When rolling a test, the output will include an emoji to indicate success or failure.
 By default, these are 👍 and 👎.
 
-## Dice Overrides
+<br>
 
-The Game used to process the Dice and the output used for the results can both be overridden for any dice group.
-To do so, you simply need to start your dice with the game or output code you wish to use.
+# Dice Overrides
 
-### To override the game engine:
+Because you can set different Dice options at different levels (Server, Game, Channel), RPG Sage has the ability to override these settings as you roll.
+
+### Game System Examples:
 ```
 [dnd5e 1d20 ac 10 attack]
 [pf2e 1d20 dc 10 check]
 ```
+You can read more about Dice options by Game System [here](./Dice-by-Game).
 
-### To override the output used:
+### Dice Output Examples:
 ```
 [xxs 1d20 ac 10 attack]
 [xxl 1d20 dc 10 check]
 ```
+You can read more about Dice options by Dice Output [here](./Dice-Output).
 
-### You can override both!
+### Combination Examples:
 ```
 [xxs pf2e 1d20 dc 10 check]
 [xxl dnd5e 1d20 ac 10 attack]
 ```
+
+<br>
+
+# Dice Manipulation
+
+RPG Sage has many ways you can modify or manipulate the dice you roll.
+
+## Drop / Keep
+
+This feature allows you to "`d`rop" or "`k`eep" the rolls that are the "`h`ighest" or "`l`owest" of your results, using the `dh`, `dl`, `kh`, `kl` syntax in your roll.
+You can also specify how many to keep.
+
+Examples:
+```
+Disadvantage / Misfortune by Dropping Highest
+[2d20dh]
+
+Advantage / Fortune by Dropping Lowest
+[2d20dl]
+
+Advantage / Fortune by Keeping Highest
+[2d20kh]
+
+Disadvantage or Misfortune by Keeping Lowest
+[2d20kl]
+
+Roll 4 times and Keep the Highest 3
+[4d6kh3]
+```
+
+## Fixed Results
+
+Sometimes, you already know the result of one or more of the dice you are going to roll.
+We call those rolls "fixed".
+To tell RPG Sage the value(s) of these "fixed" rolls, you add them at the start of your dice, in parentheses and separate multiple values by commas, ex `(1,2)`.
+You still tell it how many and what size to roll.
+
+Examples:
+```
+Unnatural 20
+[(20)1d20]
+
+The first two rolls are 1 and 6, the other 4 are rolled normally
+[(1,6)6d6]
+```
+
+## No Sort
+
+Normally, die rolls are sorted from lowest to highest when displayed.
+If you instead need to see the dice in the order they were rolled, then the `ns` feature is for you!
+
+Example:
+```
+[8d10ns]
+```
+
+<br>
+
+# Table Roller
+
+RPG Sage can roll on tables in one of two ways:
+- Embedded: Your table is embedded in your macro
+<!-- - External: You provide a url to a TSV formatted table
+<br>*(This is most often a Google Sheet using "publish to web" set to TSV.)* -->
+
+The Table roller expects each possible result to be on its own line, with the following values:
+- Die roll or range
+- Text of the result
+
+Table Example:
+| | |
+|---|---|
+| 1 | Only on a roll of 1|
+|2-3| On a roll of 2 or 3|
+|4-5| On a roll of 4 or 5|
+| 6 | Only on a roll of 6|
+
+Embedded tables need each item on its own line and uses spaces between the number(s) and the text.
+
+Embedded Table Syntax:
+```
+[1 Only on a roll of 1
+2-3 On a roll of 2 or 3
+4-5 On a roll of 4 or 5
+6 Only on a roll of 6]
+```
+
+<!-- External Table Syntax -->
+
+<br>
 
 # Random Selection
 
@@ -128,6 +274,8 @@ This was built mostly to alleviate the GM's constant need to select which PC a b
 *This treats the roll as a "secret" roll and is handled by the channel's or game's settings accordingly.*
 
 > Note: The Multiple, Sorted, Unique, and Secret flags can be mixed and matched in any combination.
+
+<br>
 
 # Simple Math
 
