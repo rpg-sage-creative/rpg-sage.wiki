@@ -20,6 +20,7 @@ Example:
 sage! game create name="Dragon Saga: Questbound!"
 sage! game create name="Dragon Saga" game="dnd5e"
 sage! game create name="Questbound!" game="pf2e" dicesecret="gm"
+sage! game create name="Questbound, 2e!" game="pf2e" ic=" #qb-2e-ic " ooc=" #qb-2e-ooc " gm=" @Randal " players=" @QuestboundPlayers "
 ```
 
 ### View Game Details

@@ -4,19 +4,6 @@ These options are set when configuring a game, using the format `option="value"`
 
 <br>
 
-### `name=""`
-***
-
-This sets the name of the Game.
-
-Examples:
-```
-sage! game create name="Dragon Saga"
-sage! game update name="Questbound"
-```
-
-<br>
-
 ### `crit=""` *(DnD5e and PF2e only)*
 ***
 
@@ -58,6 +45,7 @@ sage! game update dialogtype="unset"
 ***
 
 This determines how compact or verbose the dice results are displayed.
+Read more about Dice Output [here](./Dice-Output).
 
 Valid `diceOutput` values:
 - `XXS`, `XS`, `S`
@@ -109,6 +97,67 @@ Examples:
 ```
 sage! game update dicesecret="ignore"
 sage! game update dicesecret="unset"
+```
+
+<br>
+
+### `ic=""` *(create only)*
+***
+
+This adds the Channel referenced as an In-Character Channel of the Game.
+
+Examples:
+```
+sage! game create name="Dragon Saga" ic=" #dragon-saga-ic "
+```
+
+<br>
+
+### `gm=""` *(create only)*
+***
+
+This adds the User mentioned as a Game Master of the new Game.
+
+Example:
+```
+sage! game create name="Dragon Saga" gm=" @Randal "
+```
+
+<br>
+
+### `name=""`
+***
+
+This sets the name of the Game.
+
+Examples:
+```
+sage! game create name="Dragon Saga"
+sage! game update name="Questbound"
+```
+
+<br>
+
+### `ooc=""` *(create only)*
+***
+
+This adds the Channel referenced as an Out-of-Character Channel of the Game.
+
+Examples:
+```
+sage! game create name="Dragon Saga" ooc=" #dragon-saga-ooc "
+```
+
+<br>
+
+### `players=""` *(create only)*
+***
+
+This adds the Users with the mentioned Role as Players of the Game.
+
+Examples:
+```
+sage! game create name="Dragon Saga" players=" @DragonSagaPlayers "
 ```
 
 <br>
