@@ -38,7 +38,10 @@
 [1d20 + 4 attack]
 [1d8 + 2 damage]
 [3d4 + 3 magic missile]
+[1d20 + 7 secret stealth]
 ```
+
+> Note: Any Dice with the word "secret" (with or without quotes) in the description will be flagged by RPG Sage. If the Channel or Game has rules on how to treat "secret" rolls, then this flagged "secret" roll will be processed accordingly.
 
 ### Rolls w/ Multiple Dice Types
 ```
@@ -155,7 +158,7 @@ RPG Sage has many ways you can modify or manipulate the dice you roll.
 
 ## Drop / Keep
 
-This feature allows you to "`d`rop" or "`k`eep" the rolls that are the "`h`ighest" or "`l`owest" of your results, using the `dh`, `dl`, `kh`, `kl` syntax in your roll.
+This feature allows you to ***d***rop or ***k***eep the rolls that are the ***h***ighest or ***l***owest of your results, using the `dh`, `dl`, `kh`, `kl` syntax in your roll.
 You can also specify how many to keep.
 
 Examples:
@@ -267,11 +270,11 @@ This was built mostly to alleviate the GM's constant need to select which PC a b
 ```
 *The results will be listed in the order they were selected.*
 
-### Multiple Selections, Secret
+### Secret Selection
 ```
 [gm#Fighter, Wizard, Rogue]
 ```
-*This treats the roll as a "secret" roll and is handled by the channel's or game's settings accordingly.*
+*This treats the roll as a "secret" roll and is handled by the Channel's or Game's settings accordingly.*
 
 > Note: The Multiple, Sorted, Unique, and Secret flags can be mixed and matched in any combination.
 
