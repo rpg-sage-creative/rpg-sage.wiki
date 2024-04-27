@@ -99,18 +99,6 @@ sage! game update dicesecret="unset"
 
 <br>
 
-### `ic=""` *(create only)*
-***
-
-This adds the Channel referenced as an In-Character Channel of the Game.
-
-Examples:
-```
-sage! game create name="Dragon Saga" ic=" #dragon-saga-ic "
-```
-
-<br>
-
 ### `gameSystem=""`
 ***
 
@@ -143,6 +131,18 @@ This adds the User mentioned as a Game Master of the new Game.
 Example:
 ```
 sage! game create name="Dragon Saga" gm=" @Randal "
+```
+
+<br>
+
+### `ic=""` *(create only)*
+***
+
+This adds the Channel referenced as an In-Character Channel of the Game.
+
+Examples:
+```
+sage! game create name="Dragon Saga" ic=" #dragon-saga-ic "
 ```
 
 <br>
