@@ -1,5 +1,7 @@
 These options are used during [Character Management](./Character-Management).
 
+>  *Note: multiple options can be set at the same time*
+
 <br>
 
 ### `alias=""`

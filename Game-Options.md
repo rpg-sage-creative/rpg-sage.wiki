@@ -1,5 +1,7 @@
 These options are used during [Game Management](./Game-Management).
 
+>  *Note: multiple options can be set at the same time*
+
 <br>
 
 ### `crit=""` *(DnD5e and PF2e only)*
@@ -180,15 +182,4 @@ This adds the Users with the mentioned Role as Players of the Game.
 Examples:
 ```
 sage! game create name="Dragon Saga" players=" @DragonSagaPlayers "
-```
-
-<br>
-
-## *Note: multiple options can be set at the same time*
-
-Examples:
-```
-sage! game create name="Yo Joe" type="e20" dicesecret="hide" diceoutput="S"
-
-sage! game update name="Path Discovery" type="pf2e" crit="addmax" diceoutput="XX"
 ```

@@ -72,4 +72,7 @@ If you want, you can use RPG Sage in [Direct Messages](./DM).
 [Server Management](./Server-Management)
 - [Server Options](./Server-Options)
 
+[User Management](./User-Management)
+- [User Options](./User-Options)
+
 [Weather Generator](./Weather)

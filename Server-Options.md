@@ -1,5 +1,7 @@
 These options are used during [Server Management](./Server-Management).
 
+>  *Note: multiple options can be set at the same time*
+
 <br>
 
 ### `crit=""` *(DnD5e and PF2e only)*
@@ -119,13 +121,4 @@ Examples:
 ```
 sage! server update gameSystem="vtm5e"
 sage! server update gameSystem="pf2e"
-```
-
-<br>
-
-## *Note: multiple options can be set at the same time*
-
-Examples:
-```
-sage! server update gameSystem="pf2e" crit="addmax" diceoutput="XX"
 ```

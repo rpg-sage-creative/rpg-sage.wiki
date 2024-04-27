@@ -1,5 +1,7 @@
 These options are used during [Channel Management](./Channel-Management).
 
+>  *Note: multiple options can be set at the same time*
+
 <br>
 
 ### `crit=""` *(DnD5e and PF2e only)*
@@ -141,15 +143,4 @@ Examples:
 ```
 sage! channel update type="ooc"
 sage! channel update type="gm"
-```
-
-<br>
-
-## *Note: multiple options can be set at the same time*
-
-Examples:
-```
-sage! channel update type="e20" dicesecret="hide" diceoutput="S"
-
-sage! channel update type="pf2e" crit="addmax" diceoutput="XX"
 ```
