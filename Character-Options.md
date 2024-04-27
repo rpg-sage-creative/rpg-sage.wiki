@@ -1,4 +1,4 @@
-These options are set when configuring a Character, using the format `option="value"`.
+These options are used during [Character Management](./Character-Management).
 
 <br>
 

@@ -1,4 +1,4 @@
-These options are set when configuring a Channel, using the format `option="value"`.
+These options are used during [Channel Management](./Channel-Management).
 
 <br>
 

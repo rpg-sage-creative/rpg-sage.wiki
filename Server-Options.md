@@ -1,4 +1,4 @@
-These options are set when configuring a server, using the format `option="value"`.
+These options are used during [Server Management](./Server-Management).
 
 <br>
 

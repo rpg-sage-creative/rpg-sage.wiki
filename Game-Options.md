@@ -1,4 +1,4 @@
-These options are set when configuring a game, using the format `option="value"`.
+These options are used during [Game Management](./Game-Management).
 
 <br>
 
