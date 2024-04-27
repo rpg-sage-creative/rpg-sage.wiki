@@ -1,5 +1,3 @@
-# Channel Options
-
 These options are set when configuring a Channel, using the format `option="value"`.
 
 <br>

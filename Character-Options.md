@@ -1,5 +1,3 @@
-# Character Options
-
 These options are set when configuring a Character, using the format `option="value"`.
 
 <br>

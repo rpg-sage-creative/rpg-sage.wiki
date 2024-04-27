@@ -1,5 +1,3 @@
-# Server Options
-
 These options are set when configuring a server, using the format `option="value"`.
 
 <br>
