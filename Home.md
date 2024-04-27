@@ -69,4 +69,7 @@ If you want, you can use RPG Sage in [Direct Messages](./DM).
  - [Pathfinder 2e](./Pathfinder-2e)
  - [Pathfinder Society](./Pathfinder-Society)
 
+[Server Management](./Server-Management)
+- [Server Options](./Server-Options)
+
 [Weather Generator](./Weather)

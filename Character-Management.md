@@ -21,7 +21,7 @@ These commands are used to create, view, update, and delete a Character.
 
 Creating a Character requires a `name`.
 If you are creating a Companion or Minion, it also requires a `charName` to identify the parent character.
-All other settings are optional and are set using teh argument format of `setting="value"`.
+All other settings are optional and are set using the argument format of `option="value"`.
 Character Options are detailed [here](./Character-Options).
 
 Examples:

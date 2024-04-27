@@ -162,12 +162,12 @@ sage! game create name="Dragon Saga" players=" @DragonSagaPlayers "
 
 <br>
 
-### `type=""`
+### `gameSystem=""`
 ***
 
 This is the Game System, which determines how RPG Sage handles certain features, such as Dice and Search.
 
-Valid `type` values:
+Valid `gameSystem` values:
 - `CNC` Coyote & Crow
 - `DND5E` Dungeons & Dragons 5e
 - `E20` Essence 20 system (G.I. Joe, Power Rangers, Transformers, etc.)
@@ -180,8 +180,8 @@ Valid `type` values:
 
 Examples:
 ```
-sage! game update type="vtm5e"
-sage! game update type="pf2e"
+sage! game update gameSystem="vtm5e"
+sage! game update gameSystem="pf2e"
 ```
 
 <br>

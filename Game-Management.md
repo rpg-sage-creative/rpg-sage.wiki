@@ -1,30 +1,30 @@
-# Game Management
-
 These commands let a Server Owner, "SageAdmin", or "Game Admin" manage games.
 Once a user is added to a Game as a Game Master, they are allowed to manage their own game.
 
-## Game Lifecycle
+> Note: These commands do not work in an IC (in-character) channel, as those channels are designed to avoid clutter by only responding to Dialog and Dice commands.
+
+<br>
+
+# Game Lifecycle
 
 These commands are used to create, view, update, and archive a Game.
 
-### Create a Game
-***
+## Create a Game
 
 Creating a Game requires a `name`.
 If a channel is not provided, the current channel will be added to the game.
-All other settings are optional and are set using the argument format of `setting="value"`.
+All other settings are optional and are set using the argument format of `option="value"`.
 Game Options are detailed [here](./Game-Options).
 
 Example:
 ```
 sage! game create name="Dragon Saga: Questbound!"
-sage! game create name="Dragon Saga" game="dnd5e"
-sage! game create name="Questbound!" game="pf2e" dicesecret="gm"
-sage! game create name="Questbound, 2e!" game="pf2e" ic=" #qb-2e-ic " ooc=" #qb-2e-ooc " gm=" @Randal " players=" @QuestboundPlayers "
+sage! game create name="Dragon Saga" gameSystem="dnd5e"
+sage! game create name="Questbound!" gameSystem="pf2e" dicesecret="gm"
+sage! game create name="Questbound, 2e!" gameSystem="pf2e" ic=" #qb-2e-ic " ooc=" #qb-2e-ooc " gm=" @Randal " players=" @QuestboundPlayers "
 ```
 
-### View Game Details
-***
+## View Game Details
 
 This command displays information about the Game the current channel is a part of.
 It lists things like the Game's name, channels (and their types), and the users in the Game.
@@ -35,8 +35,7 @@ Example:
 sage! game details
 ```
 
-### Update a Game
-***
+## Update a Game
 
 This command allows you to change a Game's settings.
 Much like creating a Game, you only need to include the settings you want to change.
@@ -46,11 +45,10 @@ Game Options are detailed [here](./Game-Options).
 Examples:
 ```
 sage! game update name="Oops, all bards!"
-sage! game update game="pf2e" dicesecret="unset"
+sage! game update gameSystem="pf2e" dicesecret="unset"
 ```
 
-### Archive a Game
-***
+## Archive a Game
 
 This command lets you archive a Game.
 Archiving a Game tells RPG Sage that you are done with the Game, but it does not delete the Game from the system.
@@ -61,12 +59,13 @@ Example:
 sage! game archive
 ```
 
-## Channels
+<br>
+
+# Channels
 
 These commands are used to add or remove a Channel.
 
-### Add a Channel
-***
+## Add a Channel
 
 This command allows you to add a Channel to a Game.
 You should see the 👍 if successful, or 👎 if not.
@@ -79,8 +78,7 @@ sage! channel add #gm-only type="gm"
 sage! channel add #player-chat type="ooc" dicesecret="gm"
 ```
 
-### Remove a Channel
-***
+## Remove a Channel
 
 This command removes the referenced Channel(s) from its current Game.
 You should see the 👍 if successful, or 👎 if not.
@@ -91,12 +89,13 @@ sage! channel remove #player-chat
 sage! channel remove #player-chat #peanut-gallery
 ```
 
-## Game Masters
+<br>
+
+# Game Masters
 
 These commands let you add or remove Game Masters.
 
-### Add a Game Master
-***
+## Add a Game Master
 
 This command adds the referenced Users to the current Game as Game Masters.
 You should see the 👍 if successful, or 👎 if not.
@@ -107,8 +106,7 @@ sage! gm add @forever-gm
 sage! gm add @dunge @onmaster
 ```
 
-### Remove a Game Master
-***
+## Remove a Game Master
 
 This command removes the mentioned Game Master(s) from the current Game.
 You should see the 👍 if successful, or 👎 if not.
@@ -119,12 +117,13 @@ sage! gm remove @forever-gm
 sage! gm remove @dunge @onmaster
 ```
 
-## Players
+<br>
+
+# Players
 
 These commands let you add or remove Players.
 
-### Add a Player
-***
+## Add a Player
 
 This command adds the referenced Users to the current Game as Players.
 You should see the 👍 if successful, or 👎 if not.
@@ -135,8 +134,7 @@ sage! player add @bob-villa
 sage! player add @ren @stimpy
 ```
 
-### Remove a Player
-***
+## Remove a Player
 
 This command removes the mentioned Player(s)from the current Game.
 You should see the 👍 if successful, or 👎 if not.
@@ -147,7 +145,9 @@ sage! player remove @bob-villa
 sage! player remove @ren @stimpy
 ```
 
-## Characters
+<br>
+
+# Characters
 
 When Character Management commands are used within a Game, they only affect characters within that Game.
 Characters created in a Game cannot be accessed outside that Game.
@@ -156,7 +156,9 @@ Characters created outside a Game cannot be accessed from within one.
 You can read about Character Management [here](./Character-Management).
 
 
-## Dice Notifications *(aka Pings)*
+<br>
+
+# Dice Notifications *(aka Pings)*
 
 By default, RPG Sage will ping *(@Mention you)* when it responds to your dice commands. If you wish, you can toggle this notification on or off.
 
@@ -164,10 +166,3 @@ Example:
 ```
 sage! game toggle dice ping
 ```
-
-<br>
-
-### Game Management Notes
-***
-
-These commands do not work in an IC (in-character) channel, as those channels are designed to avoid clutter by only responding to Dialog and Dice commands.
