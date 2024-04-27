@@ -155,6 +155,16 @@ Characters created outside a Game cannot be accessed from within one.
 *"Used within a Game" simply means the command was used in a Channel that belongs to a Game.*
 You can read about Character Management [here](./Character-Management).
 
+
+## Dice Notifications *(aka Pings)*
+
+By default, RPG Sage will ping *(@Mention you)* when it responds to your dice commands. If you wish, you can toggle this notification on or off.
+
+Example:
+```
+sage! game toggle dice ping
+```
+
 <br>
 
 ### Game Management Notes
