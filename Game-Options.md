@@ -111,6 +111,30 @@ sage! game create name="Dragon Saga" ic=" #dragon-saga-ic "
 
 <br>
 
+### `gameSystem=""`
+***
+
+This is the Game System, which determines how RPG Sage handles certain features, such as Dice and Search.
+
+Valid `gameSystem` values:
+- `CNC` Coyote & Crow
+- `DND5E` Dungeons & Dragons 5e
+- `E20` Essence 20 system (G.I. Joe, Power Rangers, Transformers, etc.)
+- `PF1E` Pathfinder RPG
+- `PF2E` Pathfinder 2e
+- `QUEST` Quest RPG
+- `SF1E` Starfinder
+- `VTM5E` Vampire: The Masquerade (5e)
+- `NONE` *(default)*
+
+Examples:
+```
+sage! game update gameSystem="vtm5e"
+sage! game update gameSystem="pf2e"
+```
+
+<br>
+
 ### `gm=""` *(create only)*
 ***
 
@@ -156,30 +180,6 @@ This adds the Users with the mentioned Role as Players of the Game.
 Examples:
 ```
 sage! game create name="Dragon Saga" players=" @DragonSagaPlayers "
-```
-
-<br>
-
-### `gameSystem=""`
-***
-
-This is the Game System, which determines how RPG Sage handles certain features, such as Dice and Search.
-
-Valid `gameSystem` values:
-- `CNC` Coyote & Crow
-- `DND5E` Dungeons & Dragons 5e
-- `E20` Essence 20 system (G.I. Joe, Power Rangers, Transformers, etc.)
-- `PF1E` Pathfinder RPG
-- `PF2E` Pathfinder 2e
-- `QUEST` Quest RPG
-- `SF1E` Starfinder
-- `VTM5E` Vampire: The Masquerade (5e)
-- `NONE` *(default)*
-
-Examples:
-```
-sage! game update gameSystem="vtm5e"
-sage! game update gameSystem="pf2e"
 ```
 
 <br>
