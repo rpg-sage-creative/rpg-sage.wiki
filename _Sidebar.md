@@ -29,8 +29,8 @@
 
 **Other**
 
-[Terms of Service](./Terms-of-Service)
+[Terms of Service](https://rpgsage.io/terms.html)
 <br>
-[Privacy Policy](./Privacy-Policy)
+[Privacy Policy](https://rpgsage.io/privacy.html)
 
 [DM](./DM.md)
