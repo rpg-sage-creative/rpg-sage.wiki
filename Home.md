@@ -7,6 +7,8 @@
 
 RPG Sage is a Play-by-Post Discord bot designed to evoke the feel of a JRPG by using dialog boxes that include character profile pictures to help keep the game focused on the characters you are portraying.
 
+![Simple GM and PC Example](https://img.rpgsage.io/etc/SageDialog-SimpleGMnPC.png)
+
 First time? Get started with [Invite RPG Sage](./Invite-RPG-Sage), [Command Prefix](./Command-Prefix), [Admin Tiers](./Sage-Admin-Tiers), and [Direct Messages](./DM).
 
 Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Start), and [Essence 20 Demo](./Demo-E20).
