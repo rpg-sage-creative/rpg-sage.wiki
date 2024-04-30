@@ -1,4 +1,8 @@
-# Using Stats in Dice Rolls
+[Wiki Home](./Home)
+<br>
+Related Topics: [Character Management](./Channel-Management), [Manual Stats](./Manual-Stats), [Pathbuilder Stats](./Pathbuilder-Stats).
+
+# Stats in Dice Syntax
 `[1d20 + {character::statkey:default}]`
 
 `character`

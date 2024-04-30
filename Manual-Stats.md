@@ -1,4 +1,8 @@
-# Manual Stats in Dice Rolls
+[Wiki Home](./Home)
+<br>
+Related Topics: [Character Management](./Channel-Management), [Pathbuilder Stats](./Pathbuilder-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md).
+
+# Manual Stats
 
 When managing your Character, you can save pretty much any information you want as a "stat" by using the `pc stats` command.
 These stats are visible when you view your character details.
@@ -78,6 +82,8 @@ What happens if you link a Pathbuilder character and have or want manual stats? 
 
 When accessing a stat from your character, RPG Sage first checks your manual stats for the "key" you are using. If it doesn't find it, then it will check to see if you have a linked Pathbuilder character. If so, it will try to get the value from there. If nothing is found, then the whole entry `{pc::key}` will wind up in your dice roll to show you that it wasn't found.
 
+You can read more about Pathbuilder Stats [here](./Pathbuilder-Stats).
+
 <br>
 
 ## Nested Stats
@@ -96,3 +102,23 @@ sage! pc stats name="Rogue" dex="+4" level="3" prof.simple="+2" mod.dagger="{Rog
 ```
 [1d20 + 9 dagger atk]
 ```
+
+<br>
+
+## Hidden Stats
+
+When setting your character's stats, you may want to keep values hidden. For instance, the AC of an NPC. Well, surprise! RPG Sage will allow you to add spoilers to stats!
+
+> Note: This feature was intended for AC values of DnD / Pathfinder and their clones. It should work for any dice test, but it might get weird if you spoiler other stats.
+
+Example:
+```
+sage! npc stats name="Gobbo" ac="||15||"
+```
+
+Usage:
+```
+[1d20 + 5 ac="{Gobbo::ac}"]
+```
+
+When displaying the Dice results, the success/failure should be displayed as normal. Instead of showing the AC, however, the results will include `??` where the AC should otherwise be.

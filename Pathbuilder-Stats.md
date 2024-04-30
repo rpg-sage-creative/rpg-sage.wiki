@@ -1,4 +1,8 @@
-# Pathbuilder Stats in Dice Rolls
+[Wiki Home](./Home)
+<br>
+Related Topics: [Character Management](./Channel-Management), [Manual Stats](./Manual-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md).
+
+# Pathbuilder Stats
 
 When using a linked Pathbuilder import, you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
 
