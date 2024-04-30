@@ -1,44 +1,19 @@
-Welcome to the RPG Sage Wiki.
+[Wiki Home](./Home)
+| [Feature Guide](./Feature-Guide)
+| [Quick Start](./Quick-Start)
+| [E20 Demo](./Demo-E20 "Essence 20 Demo")
 
-If you are new, check out our [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Start), and [Essence 20 Demo](./Demo-E20).
+### Welcome to the RPG Sage Wiki.
 
-<br>
+RPG Sage is a Play-by-Post Discord bot designed to evoke the feel of a JRPG by using dialog boxes that include character profile pictures to help keep the game focused on the characters you are portraying.
 
-# @TODO List
+First time? Get started with [Invite RPG Sage](./Invite-RPG-Sage), [Command Prefix](./Command-Prefix), [Admin Tiers](./Sage-Admin-Tiers), and [Direct Messages](./DM).
 
-1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
-
-2. Reformat to work better as a wiki *(vs previous docs page)*
-
-3. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
-
-4. Add more images!
-
-*Add new tasks or missing content to this list as needed*
+Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Start), and [Essence 20 Demo](./Demo-E20).
 
 <br>
 
-# Getting Started
-
-### Invite RPG Sage
-
-If you haven't already, [Invite RPG Sage](./Invite-RPG-Sage) to your server.
-
-### Command Prefix
-
-If you want the [Command Prefix](./Command-Prefix) to be optional, unset it.
-
-### Configure Sage Admins
-
-If you want to configure RPG Sage [Admin Tiers](./Sage-Admin-Tiers), do so now.
-
-### Enable Direct Messages
-
-If you want, you can use RPG Sage in [Direct Messages](./DM).
-
-<br>
-
-# Reference
+# Table of Contents
 
 [Channel Management](./Channel-Management)
 - [Channel Options](./Channel-Options)
@@ -76,3 +51,17 @@ If you want, you can use RPG Sage in [Direct Messages](./DM).
 - [User Options](./User-Options)
 
 [Weather Generator](./Weather)
+
+<br>
+
+# @TODO List
+
+1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
+
+2. Reformat to work better as a wiki *(vs previous docs page)*
+
+3. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
+
+4. Add more images!
+
+*Add new tasks or missing content to this list as needed*
