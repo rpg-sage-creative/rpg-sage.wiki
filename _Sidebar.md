@@ -1,11 +1,10 @@
 **RPG Sage Links**
 
-[Home](https://rpgsage.io)
+[Wiki Home](https://github.com/rpg-sage-creative/rpg-sage/wiki)
 <br>
-
-[Repo](https://github.com/rpg-sage-creative/rpg-sage)
+[GitHub Repo](https://github.com/rpg-sage-creative/rpg-sage)
 <br>
-[Wiki](https://github.com/rpg-sage-creative/rpg-sage/wiki)
+[rpgsage.io](https://rpgsage.io)
 
 
 [Patreon](https://www.patreon.com/rpgsage)
@@ -33,3 +32,5 @@
 [Terms of Service](./Terms-of-Service)
 <br>
 [Privacy Policy](./Privacy-Policy)
+
+[DM](./DM.md)
