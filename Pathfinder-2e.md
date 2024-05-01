@@ -10,7 +10,7 @@ These commands return DC information for Pathfinder 2e. You can get a Simple DC 
 Valid proficiency values:
 - `U` or `Untrained`
 - `T` or `Trained`
-- `E` or `Expoert`
+- `E` or `Expert`
 - `M` or `Master`
 - `L` or `Legendary`
 
