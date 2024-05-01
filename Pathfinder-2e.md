@@ -16,17 +16,14 @@ Valid proficiency values:
 
 Simple DC Examples:
 ```
+sage! simple dcs
 sage! simple dc t
 sage! simple dc trained
 ```
 
-DCs by Level Example:
+DCs by Level Examples:
 ```
 sage! dcs by level
-```
-
-DC by Level Example:
-```
 sage! dc by level 5
 ```
 
@@ -101,21 +98,21 @@ sage! arcane cantrips
 
 1st Level; Arcane Spells and Divine Spells:
 ```
-sage! spells 1st +arcane +divine
+sage! spells 1st arcane +divine
 ```
 1st Level; Arcane Spells that are not Divine Spells:
 ```
-sage! spells 1 +arcane -divine
+sage! spells 1 arcane -divine
 ```
 1st Level; Spells that are Arcane *and* Divine Spells:
 ```
-sage! spells 1 +arcane &divine
+sage! spells 1 arcane &divine
 ```
 *Note: The command is progressive/additive, so you need to be careful.*
 
 3rd Level; Spells that are Arcane *and* Primal, without spells that are Occult
 ```
-sage! spells 3 +arcane &primal -occult
+sage! spells 3 arcane &primal -occult
 ```
 
 ### Focus Spells Lists
