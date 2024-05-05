@@ -83,7 +83,7 @@ You can have as many or as few game masters as you want.
 
 ### Add the Players:
 ```
-sage! game update players=" @Player1Mention @Player2Mention @Player3Mention @Player4Mention "
+sage! game update players=" @Player1Mention "
 ```
 You can have as many or as few players as you want.
 
