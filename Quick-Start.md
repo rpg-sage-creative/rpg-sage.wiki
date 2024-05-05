@@ -89,7 +89,9 @@ You can have as many or as few players as you want.
 
 > Note: You can combine all of these steps into a single create command!
 ```
-sage! game create name="My Game" gameSystem="pf2e" gm=" #my-game-gm " ic=" #my-game-ic " ooc=" #my-game-ooc " gms=" @GmMention " players=" @Player1Mention @Player2Mention "
+sage! game create name="My Game" gameSystem="pf2e"
+ gm=" #my-game-gm " ic=" #my-game-ic " ooc=" #my-game-ooc "
+  gms=" @GmMention " players=" @Player1Mention @Player2Mention "
 ```
 
 ## Adding Characters
