@@ -4,39 +4,51 @@ These options are used during [Game Management](./Game-Management).
 
 <br>
 
-### `crit=""` *(DnD5e and PF2e only)*
-***
-
-This sets how Critical Hit damage is calculated.
-
-Valid `crit` values:
-- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
-- `ROLLTWICE` rolls the damage twice and adds the results together.
-- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
-- `UNSET` uses the crit method inherited from either the Game or the Server.
-
-Examples:
-```
-sage! game update crit="addmax"
-sage! game update crit="unset"
-```
-
-<br>
-
-### `dialogType=""`
+### `dialogPost=""`
 ***
 
 This determines how RPG Sage's dialog posts are handled.
 
-Valid `dialogType` values:
+Valid `dialogPost` values:
 - `EMBED` uses an embed that includes the character's avatar on the right. *(default)*
 - `POST` uses a simple message post some screen readers cannot read Discord embeds.
-- `UNSET` uses the dialogtype method inherited from either the User, Game, or Server.
+- `UNSET` uses the dialogPost method inherited from either the User, Game, or Server.
 
 Examples:
 ```
-sage! game update dialogtype="post"
-sage! game update dialogtype="unset"
+sage! game update dialogPost="post"
+sage! game update dialogPost="unset"
+```
+
+<br>
+
+### `dialogTo=""`
+***
+
+This is the Channel you want all Dialog in the Game to be posted to, regardless of where you post it from.
+
+Example:
+```
+sage! game update dialogTo=" #dialog-only "
+```
+
+<br>
+
+### `diceCrit=""` *(DnD5e and PF2e only)*
+***
+
+This sets how Critical Hit damage is calculated.
+
+Valid `diceCrit` values:
+- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
+- `ROLLTWICE` rolls the damage twice and adds the results together.
+- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
+- `UNSET` uses the diceCrit method inherited from either the Game or the Server.
+
+Examples:
+```
+sage! game update diceCrit="addmax"
+sage! game update diceCrit="unset"
 ```
 
 <br>
@@ -113,6 +125,18 @@ sage! game update diceTo=" #Dice-Only "
 
 <br>
 
+### `gmCharName=""`
+***
+
+This sets the diplay name of the Game Master special NPC used by the `gm::` Dialog.
+
+Example:
+```
+sage! game update gmCharName="Narrator"
+```
+
+<br>
+
 ### `gameSystem=""`
 ***
 
@@ -137,7 +161,7 @@ sage! game update gameSystem="pf2e"
 
 <br>
 
-### `gm=""` *(create only)*
+### `gm=""`
 ***
 
 This adds the User mentioned as a Game Master of the new Game.
@@ -149,7 +173,21 @@ sage! game create name="Dragon Saga" gm=" @Randal "
 
 <br>
 
-### `ic=""` *(create only)*
+### `gms=""`
+***
+
+This adds the Users as Game Masters of the Game.
+If a Role is given, the Role's Users are added as a Game Masters of the Game.
+
+Examples:
+```
+sage! game create name="Dragon Saga" gms=" @GameMaster "
+sage! game create name="Dragon Saga" gms=" @DragonSagaGameMasters "
+```
+
+<br>
+
+### `ic=""`
 ***
 
 This adds the Channel referenced as an In-Character Channel of the Game.
@@ -174,7 +212,7 @@ sage! game update name="Questbound"
 
 <br>
 
-### `ooc=""` *(create only)*
+### `ooc=""`
 ***
 
 This adds the Channel referenced as an Out-of-Character Channel of the Game.
@@ -186,12 +224,27 @@ sage! game create name="Dragon Saga" ooc=" #dragon-saga-ooc "
 
 <br>
 
-### `players=""` *(create only)*
+### `players=""`
 ***
 
-This adds the Users with the mentioned Role as Players of the Game.
+This adds the Users as Players of the Game.
+If a Role is given, the Role's Users are added as a Players of the Game.
 
 Examples:
 ```
+sage! game create name="Dragon Saga" players=" @Player1 @Player2 "
 sage! game create name="Dragon Saga" players=" @DragonSagaPlayers "
+```
+
+<br>
+
+### `remove=""` *(update only)*
+***
+
+When updating a Game, any Players, Game Masters, or Channels mentioned or referenced in the `remove` command will be removed from the Game.
+
+Examples:
+```
+sage! game update remove=" #old-ic #old-ooc "
+sage! game update remove=" @RemovedPlayer @RemovedGameMaster "
 ```

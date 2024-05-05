@@ -30,14 +30,14 @@ Valid Season Values *(Tropical Climate)*:
 Examples:
 ```
 sage! weather
-sage! weather highland
-sage! weather summer
-sage! weather tropical wet
-sage! weather cold sealevel winter
+sage! weather elevation="highland"
+sage! weather season="summer"
+sage! weather climate="tropical" season="wet"
+sage! weather climate=cold elevation=sealevel season=winter
 ```
 
 Slash Command:
 ```
-/sage weather climate: elevation: season:
+/sag-weather climate: elevation: season:
 ```
 

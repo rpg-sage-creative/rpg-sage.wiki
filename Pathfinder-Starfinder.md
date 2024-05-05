@@ -22,13 +22,12 @@ This command lists information about the calendars used in Pathfinder and Starfi
 
 Example:
 ```
-sage! cal
-sage! calendar
+sage! finder calendar
 ```
 
 Slash Command:
 ```
-/sage finder calendar
+/sage-finder calendar
 ```
 
 ### Date
@@ -38,19 +37,19 @@ This command accepts a date (YYYY-MM-DD) and returns that date as it would be on
 Valid origin values:
 - `Earth`
 - `Golarion`
-- `Absalom` *(short for Absalom Station)*
+- `Absalom Station`
 
 Examples:
 ```
-sage! date 1980-01-31
-sage! date 4300-03-01 Golarion
-sage! date 0427-01-01 Absalom
+sage! finder date date="1980-01-31"
+sage! finder date date="4300-03-01" origin="Golarion"
+sage! finder date date="0427-01-01" origin="Absalom Station"
 ```
 *Notes: Year must be 4 digits, including a leading zero for some years if needed.*
 
 Slash Command:
 ```
-/sage finder date
+/sage-finder date
 ```
 
 ### Today
@@ -59,7 +58,7 @@ A shortcut for the `date` command above that uses the current date.
 
 Example:
 ```
-sage! today
+sage! finder today
 ```
 *Notes: Date used is from Pacific timezone*
 

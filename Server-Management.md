@@ -22,7 +22,7 @@ Server Options are detailed [here](./Server-Options).
 
 Examples:
 ```
-sage! server update gameSystem="pf2e" crit="rolltwice"
+sage! server update gameSystem="pf2e" diceCrit="rolltwice"
 sage! server update diceoutput="L" dicepost="post"
 ```
 

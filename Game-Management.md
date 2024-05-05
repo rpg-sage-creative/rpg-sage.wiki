@@ -3,6 +3,8 @@ Once a user is added to a Game as a Game Master, they are allowed to manage thei
 
 > Note: These commands do not work in an IC (in-character) channel, as those channels are designed to avoid clutter by only responding to Dialog and Dice commands.
 
+> Note: When creating, updated, or viewing a Game, RPG Sage will also attempt to confirm it has all the Discord Permissions it needs to perform its tasks correctly. You may get a prompt asking if you want it to fix these permissions, and upon clicking Yes you may get a notification that it failed. In that case, you will need to get an admin in your Discord Server to help you out. Similarly, Sage detects when some other bots are present in the Game Channels and may ask if you want them blocked.
+
 <br>
 
 # Game Lifecycle
@@ -16,12 +18,15 @@ If a channel is not provided, the current channel will be added to the game.
 All other settings are optional and are set using the argument format of `option="value"`.
 Game Options are detailed [here](./Game-Options).
 
-Example:
+Examples:
 ```
 sage! game create name="Dragon Saga: Questbound!"
+
 sage! game create name="Dragon Saga" gameSystem="dnd5e"
-sage! game create name="Questbound!" gameSystem="pf2e" dicesecret="gm"
-sage! game create name="Questbound, 2e!" gameSystem="pf2e" ic=" #qb-2e-ic " ooc=" #qb-2e-ooc " gm=" @Randal " players=" @QuestboundPlayers "
+
+sage! game create name="Questbound!" gameSystem="pf2e" diceSecret="gm"
+
+sage! game create name="Questbound, 2e!" gameSystem="pf2e" ic=" #qb-2e-ic " ooc=" #qb-2e-ooc " gms=" @Randal " players=" @QuestboundPlayers "
 ```
 
 ## View Game Details
@@ -69,13 +74,11 @@ These commands are used to add or remove a Channel.
 
 This command allows you to add a Channel to a Game.
 You should see the 👍 if successful, or 👎 if not.
-You may set the Channel's type and other options at the same time.
-Channel Options are detailed [here](./Channel-Options).
 
 Examples:
 ```
-sage! channel add #gm-only type="gm"
-sage! channel add #player-chat type="ooc" dicesecret="gm"
+sage! game update gm=" #gm-only "
+sage! game update ooc=" #player-chat "
 ```
 
 ## Remove a Channel
@@ -85,8 +88,8 @@ You should see the 👍 if successful, or 👎 if not.
 
 Examples:
 ```
-sage! channel remove #player-chat
-sage! channel remove #player-chat #peanut-gallery
+sage! game update remove=" #player-chat "
+sage! game update remove=" #player-chat #peanut-gallery "
 ```
 
 <br>
@@ -102,8 +105,8 @@ You should see the 👍 if successful, or 👎 if not.
 
 Examples:
 ```
-sage! gm add @forever-gm
-sage! gm add @dunge @onmaster
+sage! game update gms=" @forever-gm "
+sage! game update gms=" @dunge @onmaster "
 ```
 
 ## Remove a Game Master
@@ -113,8 +116,8 @@ You should see the 👍 if successful, or 👎 if not.
 
 Examples:
 ```
-sage! gm remove @forever-gm
-sage! gm remove @dunge @onmaster
+sage! game update remove=" @forever-gm "
+sage! game update remove=" @dunge @onmaster "
 ```
 
 <br>
@@ -130,8 +133,8 @@ You should see the 👍 if successful, or 👎 if not.
 
 Examples:
 ```
-sage! player add @bob-villa
-sage! player add @ren @stimpy
+sage! game update players=" @bob-villa "
+sage! game update players=" @ren @stimpy "
 ```
 
 ## Remove a Player
@@ -141,8 +144,8 @@ You should see the 👍 if successful, or 👎 if not.
 
 Examples:
 ```
-sage! player remove @bob-villa
-sage! player remove @ren @stimpy
+sage! game update remove=" @bob-villa "
+sage! game update remove=" @ren @stimpy "
 ```
 
 <br>

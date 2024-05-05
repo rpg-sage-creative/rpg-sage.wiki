@@ -26,21 +26,21 @@ Color values are expected to be in hexidecimal format, such as `#FF00AA`.
 
 Example:
 ```
-sage! color get Dice
+sage! color get type="Dice"
 ```
 
 ## Set Color
 
 Example:
 ```
-sage! color set GameMaster #FF00FF
+sage! color set type="GameMaster" color="#FF00FF"
 ```
 
 ## Unset (Reset) Color
 
 Example:
 ```
-sage! color unset GameMaster
+sage! color unset type="GameMaster"
 ```
 
 ## List All Colors

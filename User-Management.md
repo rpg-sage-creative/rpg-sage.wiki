@@ -22,7 +22,7 @@ User Options are detailed [here](./User-Options).
 
 Example:
 ```
-sage! user update dialogType="post"
+sage! user update dialogPostType="post"
 sage! user update sagePostType="embed"
 ```
 

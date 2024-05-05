@@ -12,8 +12,8 @@ When the commands below are used inside a Game Channel, they are accessing the G
 To see the entire list of Emohi used by RPG Sage, simply use the `emoji list` command below.
 
 Some Common Emoji Types:
-- `success` for dice test results
-- `failure` for dice test results
+- `DieSuccess` for dice test results
+- `DieFailure` for dice test results
 
 Emoji values can be raw emoji characters as well as discord custom emoji.
 
@@ -21,21 +21,21 @@ Emoji values can be raw emoji characters as well as discord custom emoji.
 
 Example:
 ```
-sage! emoji get success
+sage! emoji get type="DieSuccess"
 ```
 
 ## Set Emoji
 
 Example:
 ```
-sage! emoji set failure 😭
+sage! emoji set type="DieFailure" emoji="😭"
 ```
 
 ## Unset (Reset) Emoji
 
 Example:
 ```
-sage! emoji unset failure
+sage! emoji unset type="DieFailure"
 ```
 
 ## List All Emoji

@@ -4,5 +4,5 @@ This command will cause RPG Sage to send you a direct message, allowing you to i
 
 Slash Command:
 ```
-/sage dm
+/sage-dm
 ```

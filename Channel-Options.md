@@ -4,39 +4,39 @@ These options are used during [Channel Management](./Channel-Management).
 
 <br>
 
-### `crit=""` *(DnD5e and PF2e only)*
-***
-
-This sets how Critical Hit damage is calculated.
-
-Valid `crit` values:
-- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
-- `ROLLTWICE` rolls the damage twice and adds the results together.
-- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
-- `UNSET` uses the crit method inherited from either the Game or the Server.
-
-Examples:
-```
-sage! channel update crit="addmax"
-sage! channel update crit="unset"
-```
-
-<br>
-
-### `dialogType=""`
+### `dialogPost=""`
 ***
 
 This determines how RPG Sage's dialog posts are handled.
 
-Valid `dialogType` values:
+Valid `dialogPost` values:
 - `EMBED` uses an embed that includes the character's avatar on the right. *(default)*
 - `POST` uses a simple message post some screen readers cannot read Discord embeds.
-- `UNSET` uses the dialogtype method inherited from either the User, Game, or Server.
+- `UNSET` uses the dialogPost method inherited from either the User, Game, or Server.
 
 Examples:
 ```
-sage! channel update dialogtype="post"
-sage! channel update dialogtype="unset"
+sage! channel update dialogPost="post"
+sage! channel update dialogPost="unset"
+```
+
+<br>
+
+### `diceCrit=""` *(DnD5e and PF2e only)*
+***
+
+This sets how Critical Hit damage is calculated.
+
+Valid `diceCrit` values:
+- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
+- `ROLLTWICE` rolls the damage twice and adds the results together.
+- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
+- `UNSET` uses the diceCrit method inherited from either the Game or the Server.
+
+Examples:
+```
+sage! channel update diceCrit="addmax"
+sage! channel update diceCrit="unset"
 ```
 
 <br>
@@ -113,12 +113,12 @@ sage! channel update diceTo=" #Dice-Only "
 
 <br>
 
-### `gameType=""` *(Non-Game Channels only)*
+### `gameSystem=""` *(Non-Game Channels only)*
 ***
 
 This is the Game System, which determines how RPG Sage handles certain features, such as Dice and Search.
 
-Valid `gameType` values:
+Valid `gameSystem` values:
 - `CNC` Coyote & Crow
 - `DND5E` Dungeons & Dragons 5e
 - `E20` Essence 20 system (G.I. Joe, Power Rangers, Transformers, etc.)
@@ -131,8 +131,8 @@ Valid `gameType` values:
 
 Examples:
 ```
-sage! channel update gametype="vtm5e"
-sage! channel update gametype="pf2e"
+sage! channel update gameSystem="vtm5e"
+sage! channel update gameSystem="pf2e"
 ```
 
 <br>
@@ -145,8 +145,9 @@ This sets the type of channel, which determines how RPG Sage handles certain fea
 Valid `type` values:
 - `IC` (In Character) *only Dialog and Dice are allowed for GMs and Players*
 - `OOC` (Out of Character) *all Sage commands are allowed for GMs and Players*
-- `MISC` (Miscellaneous) *all Sage commands are allowed for GMs and Players*
 - `GM` (Game Master) *all Sage commands are allowed for GMs*
+- `DICE` (Dice) *only Dice commands are allowed for GMs and Players*
+- `MISC` (Miscellaneous) *all Sage commands are allowed for GMs and Players*
 - `UNSET` tells Sage that this isn't a specific channel type
 
 *Note: A GM only channel is where secret dice rolls are sent!*

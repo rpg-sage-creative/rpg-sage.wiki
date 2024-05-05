@@ -50,42 +50,47 @@ sage! game create name="My Game"
 
 ![Create Game Example](https://rpgsage.io/images/docs/game-create-my-game.jpg)
 
-### Update the game's type: *(optional step)*
+### Update the Game System: *(optional step)*
 ```
-sage! game set type="PF2E"
+sage! game update gameSystem="PF2E"
 ```
 Find valid game type values [here](./Game-Options.md).
 
 ### Update the channel type to Game Master:
 ```
-sage! channel set type="GM"
+sage! channel update type="GM"
 ```
 This enables all commands for game masters while ignoring players.
 *(RPG Sage assumes players don't have access to this channel.)*
 
-### Add the In Character channel:
+### Add the In Character and Out of Character channels:
 ```
-sage! channel add #my-game-ic type="IC"
+sage! game update ic=" #my-game-ic "
 ```
 This allows game masters and players to use dialog and dice.
 
 ### Add the Out of Character channel:
 ```
-sage! channel add #my-game-ooc type="OOC"
+sage! game update ooc=" #my-game-ooc "
 ```
 This allows game masters and players access to all of the features.
 
 ### Add the Game Master(s):
 ```
-sage! gm add @GmMention
+sage! game update gms=" @GmMention "
 ```
 You can have as many or as few game masters as you want.
 
 ### Add the Players:
 ```
-sage! player add @Player1Mention @Player2Mention @Player3Mention @Player4Mention
+sage! game update players=" @Player1Mention @Player2Mention @Player3Mention @Player4Mention "
 ```
 You can have as many or as few players as you want.
+
+> Note: You can combine all of these steps into a single create command!
+```
+sage! game create name="My Game" gameSystem="pf2e" gm=" #my-game-gm " ic=" #my-game-ic " ooc=" #my-game-ooc " gms=" @GmMention " players=" @Player1Mention @Player2Mention "
+```
 
 ## Adding Characters
 

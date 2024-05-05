@@ -4,20 +4,20 @@ These options are used during [User Management](./User-Management).
 
 <br>
 
-### `dialogType=""`
+### `dialogPostType=""`
 ***
 
 This determines how RPG Sage's dialog posts are handled.
 
-Valid `dialogType` values:
+Valid `dialogPostType` values:
 - `EMBED` uses an embed that includes the character's avatar on the right. *(default)*
 - `POST` uses a simple message post some screen readers cannot read Discord embeds.
-- `UNSET` uses the dialogtype method inherited from either the User, Game, or Server.
+- `UNSET` uses the dialogPostType method inherited from either the User, Game, or Server.
 
 Examples:
 ```
-sage! user update dialogtype="post"
-sage! user update dialogtype="unset"
+sage! user update dialogPostType="post"
+sage! user update dialogPostType="unset"
 ```
 
 <br>
@@ -37,3 +37,17 @@ Examples:
 sage! user update sagePostType="post"
 sage! user update sagePostType="unset"
 ```
+
+<br>
+
+### `orgPlayId=""`
+***
+
+This stores your Paizo Organized Play Id.
+
+Example:
+```
+sage! user update orgPlayId="123456"
+```
+
+> Note: This is currently a convenience, but also will be linked to characters that you give a PFS char number to in the future to help GMs with reporting.

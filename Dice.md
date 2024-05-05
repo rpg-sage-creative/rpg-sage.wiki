@@ -207,12 +207,26 @@ Example:
 
 <br>
 
+# Dice Tester
+
+If you ever get a bad string of dice results and want to see how RPG Sage's Dice perform across thousands of rolls ... try this!
+
+Valid `die` values: `2`, `3`, `4`, `6`, `8`, `10`, `12`, `20`
+
+Examples:
+```
+sage! dice test die="6"
+sage! dice test die="20"
+```
+
+<br>
+
 # Table Roller
 
 RPG Sage can roll on tables in one of two ways:
 - Embedded: Your table is embedded in your macro
-<!-- - External: You provide a url to a TSV formatted table
-<br>*(This is most often a Google Sheet using "publish to web" set to TSV.)* -->
+- External: You provide a url to a TSV formatted table
+<br>*(This is most often a Google Sheet using "publish to web" set to TSV.)*
 
 The Table roller expects each possible result to be on its own line, with the following values:
 - Die roll or range

@@ -34,7 +34,7 @@ sage! dc by spell level 2
 
 Slash Command:
 ```
-/sage pf2e dcs
+/sage-pf2e dcs
 ```
 
 ## Lists

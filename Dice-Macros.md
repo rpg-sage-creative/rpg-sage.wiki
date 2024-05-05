@@ -22,6 +22,7 @@ Examples:
 ```
 sage! macro set name="BobScythe" dice="[1d20+3 atk; 1d10 S dmg]"
 sage! macro set name="BobScythe" cat="Bob the Farmer" dice="[1d20+3 atk; 1d10 S dmg]"
+sage! macro set name="TableRoll" table="https://url_to_tsv_table_content"
 ```
 
 Usage:

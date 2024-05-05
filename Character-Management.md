@@ -27,9 +27,9 @@ Character Options are detailed [here](./Character-Options).
 Examples:
 ```
 sage! pc create name="Bob the Fighter"
-sage! companion create name="Stan the Squire" charName="Bob the Fighter"
+sage! companion create charName="Bob the Fighter" name="Stan the Squire"
 sage! npc create name="Gobbo the Goblin"
-sage! minion create name="Sluggo" charName="Gobbo the Goblin"
+sage! minion create charName="Gobbo the Goblin" name="Sluggo"
 ```
 
 ### View Character Details
@@ -43,16 +43,17 @@ Game Masters can get details on all Characters in the Game.
 Examples:
 ```
 sage! pc details name="Bob the Fighter"
-sage! companion details name="Stan the Squire"
+sage! companion details charname="Bob the Fighter" name="Stan the Squire"
 sage! npc details name="Gobbo the Goblin"
-sage! minion details name="Sluggo" charName="Gobbo the Goblin"
+sage! minion details charName="Gobbo the Goblin" name="Sluggo"
 ```
 
 *Note: In a Game, where a Player can have only 1 PC, they do not have to provide the name when viewing their PC's details.*
 
-Example:
+Examples:
 ```
 sage! pc details
+sage! companion details name="Stan the Squire"
 ```
 
 ### Update a Character
@@ -83,6 +84,7 @@ This command lets you delete the named Character.
 
 Examples:
 ```
+sage! companion delete charName="Bob the Fighter" name="Stan the Squire"
 sage! pc delete name="Bob the Fighter"
 sage! npc delete name="Gobbo the Goblin"
 ```
@@ -95,10 +97,16 @@ These commands allow you to turn Auto Dialog on and off.
 
 This command turns on Auto Dialog for the given Character in the given Channel (or the current Channel if one isn't given).
 You can specify more than one Channel.
+You can specify `dialogPostType=` if you wish.
+
+Valid `dialogPostType` values:
+- `Post`
+- `Embed`
 
 Examples:
 ```
 sage! pc auto on
+sage! pc auto on dialogPostType="Post"
 sage! npc auto on name="Gobbo the Goblin" #goblin-campfire
 sage! gm auto on #main-ic #lore-dump
 ```
@@ -137,13 +145,13 @@ This command currently only works with:
 
 Slash Command:
 ```
-/sage import pathbuilder2e-id:
-/sage import e20-pdf:
+/sage-import pathbuilder-2e id:
+/sage-import essence20 pdf:
 ```
 Options:
 ```
-/sage import pathbuilder2e-id: pin: attach:
-/sage import e20-pdf: pin: attach:
+/sage-import pathbuilder-2e id: pin: attach:
+/sage-import essence20 pdf: pin: attach:
 ```
 
 `pin` *(optional)*
@@ -153,6 +161,19 @@ If this value is set to `true` then the imported character will be pinned in the
 `attach` *(optional)*
 <br>
 If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
+
+### Reimporting Characters
+
+You can update an imported character sheet by replying to it with the id or pdf you wish to replace it with.
+
+Pathbuilder 2e Example:
+```
+sage! reimport id="123456"
+```
+Essence 20 Example:
+```
+sage! reimport pdf="https://url_to_updated_character.pdf"
+```
 
 ## Character Lists
 

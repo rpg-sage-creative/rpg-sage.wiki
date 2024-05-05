@@ -4,39 +4,39 @@ These options are used during [Server Management](./Server-Management).
 
 <br>
 
-### `crit=""` *(DnD5e and PF2e only)*
-***
-
-This sets how Critical Hit damage is calculated.
-
-Valid `crit` values:
-- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
-- `ROLLTWICE` rolls the damage twice and adds the results together.
-- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
-- `UNSET` uses the crit method inherited from either the Game or the Server.
-
-Examples:
-```
-sage! server update crit="addmax"
-sage! server update crit="unset"
-```
-
-<br>
-
-### `dialogType=""`
+### `dialogPost=""`
 ***
 
 This determines how RPG Sage's dialog posts are handled.
 
-Valid `dialogType` values:
+Valid `dialogPost` values:
 - `EMBED` uses an embed that includes the character's avatar on the right. *(default)*
 - `POST` uses a simple message post some screen readers cannot read Discord embeds.
-- `UNSET` uses the dialogtype method inherited from either the User, Game, or Server.
+- `UNSET` uses the dialogPost method inherited from either the User, Game, or Server.
 
 Examples:
 ```
-sage! server update dialogtype="post"
-sage! server update dialogtype="unset"
+sage! server update dialogPost="post"
+sage! server update dialogPost="unset"
+```
+
+<br>
+
+### `diceCrit=""` *(DnD5e and PF2e only)*
+***
+
+This sets how Critical Hit damage is calculated.
+
+Valid `diceCrit` values:
+- `TIMESTWO` rolls the dice and multiplies the results x2. *(default)*
+- `ROLLTWICE` rolls the damage twice and adds the results together.
+- `ADDMAX` rolls the dice once and then adds max damage to the result. *(RPG Sage House Rule)*
+- `UNSET` uses the diceCrit method inherited from either the Game or the Server.
+
+Examples:
+```
+sage! server update diceCrit="addmax"
+sage! server update diceCrit="unset"
 ```
 
 <br>
