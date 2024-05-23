@@ -113,18 +113,6 @@ sage! game update dicesecret="unset"
 
 <br>
 
-### `diceTo=""`
-***
-
-This tells RPG Sage to send the results of any Dice rolled in the Game to the given Channel instead of the Channel they were rolled in. Secret Dice will still adhere to the settings of `diceSecret` (if set) and go to the appropriate GM channel if configured to do so.
-
-Example:
-```
-sage! game update diceTo=" #Dice-Only "
-```
-
-<br>
-
 ### `gmCharName=""`
 ***
 
