@@ -66,6 +66,7 @@ Arrow Character Equivalents:
 - ↖, ⬆, ↗, ⬅, ➡, ↙, ⬇, ↘
 
 Movement Examples:
+<br/>*(you must reply to the map's message for Sage to know which map you are moving on)*
 ```
 sage! map move [S S S SE]
 sage! map move [N NE E NE E]
