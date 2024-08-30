@@ -48,7 +48,7 @@ sage! npc details name="Gobbo the Goblin"
 sage! minion details charName="Gobbo the Goblin" name="Sluggo"
 ```
 
-*Note: In a Game, where a Player can have only 1 PC, they do not have to provide the name when viewing their PC's details.*
+*Note: In a Game, where a Player has only 1 PC, they do not have to provide the name when viewing their PC's details.*
 
 Examples:
 ```
@@ -69,11 +69,12 @@ sage! pc update name="Bob the Fighter" color="#01AB99"
 sage! npc update name="Gobbo the Goblin" alias="GG"
 ```
 
-*Note: In a Game, where a Player can have only 1 PC, they do not have to provide the name when viewing their PC's details.*
+*Note: In a Game, where a Player has only 1 PC, they do not have to provide the name when updating their PC. Similarly, GMs do not have to include the name when updating the GM Character.*
 
 Example:
 ```
 sage! pc update alias="BoB"
+sage! gm update newName="Dragon Master"
 ```
 
 ### Delete a Character

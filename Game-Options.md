@@ -113,15 +113,16 @@ sage! game update dicesecret="unset"
 
 <br>
 
-### `gmCharName=""`
+### `gmCharName=""` *(create only)*
 ***
 
-This sets the diplay name of the Game Master special NPC used by the `gm::` Dialog.
+This sets the diplay name of the GM Character (Game Master special NPC) used by the `gm::` Dialog.
 
 Example:
 ```
-sage! game update gmCharName="Narrator"
+sage! game create name="Dragon Story" gmCharName="Dragon Master"
 ```
+> This command can *only* be used to set the name of the GM Character when creating a **new** Game. To update the GM Character's name, you must instead use the `sage!gm update` command found [here](./Character-Management#update-a-character).
 
 <br>
 
