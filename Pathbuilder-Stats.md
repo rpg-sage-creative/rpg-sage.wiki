@@ -1,6 +1,6 @@
 [Wiki Home](./Home)
 <br>
-Related Topics: [Character Management](./Channel-Management), [Manual Stats](./Manual-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md).
+Related Topics: [Character Management](./Character-Management), [Manual Stats](./Manual-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md).
 
 # Pathbuilder Stats
 
