@@ -28,6 +28,10 @@ Example:
 ```
 sage! color get type="Dice"
 ```
+You may also specify multiples:
+```
+sage! color get Dice GameMaster
+```
 
 ## Set Color
 
@@ -35,12 +39,20 @@ Example:
 ```
 sage! color set type="GameMaster" color="#FF00FF"
 ```
+You may also specify multiples:
+```
+sage! color set Dice="#FF0000" GameMaster="#FF00FF"
+```
 
 ## Unset (Reset) Color
 
 Example:
 ```
 sage! color unset type="GameMaster"
+```
+You may also specify multiples:
+```
+sage! color unset Dice GameMaster
 ```
 
 ## List All Colors

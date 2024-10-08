@@ -90,12 +90,12 @@ By default this is simply x2 damage, but RPG Sage has multiple methods of determ
 ### Fortune and Misfortune (+/-)
 If your roll has Fortune, you may roll `[+2d20]` to tell RPG Sage to roll twice and take the higher of the two dice. Likewise, if you have Misfortune, you may use `[-2d20]` to roll twice and take the lower of the two dice.
 
-### Multi Attack Penalty (MAP)
-If you are rolling the same attack multiple times, you can simplify your roll by combining the multiple roll modifier `2#` with `MAP-5`.
-You can, of course, roll more than twice and change the MAP to another value (most likely 4).
+### Multi Attack Penalty (MAP; and now AGILE)
+If you are rolling the same attack multiple times, you can simplify your roll by combining the multiple roll modifier `2#` (can be any number, MAP will cap at two increments) with `MAP`. By default, `MAP` implies -5, but you may change that to any number `X` by using `MAP-X`. As `MAP` defaults to a -5 modifier, you can also use `AGILE` to default to a -4 modifier.
 ```
-[2MAP-5#1d20 ac 10; 1d6 damage]
+[2MAP#1d20 ac 10; 1d6 damage]
 [3MAP-4#1d20 ac 10; 1d6 damage]
+[2AGILE#1d20 ac 10; 1d6 damage]
 ```
 
 ### Graded Success and Failure
@@ -114,6 +114,28 @@ RPG Sage looks at the input of your dice to see if it can find any of these when
 [1d20 + 10 ac 10 greater striking longsword; 1d8 slashing]
 [1d20 + 10 ac 10 major striking longsword; 1d8 slashing]
 ```
+
+## Starfinder 1e
+
+
+### Armor Class (AC/EAC/KAC)
+This shortcut tells the dice to do a test to see if the roll meets or exceeds (the "ac", "eac", or "kac" is treated as ">=") the value given.
+```
+[1d20 + 5 ac 10]
+[1d20 + 5 eac 10]
+[1d20 + 5 kac 10]
+```
+
+### Difficulty Class (DC)
+This shortcut tells the dice to do a test to see if the roll meets or exceeds (the "dc" is treated as ">=") the value given.
+```
+[1d20 + 5 dc 10]
+```
+
+### Critical Success / Failure
+Skills do not have automatic success/failure conditions by roll, and so rolling against a DC will simply show success/failure based on `>=`. Saving throws, however auto succeeed on a natural 20 and auto fail on a natural 1. If your dice roll has a DC and "save", "fort", "ref", or "will" in the text then RPG Sage will know it is a Saving Throw and look for a 20 or a 1 and change the result accordingly.
+
+If your attack roll has a target AC and your result is a critical hit, RPG Sage will adjust your damage accordingly. Critical hits happen only when you roll a natural 20 *and* your attack also hits the target's AC. By default critical damage is simply x2 damage, but RPG Sage has multiple methods of determining critical hit damage.
 
 ## Quest RPG
 

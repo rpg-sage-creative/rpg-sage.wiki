@@ -72,6 +72,14 @@ sage! map move [S S S SE]
 sage! map move [N NE E NE E]
 ```
 
+### (Including Name)
+
+You can also include the token name to avoid toggling through all your active tokens. Not, this is the exact token name, not the character and it *is* case sensitive!
+```
+sage! map move name="BaddieA" [S S S SE]
+sage! map move name="Wizard Hero" [N NE E NE E]
+```
+
 # Map File Contents
 
 A map file consists of "blocks" that detail each image you want on the map. The four types of block are: map (the map's background image), terrain (a moveable piece of terrain/trap/hazard), aura (a toggleable aura that moves with a token/terrain), token (a pc/npc). The layers are drawn from the bottom to top (map, terrain, aura, token) and initially drawn in the order listed in the file within each layer (you can change their draw order later via the interface). Only the first `map` layer will be drawn. Each block must have the url to the image and the name of the image (in the case of the `[map]` block, this is the name of the map that RPG Sage will display).

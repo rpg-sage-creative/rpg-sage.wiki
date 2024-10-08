@@ -23,6 +23,10 @@ Example:
 ```
 sage! emoji get type="DieSuccess"
 ```
+You may also specify multiples:
+```
+sage! emoji get DieSuccess DieFailure
+```
 
 ## Set Emoji
 
@@ -30,12 +34,20 @@ Example:
 ```
 sage! emoji set type="DieFailure" emoji="😭"
 ```
+You may also specify multiples:
+```
+sage! emoji set DieFailure="😭" DieSuccess="👍"
+```
 
 ## Unset (Reset) Emoji
 
 Example:
 ```
 sage! emoji unset type="DieFailure"
+```
+You may also specify multiples:
+```
+sage! emoji unset DieSuccess DieFailure
 ```
 
 ## List All Emoji
