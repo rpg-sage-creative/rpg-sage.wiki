@@ -145,6 +145,10 @@ You can delete a dialog message you posted by reacting to it with ❌. A Game Ma
 
 You can pin a message in a channel in a Game you are a GM or Player of by reacting to it with 📌. Removing the reaction will unpin the message as long as nobody else has pinned it.
 
+# Requesing Post Details
+
+You can react to a message with ❓ and Sage will look up the information about the dialog and send you a DM with the Character, User, Game, and Server.
+
 > Note: This emoji can be changed by changing the emoji used for `CommandPin`. See [Emoji Management](./Emoji-Management) for more information on changing emoji.
 
 # Dialog Macros

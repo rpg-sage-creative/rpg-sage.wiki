@@ -126,13 +126,13 @@ sage! gm auto off #main-ic #lore-dump
 
 ## Character Stats
 
-In addition to the basic settings, you can track stats and other information on your Character using the Stats command.
+In addition to the basic settings, you can track stats and other information on your Character using the Update command.
 Manual Stats are detailed [here](./Manual-Stats).
 
 Examples:
 ```
-sage! pc stats name="Bob the Fighter" init="+1"
-sage! pc stats name="Bob the Fighter" conditions="unconscious"
+sage! pc update name="Bob the Fighter" init="+1"
+sage! pc update name="Bob the Fighter" conditions="unconscious"
 ```
 
 ## Importing Characters

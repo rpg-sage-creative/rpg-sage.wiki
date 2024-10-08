@@ -4,7 +4,7 @@ Related Topics: [Character Management](./Channel-Management), [Pathbuilder Stats
 
 # Manual Stats
 
-When managing your Character, you can save pretty much any information you want as a "stat" by using the `pc stats` command.
+When managing your Character, you can save pretty much any information you want as a "stat" by using the `pc update` command.
 These stats are visible when you view your character details.
 They are also accessible in your dice rolls (and most importantly, macros).
 
@@ -18,17 +18,17 @@ Stats are set using the format `key="value"`.
 
 Common Examples:
 ```
-sage! pc stats name="Bardok" level="2"
-sage! pc stats name="Bardok" hp="10" maxHp="20"
-sage! pc stats name="Bardok" mod.dex="+3" dexterity="16"
-sage! pc stats name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
+sage! pc update name="Bardok" level="2"
+sage! pc update name="Bardok" hp="10" maxHp="20"
+sage! pc update name="Bardok" mod.dex="+3" dexterity="16"
+sage! pc update name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
 ```
 
 Removing / Unsetting a Stat is done by setting the stat to an empty value.
 Unset Example:
 ```
-sage! pc stats name="Bardok" level=""
-sage! pc stats name="Bardok" proficiency.Stealth=""
+sage! pc update name="Bardok" level=""
+sage! pc update name="Bardok" proficiency.Stealth=""
 ```
 
 <br>
@@ -36,7 +36,7 @@ sage! pc stats name="Bardok" proficiency.Stealth=""
 ## Simple Dice Example: Initiative
 
 ```
-sage! pc stats name="Bob the Fighter" init="+1"
+sage! pc update name="Bob the Fighter" init="+1"
 ```
 
 You can now roll init with:
@@ -72,7 +72,7 @@ You can now roll init with:
 
 ### Note: Fun With Macros
 
-> By default, *your* Macros are global to *you*, meaning *you* can access them on any server using RPG Sage. By creating the above `init` macro that specifically targets `pc`, you have made a single macro that you can use to roll initiative for every single one of your characters on every single server you play on ... assuming you set their `init` value using `sage! pc stats ...`
+> By default, *your* Macros are global to *you*, meaning *you* can access them on any server using RPG Sage. By creating the above `init` macro that specifically targets `pc`, you have made a single macro that you can use to roll initiative for every single one of your characters on every single server you play on ... assuming you set their `init` value using `sage! pc update ...`
 
 <br>
 
@@ -92,7 +92,7 @@ Yup, you read that right.
 
 We will expand on this topic later, but for now, know that you can do things like:
 ```
-sage! pc stats name="Rogue" dex="+4" level="3" prof.simple="+2" mod.dagger="{Rogue::dex}+{Rogue::level}+{Rogue::prof.simple}"
+sage! pc update name="Rogue" dex="+4" level="3" prof.simple="+2" mod.dagger="{Rogue::dex}+{Rogue::level}+{Rogue::prof.simple}"
 ```
 ... and roll ...
 ```
@@ -113,7 +113,7 @@ When setting your character's stats, you may want to keep values hidden. For ins
 
 Example:
 ```
-sage! npc stats name="Gobbo" ac="||15||"
+sage! npc update name="Gobbo" ac="||15||"
 ```
 
 Usage:
@@ -122,3 +122,19 @@ Usage:
 ```
 
 When displaying the Dice results, the success/failure should be displayed as normal. Instead of showing the AC, however, the results will include `??` where the AC should otherwise be.
+
+<br>
+
+## Game System Stats
+
+If your character is for DnD5e, Pathfinder, or Starfinder, RPG Sage has some convenient stats display tweaks for you. By setting your `gameSystem`, you can tell RPG Sage how to treat and display basic abilities, saving throws, hit points, and more!
+
+For instance:
+```
+sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" maxHp="12" ac="13"
+```
+Instead of listing all those stats out one at a time, RPG Sage will display them in a format you are familiar with:
+> Willy the Wizard
+> Str +0, Dex +0, Con +0, Int +4, Wis +2, Cha +2
+> HP 5/12
+> AC 13
