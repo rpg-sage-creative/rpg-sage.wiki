@@ -135,6 +135,8 @@ sage! pc update name="Bob the Fighter" init="+1"
 sage! pc update name="Bob the Fighter" conditions="unconscious"
 ```
 
+***
+
 ## Importing Characters
 
 In addition to creating your characters stats manually, you might be able to import your character.
@@ -175,6 +177,16 @@ Essence 20 Example:
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
+### Link to Character Sheet
+
+Once you have imported a character, you can turn on a link in character dialog back to the post containing the imported character sheet, or turn it off again.
+```
+sage! pc update name="Bob the Fighter" sheeturl=on
+sage! pc update name="Bob the Fighter" sheeturl=off
+```
+_PS:_ When it is turned on, the link will appear as small emoji will at the end of each dialog post/embed looking something like this: [✎](#)
+
+***
 
 ## Character Lists
 
