@@ -184,7 +184,7 @@ Once you have imported a character, you can turn on a link in character dialog b
 sage! pc update name="Bob the Fighter" sheeturl=on
 sage! pc update name="Bob the Fighter" sheeturl=off
 ```
-_PS:_ When it is turned on, the link will appear as small emoji will at the end of each dialog post/embed looking something like this: [✎](#)
+> ℹ When it is turned on, the link will appear as small emoji will at the end of each dialog post/embed looking something like this: [✎](#)
 
 ***
 
