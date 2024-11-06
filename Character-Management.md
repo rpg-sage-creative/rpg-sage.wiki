@@ -185,7 +185,7 @@ sage! pc update name="Bob the Fighter" sheeturl=on
 sage! pc update name="Bob the Fighter" sheeturl=off
 ```
 > [!NOTE]
-> When it is turned on, the link will appear as small emoji will at the end of each dialog post/embed looking something like this: [✎](#)
+> When it is turned on, the link will appear as small emoji will at the end of each dialog post/embed looking something like this: [✎](#link-to-character-sheet)
 
 ***
 
