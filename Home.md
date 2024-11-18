@@ -46,6 +46,8 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
  - [Pathfinder 2e](./Pathfinder-2e)
  - [Pathfinder Society](./Pathfinder-Society)
 
+[Post Currency](./Post-Currency)
+
 [Server Management](./Server-Management)
 - [Server Options](./Server-Options)
 
