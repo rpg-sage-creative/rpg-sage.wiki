@@ -2447,6 +2447,17 @@ GMs can use this to reorder (alter the z-index) of the terrain and tokens.
 GM uses this button to delete terrain / tokens.
 The thought was you import a map for an encounter with all baddies and delete them as they are removed from play.
 
+# Activating Tokens
+
+Instead of cycling through your map tokens, you can simply activate the one you want:
+```
+sage! map activate terrain="Quicksand"
+sage! map activate token="BaddieA"
+sage! map activate name="Wizard Hero"
+sage! map activate aura="Wizard Hero Aura"
+```
+Note: For `terrain` or `aura` or `token` use the name given in the map file (*NOT* case sensitive). For `name` can use either the token name given in the map file or the name/alias of the character in the Game.
+
 # Moving Tokens
 
 ## Moving Tokens by Posting Compass Directions
@@ -2465,6 +2476,15 @@ Movement Examples:
 sage! map move [S S S SE]
 sage! map move [N NE E NE E]
 ```
+
+### (Including Name)
+
+You can also include the token name to avoid toggling through all your active tokens. ```
+sage! map move terrain="Quicksand" [S S]
+sage! map move token="BaddieA" [S S S SE]
+sage! map move name="Wizard Hero" [N NE E NE E]
+```
+Note: For `terrain` or `token` use the name given in the map file (*NOT* case sensitive). For `name` can use either the token name given in the map file or the name/alias of the character in the Game.
 
 # Map File Contents
 
