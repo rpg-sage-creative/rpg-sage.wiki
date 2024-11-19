@@ -86,11 +86,11 @@ gm::Bob defeated Gobbo and had honor aplenty.
 
 # Advanced Dialog
 
-All Dialog commands are made up of the following parts: `type`, `name`, `display name`, `color`, `avatar`, `content`
+All Dialog commands are made up of the following parts: `type`, `name`, `display name`, `style`, `color`, `avatar`, `content`
 
 These parts are combined in Dialog commands in the following format:
 ```
-type::name::(display name)::color::avatar::content
+type::name::(display name)::style::color::avatar::content
 ```
 
 ## `type`
@@ -105,6 +105,10 @@ The name of the character to post as.
 the name to post as, instead of the character's name
 - defaults to character name or 'Game Master' for GM
 - requires parentheses, ex: `(Voice from the Darkness)`
+
+## `style` *(optional)*
+The style of post to use for the dialog: `post` or `embed`
+- defaults to `embed` unless the channel, game, server, or user have overriden the default
 
 ## `color` *(optional)*
 The color to override the Dialog embed color with.
