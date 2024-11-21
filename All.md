@@ -1512,7 +1512,9 @@ This is intended to be a simple, but helpful, addition for folks that want or ne
 
 # Complex Math
 
-When doing math / calculations, RPG Sage is capable of the following math functions: `ceil`, `floor`, `hypot`, `max`, `min`, `round`
+When doing math / calculations, RPG Sage is capable of the following math functions: `ceil`, `floor`, `hypot`, `max`, `min`, `round`.
+Each function can be used by itself, as part of other math (even nested in another function), and also in character stats and dice macros.
+> Note: The function names mirror those on the Math library in JavaScript, the coding language that RPG Sage uses. "ceil" is short for "ceiling" and "hypot" is short for "hypotenuse".
 
 ### Math.ceil
 
