@@ -1510,6 +1510,78 @@ This is intended to be a simple, but helpful, addition for folks that want or ne
 [1+2(3-8)]
 ```
 
+# Complex Math
+
+When doing math / calculations, RPG Sage is capable of the following math functions: `ceil`, `floor`, `hypot`, `max`, `min`, `round`
+
+### Math.ceil
+
+The `ceil` function will round the given number up.
+
+```
+[ceil(3.14)]  --> 4
+```
+
+### Math.floor
+
+The `floor` function will round the number down.
+
+```
+[floor(3.14)]  --> 3
+```
+
+### Math.hypot
+
+The `hypot` function will return the hypotenuse of a right triangle with the given numbers as the known sides.
+This simulates finding the direct/diagonal distance between two squares on a grid by using the x (col) and y (row) distances.
+It also simulates finding the distance to a flying target by using the distance to the ground under the target and the height of the target.
+
+```
+[hypot(15, 20)]  --> 25
+```
+
+The `hypot` function can also accept 3 numbers.
+This simulates finding the distance to a flying target above a grid by using the x (col) and y (row) and z (height) distances.
+> NOTE: This is functionally the same as: `hypot(hypot(x, y), z)`
+
+```
+[hypot(15, 20, 25)]  --> 35.35533905932738
+```
+
+Because you are likely to get a non-integer, it is recommended you also `round` your `hypot`.
+
+```
+[round(hypot(15, 20, 25))]  --> 35
+```
+
+### Math.max
+
+The `max` function will return the largest number (maximum value) of the numbers given to it, regardless of the order they are given.
+
+```
+[max(2, 3)]          --> 3
+[max(5, 9, 2, 0.1)]  --> 9
+```
+
+### Math.min
+
+The `min` function will return the smallest number (minimum value) of the numbers given to it, regardless of the order they are given.
+
+```
+[min(2, 3)]          --> 2
+[min(5, 9, 2, 0.1)]  --> 0.1
+```
+
+### Math.round
+
+The `round` function will take the given decimal value and round it off at the nearest integer.
+If a second number (integer) is given, then that will be the number of decimal places the first number is rounded to.
+
+```
+[round(3.14)]     --> 3
+[round(3.14, 1)]  --> 3.1
+```
+
 # Dice Output
 
 RPG Sage's Dice can be configured to be as concise or verbose as you want. These settings can be set at the Channel, Game, or even Server level.
