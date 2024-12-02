@@ -185,7 +185,7 @@ Beyond the basics of Perception, Saving Throws (Fortitude, Reflex, Will), Abilit
 
 Class DC
 > `classDC`
-<br> The proficiency modifier for your character's class. You will want to combine this with level and ability score to get a true DC. We suggest setting `classStat=""` and then `dc.class="{char::level}+{char::classDC}+{char::classStat}"` so that you can access `dc.class` *(which is likely what we will make an automated stat for in the future).*
+<br> This now functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. The key difference is that without a prefix you will get the DC value (that is, 10 + level + key ability modifier + proficiency modifier).
 
 Casting Proficiency Modifiers
 - `castingArcane`
