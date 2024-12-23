@@ -2557,7 +2557,8 @@ sage! map move [N NE E NE E]
 
 ### (Including Name)
 
-You can also include the token name to avoid toggling through all your active tokens. ```
+You can also include the token name to avoid toggling through all your active tokens. 
+```
 sage! map move terrain="Quicksand" [S S]
 sage! map move token="BaddieA" [S S S SE]
 sage! map move name="Wizard Hero" [N NE E NE E]
