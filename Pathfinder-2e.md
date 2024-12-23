@@ -3,40 +3,6 @@
 
 These commands are for Paizo's Pathfinder 2e Game.
 
-## Difficulty Classes
-
-These commands return DC information for Pathfinder 2e. You can get a Simple DC by proficiency, DCs listed by level, as well as a DC by level or spell level.
-
-Valid proficiency values:
-- `U` or `Untrained`
-- `T` or `Trained`
-- `E` or `Expert`
-- `M` or `Master`
-- `L` or `Legendary`
-
-Simple DC Examples:
-```
-sage! simple dcs
-sage! simple dc t
-sage! simple dc trained
-```
-
-DCs by Level Examples:
-```
-sage! dcs by level
-sage! dc by level 5
-```
-
-DC by Spell Level Example:
-```
-sage! dc by spell level 2
-```
-
-Slash Command:
-```
-/sage-pf2e dcs
-```
-
 ## Lists
 
 These commands are meant to provide a quick way to see a list of various things in Pathfinder 2e.
@@ -133,42 +99,3 @@ sage! focus spells fire
 ```
 
 *Note: The data is legacy and only includes Core, APG, and Secrets of Magic*
-
-## Starting Wealth
-
-This command will show you the Starting Wealth table *(Table 10-10 in the original Core Rulebook)* for Pathfinder 2e. If you also provide the level, it will show only the values for that level.
-
-Examples:
-```
-sage! starting wealth
-sage! starting wealth 1st
-sage! starting wealth 12
-```
-
-## Income Earned
-
-This command will show you the values from the Income Earned Table *(Table 4-2 in the original Core Rulebook)* for Pathfinder 2e. If you also provide a task level and proficiency, the results will be narrowed down accordingly.
-
-Valid Task Level Values:
-- Numbers from `1` to `30`
-
-Valid Proficiency Values:
-- `t` or `trained`
-- `e` or `expert`
-- `m` or `master`
-- `l` or `legendary`
-
-Basic Example:
-```
-sage! income earned
-```
-Task Level Examples:
-```
-sage! income earned 3
-sage! income earned 15
-```
-Task Level and Proficiency Examples:
-```
-sage! income earned 3 e
-sage! income earned 15 legendary
-```

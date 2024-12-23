@@ -2,31 +2,6 @@
 
 Join the Organized Play program [here](https://paizo.com/organizedplay)!
 
-## Downtime Rolls
-
-Rolling downtime uses the following format:
-```
-sage! pfs income pcLevel skillProficiency skillModifier daysOfDowntime
-```
-
-### `pcLevel`
-The level of your PC.
-
-### `skillProficiency`
-One of the following: `U`, `T`, `E`, `M`, `L`
-
-### `skillModifier`
-The positive or negative modifier for the roll, ex: `+7` or `-1`
-
-### `daysOfDowntime` *(optional)*
-How many days of downtime to roll if don't want the default results.
-
-Examples:
-```
-sage! pfs income 1 T +7
-sage! pfs income 1 T +7 8
-```
-
 ## Scenario Randomizers
 
 We started experimenting with providing some randomization for Society Scenarios.

@@ -2705,6 +2705,33 @@ sage! finder today
 ```
 *Notes: Date used is from Pacific timezone*
 
+## Difficult Classes
+This command lists difficulty classes. Choose Simple, By Level, or By Spell Rank to get your DCs, optionally selecting more specific options as needed.
+
+Because Pathfinder 2e and Starfinder 2e share DC mechanics, we have one command with multiple ways to use it:
+```
+sage! pf2e dcs
+sage! sf2e dcs
+sage! p20 dcs
+```
+
+Slash Command:
+```
+/sage-pf2e dcs
+```
+
+## Earn Income
+
+This command provides you with all the choices you need to roll an Earn Income check. It defaults to Task Level, but you can set a Character Level and RPG Sage will use Task Level = Character Level - 2. The default display simply shows your possible results, but toggling the Verbose/Compact button will also display the text associated with each result. You can preset your system, task or character level, proficiency, and modifier using `key="value"` command options.
+
+Examples:
+```
+sage! earn income
+sage! earn income taskLevel="5"
+sage! earn income charLevel="15"
+sage! earn income game="sf2e" charLevel="4" proficiency="expert" modifier="+10"
+```
+
 ## Find / Search
 
 These commands will search content loaded by RPG Sage as well as Archives of Nethys and return the top 10 hits (as well as a count of total hits). Results that RPG Sage can display directly in the channel will hae a numeric emoji that you can react with to see the item. Results that have an AoN url will have an AoN Icon as well as a link to the page with the results. There will also be a link at the bottom of the list that takes you to the AoN search page with your query loaded so that you can see the full results.
@@ -2733,209 +2760,9 @@ sage? orc ax
 sage? magic missile staff
 ```
 
-
-# Pathfinder 2e
-
-These commands are for Paizo's Pathfinder 2e Game.
-
-## Difficulty Classes
-
-These commands return DC information for Pathfinder 2e. You can get a Simple DC by proficiency, DCs listed by level, as well as a DC by level or spell level.
-
-Valid proficiency values:
-- `U` or `Untrained`
-- `T` or `Trained`
-- `E` or `Expert`
-- `M` or `Master`
-- `L` or `Legendary`
-
-Simple DC Examples:
-```
-sage! simple dcs
-sage! simple dc t
-sage! simple dc trained
-```
-
-DCs by Level Examples:
-```
-sage! dcs by level
-sage! dc by level 5
-```
-
-DC by Spell Level Example:
-```
-sage! dc by spell level 2
-```
-
-Slash Command:
-```
-/sage-pf2e dcs
-```
-
-## Lists
-
-These commands are meant to provide a quick way to see a list of various things in Pathfinder 2e.
-
-### List Gods by Domain
-
-This command lets you list gods that have the given Domain.
-
-Examples:
-```
-sage! list gods by domain family
-sage! list gods by domain sun
-```
-
-### List by Trait
-
-These commands let you list weapons, armor, and spells that have the given Trait.
-
-Examples:
-```
-sage! list weapons by trait agile
-sage! list armor by trait clumsy
-sage! list spells by trait fire
-```
-*Note: The data is legacy and only includes Core, APG, and Secrets of Magic*
-
-### Spells by Tradition and Level
-
-This command let you list spells by tradition and level.
-
-Valid Tradition Values:
-- `arcane`, `divine`, `occult`, `primal`
-
-Valid Level Values:
-- `cantrip`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`
-
-*Note: RPG Sage understands plural `cantrips` as well as level "names" such as `1st`, `2nd`, `3rd`, etc.*
-
-
-Examples:
-```
-sage! spells arcane 1
-sage! spells divine 3
-sage! spells occult cantrip
-sage! spells primal cantrips
-sage! spells arcane 3rd
-```
-
-For convenience, there is a `cantrips` command as well.
-
-Example:
-```
-sage! arcane cantrips
-```
-
-*Note: The data is legacy and only includes Core, APG, and Secrets of Magic*
-
-> There is an advanced variation of this command that will let you create a "custom" spell list by mixing/matching/excluding traditions. To add spells of a tradition to your custom list, you use `+` (ex: `+arcane`). To remove spells of a tradition to your list, you use `-` (ex: `-divine`). Likewise, `&` adds spells that exist in both the list before and after the `&` while `|` adds spells that exist in either list.
-
-1st Level; Arcane Spells and Divine Spells:
-```
-sage! spells 1st arcane +divine
-```
-1st Level; Arcane Spells that are not Divine Spells:
-```
-sage! spells 1 arcane -divine
-```
-1st Level; Spells that are Arcane *and* Divine Spells:
-```
-sage! spells 1 arcane &divine
-```
-*Note: The command is progressive/additive, so you need to be careful.*
-
-3rd Level; Spells that are Arcane *and* Primal, without spells that are Occult
-```
-sage! spells 3 arcane &primal -occult
-```
-
-### Focus Spells Lists
-
-This command lets you list focus spells by archetype, class, domain.
-
-Archetype Example:
-```
-sage! focus spells shadowdancer
-```
-Class Example:
-```
-sage! focus spells bard
-```
-Domain Example:
-```
-sage! focus spells fire
-```
-
-*Note: The data is legacy and only includes Core, APG, and Secrets of Magic*
-
-## Starting Wealth
-
-This command will show you the Starting Wealth table *(Table 10-10 in the original Core Rulebook)* for Pathfinder 2e. If you also provide the level, it will show only the values for that level.
-
-Examples:
-```
-sage! starting wealth
-sage! starting wealth 1st
-sage! starting wealth 12
-```
-
-## Income Earned
-
-This command will show you the values from the Income Earned Table *(Table 4-2 in the original Core Rulebook)* for Pathfinder 2e. If you also provide a task level and proficiency, the results will be narrowed down accordingly.
-
-Valid Task Level Values:
-- Numbers from `1` to `30`
-
-Valid Proficiency Values:
-- `t` or `trained`
-- `e` or `expert`
-- `m` or `master`
-- `l` or `legendary`
-
-Basic Example:
-```
-sage! income earned
-```
-Task Level Examples:
-```
-sage! income earned 3
-sage! income earned 15
-```
-Task Level and Proficiency Examples:
-```
-sage! income earned 3 e
-sage! income earned 15 legendary
-```
-
 # Pathfinder Society *(PF2e)*
 
 Join the Organized Play program [here](https://paizo.com/organizedplay)!
-
-## Downtime Rolls
-
-Rolling downtime uses the following format:
-```
-sage! pfs income pcLevel skillProficiency skillModifier daysOfDowntime
-```
-
-### `pcLevel`
-The level of your PC.
-
-### `skillProficiency`
-One of the following: `U`, `T`, `E`, `M`, `L`
-
-### `skillModifier`
-The positive or negative modifier for the roll, ex: `+7` or `-1`
-
-### `daysOfDowntime` *(optional)*
-How many days of downtime to roll if don't want the default results.
-
-Examples:
-```
-sage! pfs income 1 T +7
-sage! pfs income 1 T +7 8
-```
 
 ## Scenario Randomizers
 

@@ -62,6 +62,33 @@ sage! finder today
 ```
 *Notes: Date used is from Pacific timezone*
 
+## Difficult Classes
+This command lists difficulty classes. Choose Simple, By Level, or By Spell Rank to get your DCs, optionally selecting more specific options as needed.
+
+Because Pathfinder 2e and Starfinder 2e share DC mechanics, we have one command with multiple ways to use it:
+```
+sage! pf2e dcs
+sage! sf2e dcs
+sage! p20 dcs
+```
+
+Slash Command:
+```
+/sage-pf2e dcs
+```
+
+## Earn Income
+
+This command provides you with all the choices you need to roll an Earn Income check. It defaults to Task Level, but you can set a Character Level and RPG Sage will use Task Level = Character Level - 2. The default display simply shows your possible results, but toggling the Verbose/Compact button will also display the text associated with each result. You can preset your system, task or character level, proficiency, and modifier using `key="value"` command options.
+
+Examples:
+```
+sage! earn income
+sage! earn income taskLevel="5"
+sage! earn income charLevel="15"
+sage! earn income game="sf2e" charLevel="4" proficiency="expert" modifier="+10"
+```
+
 ## Find / Search
 
 These commands will search content loaded by RPG Sage as well as Archives of Nethys and return the top 10 hits (as well as a count of total hits). Results that RPG Sage can display directly in the channel will hae a numeric emoji that you can react with to see the item. Results that have an AoN url will have an AoN Icon as well as a link to the page with the results. There will also be a link at the bottom of the list that takes you to the AoN search page with your query loaded so that you can see the full results.
