@@ -77,6 +77,20 @@ sage! pc update alias="BoB"
 sage! gm update newName="Dragon Master"
 ```
 
+### Assign a Character to a Player
+***
+
+The `newUser` option allows a GM to reassign a Character to a different Player.
+It can be a User Mention or the full ID of a User.
+*Note: If using a User Mention, it is best to add a space after the first `"` and before the `@`.*
+
+Examples:
+```
+sage! pc update name="Mal" newUser=" @Randal "
+sage! pc update name="Mal" newUser="253330271678627841"
+```
+
+
 ### Delete a Character
 ***
 
