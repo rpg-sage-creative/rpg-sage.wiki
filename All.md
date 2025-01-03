@@ -1168,12 +1168,13 @@ type::name::(display name)::style::color::avatar::content
 ```
 
 ## `type`
-Character type: gm, npc, enemy, ally, pc, alt, companion, hireling
+Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling
 
 ## `name`
 The name of the character to post as.
 - optional for `gm::`
 - optional for `pc::` in a game
+- optional for `alt::`, `companion::`, `familiar::`, and `hireling::` (defaults to first companion)
 
 ## `display name` *(optional)*
 the name to post as, instead of the character's name
