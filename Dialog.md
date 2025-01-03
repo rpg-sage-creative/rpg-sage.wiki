@@ -29,10 +29,12 @@ pc::Bob the Fighter::Bob rushes into the room and shouts "For Honor!".
 
 ## Companions
 
-Because a PC can have multiple companions, you need to call them out by name.
+Because a PC can have multiple companions, you need to call them out by name when using companions beyond the first.
+While you can access your first companion by name, it isn't required.
 
 Examples:
 ```
+companion::I am the first companion!
 companion::Stan the Squire::I am a companion.
 ```
 
@@ -43,6 +45,20 @@ Examples:
 alt::Masked Avenger::"I am here to save the day!"
 familiar::Batty::*flaps*
 hireling::Butler::"Your cape, master."
+```
+
+### Player Character Alts
+
+Because you can post as your *first* companion without a name, it is highly recommended that if your character has an alt that you make the alt the first companion.
+
+Instead of:
+```
+alt::Masked Avenger::"I am here to save the day!"
+```
+
+You can:
+```
+alt::"I am here to save the day!"
 ```
 
 ## Non-Player Character
