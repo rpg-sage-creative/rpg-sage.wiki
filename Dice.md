@@ -307,9 +307,19 @@ This is intended to be a simple, but helpful, addition for folks that want or ne
 
 # Complex Math
 
-When doing math / calculations, RPG Sage is capable of the following math functions: `ceil`, `floor`, `hypot`, `max`, `min`, `round`.
+When doing math / calculations, RPG Sage is capable of the following math functions: `round`, `ceil`, `floor`, `max`, `min`, `hypot`.
 Each function can be used by itself, as part of other math (even nested in another function), and also in character stats and dice macros.
 > Note: The function names mirror those on the Math library in JavaScript, the coding language that RPG Sage uses. "ceil" is short for "ceiling" and "hypot" is short for "hypotenuse".
+
+### Math.round
+
+The `round` function will take the given decimal value and round it off at the nearest integer.
+If a second number (integer) is given, then that will be the number of decimal places the first number is rounded to.
+
+```
+[round(3.14)]     --> 3
+[round(3.14, 1)]  --> 3.1
+```
 
 ### Math.ceil
 
@@ -325,6 +335,24 @@ The `floor` function will round the number down.
 
 ```
 [floor(3.14)]  --> 3
+```
+
+### Math.max
+
+The `max` function will return the largest number (maximum value) of the numbers given to it, regardless of the order they are given.
+
+```
+[max(2, 3)]          --> 3
+[max(5, 9, 2, 0.1)]  --> 9
+```
+
+### Math.min
+
+The `min` function will return the smallest number (minimum value) of the numbers given to it, regardless of the order they are given.
+
+```
+[min(2, 3)]          --> 2
+[min(5, 9, 2, 0.1)]  --> 0.1
 ```
 
 ### Math.hypot
@@ -349,32 +377,4 @@ Because you are likely to get a non-integer, it is recommended you also `round` 
 
 ```
 [round(hypot(15, 20, 25))]  --> 35
-```
-
-### Math.max
-
-The `max` function will return the largest number (maximum value) of the numbers given to it, regardless of the order they are given.
-
-```
-[max(2, 3)]          --> 3
-[max(5, 9, 2, 0.1)]  --> 9
-```
-
-### Math.min
-
-The `min` function will return the smallest number (minimum value) of the numbers given to it, regardless of the order they are given.
-
-```
-[min(2, 3)]          --> 2
-[min(5, 9, 2, 0.1)]  --> 0.1
-```
-
-### Math.round
-
-The `round` function will take the given decimal value and round it off at the nearest integer.
-If a second number (integer) is given, then that will be the number of decimal places the first number is rounded to.
-
-```
-[round(3.14)]     --> 3
-[round(3.14, 1)]  --> 3.1
 ```
