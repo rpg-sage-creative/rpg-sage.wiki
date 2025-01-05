@@ -2736,7 +2736,19 @@ sage! finder today
 ```
 *Notes: Date used is from Pacific timezone*
 
-## Difficult Classes
+## Character / Starting Wealth
+
+This command lets you select which game, edition, and level you want to look at.
+It will then provide you the expected wealth for a character starting at that level.
+
+```
+sage! character wealth
+sage! starting wealth
+```
+*We offer both command options as a convenience for those that mix the two phrases up (like us).*
+
+## Difficulty Classes
+
 This command lists difficulty classes. Choose Simple, By Level, or By Spell Rank to get your DCs, optionally selecting more specific options as needed.
 
 Because Pathfinder 2e and Starfinder 2e share DC mechanics, we have one command with multiple ways to use it:
@@ -2761,6 +2773,14 @@ sage! earn income
 sage! earn income taskLevel="5"
 sage! earn income charLevel="15"
 sage! earn income game="sf2e" charLevel="4" proficiency="expert" modifier="+10"
+```
+
+## Encounter Builder *(2e only)*
+
+This command lets you set your party level and size and then shows you your encounter budget.
+Once you add creatures and hazards it will show you your total XP and threat level.
+```
+sage! encounter builder
 ```
 
 ## Find / Search
