@@ -16,8 +16,6 @@
 **RPG Sage Socials**
 
 [Bluesky](https://bsky.app/profile/rpgsage.io)
-<br>
-[Twitter](https://twitter.com/rpgsage_official)
 
 **Randomizers**
 
@@ -26,6 +24,8 @@
 [PF2e ABCs](https://pf2.rpgsage.io/abc/r)
 <br>
 [Ruby Phoenix Team](https://pf2.rpgsage.io/ruby)
+<br>
+[SF2e ABCs](https://sf2.rpgsage.io/abc/r)
 
 **Other**
 
