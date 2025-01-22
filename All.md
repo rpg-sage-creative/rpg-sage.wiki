@@ -1810,7 +1810,7 @@ When playing Pathfinder 2e, there is some extra math involved in critical hits w
 RPG Sage looks at the input of your dice to see if it can find any of these when calculating your critical damage.
 ```
 [1d20 + 10 ac 10 pick (fatal d10); 1d6 piercing]
-[1d20 + 10 ac 10 longbow (deadly d10); 1d8 piercing]
+[1d20 + 10 ac 10 longbow (deadly d8); 1d8 piercing]
 [1d20 + 10 ac 10 striking longsword; 1d8 slashing]
 [1d20 + 10 ac 10 greater striking longsword; 1d8 slashing]
 [1d20 + 10 ac 10 major striking longsword; 1d8 slashing]
