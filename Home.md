@@ -51,6 +51,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 
 [Server Management](./Server-Management)
 - [Server Options](./Server-Options)
+- [Admin Tiers](./Sage-Admin-Tiers)
 
 [User Management](./User-Management)
 - [User Options](./User-Options)
