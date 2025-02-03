@@ -3183,5 +3183,5 @@ sage! weather climate="cold" elevation="sealevel" season="winter" export="month"
 
 Slash Command:
 ```
-/sag-weather climate: elevation: season:
+/sage-weather climate: elevation: season:
 ```
