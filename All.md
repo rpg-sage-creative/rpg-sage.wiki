@@ -2579,22 +2579,61 @@ Valid Compass Direction Values:
 Arrow Character Equivalents:
 - ↖, ⬆, ↗, ⬅, ➡, ↙, ⬇, ↘
 
-Movement Examples:
-<br/>*(you must reply to the map's message for Sage to know which map you are moving on)*
+### Movement Examples
+
+You move your current token/terrain with:
 ```
-sage! map move [S S S SE]
-sage! map move [N NE E NE E]
+sage! map move [S3 SE E3]
+sage! map move path="S3 SE E3"
 ```
 
-### (Including Name)
+You move a terrain/token by name with:
+```
+sage! map move terrain="tree" [S3 SE E3]
+sage! map move terrain="tree" path="S3 SE E3"
 
-You can also include the token name to avoid toggling through all your active tokens. 
+sage! map move token="fighter" [S3 SE E3]
+sage! map move token="fighter" path="S3 SE E3"
 ```
-sage! map move terrain="Quicksand" [S S]
-sage! map move token="BaddieA" [S S S SE]
-sage! map move name="Wizard Hero" [N NE E NE E]
+
+You move a token linked to a game character by character name with:
 ```
-Note: For `terrain` or `token` use the name given in the map file (*NOT* case sensitive). For `name` can use either the token name given in the map file or the name/alias of the character in the Game.
+sage! map move name="Wally the Wizard" [S3 SE E3]
+sage! map move name="Wally the Wizard" path="S3 SE E3"
+```
+
+You bulk move terrain/tokens with:
+```
+sage! map move terrain="tree,rock,fire" [S3 SE E3]
+sage! map move terrain="tree,rock,fire" path="S3 SE E3"
+sage! map move terrain="tree,rock,fire" terrainPath="S3 SE E3"
+
+sage! map move tokens="fighter1,fighter2,fighter3" [S3 SE E3]
+sage! map move tokens="fighter1,fighter2,fighter3" path="S3 SE E3"
+sage! map move tokens="fighter1,fighter2,fighter3" tokensPath="S3 SE E3"
+```
+
+You can use an asterisk to bulk move similarly named terrain/tokens with:
+```
+sage! map move terrain="fire*" [S3 SE E3]
+sage! map move terrain="fire*" path="S3 SE E3"
+sage! map move terrain="fire*" terrainPath="S3 SE E3"
+
+sage! map move tokens="fighter*" [S3 SE E3]
+sage! map move tokens="fighter*" path="S3 SE E3"
+sage! map move tokens="fighter*" tokensPath="S3 SE E3"
+```
+
+You can also move a terrain/token as a name="path" combo:
+```
+sage! map move tree="S3 SE E3"
+sage! map move fighter="S3 SE E3"
+```
+
+You can combine most of the previous options to bulk move terrain/tokens and move other items in other directions:
+```
+sage! map move tree="S3" fighter="N N N" terrain="rock,fire" terrainPath="S S E" tokens="fighter*" tokensPath="5NW"
+```
 
 # Map File Contents
 
