@@ -146,8 +146,8 @@ You can read more about Dice options by Dice Output [here](./Dice-Output).
 
 ### Combination Examples:
 ```
-[xxs pf2e 1d20 dc 10 check]
-[xxl dnd5e 1d20 ac 10 attack]
+[pf2e xxs 1d20 dc 10 check]
+[dnd5e xxl 1d20 ac 10 attack]
 ```
 
 <br>
