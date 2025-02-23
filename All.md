@@ -706,7 +706,7 @@ sage! npc stats name="Gobbo" ac="||15||"
 
 Usage:
 ```
-[1d20 + 5 ac="{Gobbo::ac}"]
+[1d20 + 5 ac {Gobbo::ac}]
 ```
 
 When displaying the Dice results, the success/failure should be displayed as normal. Instead of showing the AC, however, the results will include `??` where the AC should otherwise be.
