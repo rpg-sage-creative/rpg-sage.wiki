@@ -2569,14 +2569,17 @@ Note: For `terrain` or `aura` or `token` use the name given in the map file (*NO
 
 # Moving Tokens
 
-## Moving Tokens by Posting Compass Directions
+## Moving Tokens by Posting Compass or Ordinal Directions
 
-This command allows you to move your token more than one square at a time. The compass directions are read from brackets, in order, separated by spaces. Before moving your token, you will get a confirmation prompt that lists movement by using arrows to point in the directions you indicated.
+This command allows you to move your token more than one square at a time. You must reply to the map that you are moving tokens on. The compass directions are read from a "path" argument (or brackets in the command if a path argument isn't found), in order, separated by spaces. Before moving your token, you will get a confirmation prompt that lists movement by using arrows to point in the directions you indicated. You may use compass or ordinal directions, and you may mix and match.
 
 Valid Compass Direction Values:
 - `NW`, `N`, `NE`, `W`, `E`, `SW`, `S`, `SE`
 
-Arrow Character Equivalents:
+Valid Ordinal Direction Values:
+- `UL`, `U`, `UR`, `L`, `R`, `DL`, `D`, `DR`
+
+Arrow Character Output:
 - ↖, ⬆, ↗, ⬅, ➡, ↙, ⬇, ↘
 
 ### Movement Examples
@@ -2585,6 +2588,9 @@ You move your current token/terrain with:
 ```
 sage! map move [S3 SE E3]
 sage! map move path="S3 SE E3"
+
+sage! map move [D3 DR R3]
+sage! map move path="D3 DR R3"
 ```
 
 You move a terrain/token by name with:
@@ -2592,14 +2598,14 @@ You move a terrain/token by name with:
 sage! map move terrain="tree" [S3 SE E3]
 sage! map move terrain="tree" path="S3 SE E3"
 
-sage! map move token="fighter" [S3 SE E3]
-sage! map move token="fighter" path="S3 SE E3"
+sage! map move token="fighter" [D3 DR R3]
+sage! map move token="fighter" path="D3 DR R3"
 ```
 
 You move a token linked to a game character by character name with:
 ```
 sage! map move name="Wally the Wizard" [S3 SE E3]
-sage! map move name="Wally the Wizard" path="S3 SE E3"
+sage! map move name="Wally the Wizard" path="D3 DR R3"
 ```
 
 You bulk move terrain/tokens with:
