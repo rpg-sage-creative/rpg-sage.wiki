@@ -35,7 +35,7 @@ See more about Dice Arguments [here](./Dice-Macros#dice-arguments).
 
 Example:
 ```
-sage! macro set name="BobDagger" category="Bob the Farmer" [1d20+2 {ac} atk; 1d4 {type:P} dmg]
+sage! macro set name="BobDagger" category="Bob the Farmer" dice="[1d20+2 {ac} atk; 1d4 {type:P} dmg]"
 ```
 
 Usage:
