@@ -307,7 +307,7 @@ sage! companion details name="Stan the Squire"
 
 This command allows you to change the named Character's settings.
 Much like creating a Character, you only need to include the settings you want to change.
-Character Options are detailed [here](./All#character-options).
+Character Options are detailed [here](./Character-Options).
 
 Examples:
 ```
@@ -315,11 +315,12 @@ sage! pc update name="Bob the Fighter" color="#01AB99"
 sage! npc update name="Gobbo the Goblin" alias="GG"
 ```
 
-*Note: In a Game, where a Player can have only 1 PC, they do not have to provide the name when viewing their PC's details.*
+*Note: In a Game, where a Player has only 1 PC, they do not have to provide the name when updating their PC. Similarly, GMs do not have to include the name when updating the GM Character.*
 
 Example:
 ```
 sage! pc update alias="BoB"
+sage! gm update newName="Dragon Master"
 ```
 
 ### Assign a Character to a Player
@@ -2377,15 +2378,16 @@ sage! game update dicesecret="unset"
 
 <br>
 
-### `gmCharName=""`
+### `gmCharName=""` *(create only)*
 ***
 
-This sets the diplay name of the Game Master special NPC used by the `gm::` Dialog.
+This sets the diplay name of the GM Character (Game Master special NPC) used by the `gm::` Dialog.
 
 Example:
 ```
-sage! game update gmCharName="Narrator"
+sage! game create name="Dragon Story" gmCharName="Dragon Master"
 ```
+> This command can *only* be used to set the name of the GM Character when creating a **new** Game. To update the GM Character's name, you must instead use the `sage!gm update` command found [here](./Character-Management#update-a-character).
 
 <br>
 
