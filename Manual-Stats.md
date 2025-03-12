@@ -134,7 +134,9 @@ For instance:
 sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" maxHp="12" ac="13"
 ```
 Instead of listing all those stats out one at a time, RPG Sage will display them in a format you are familiar with:
-> Willy the Wizard
-> Str +0, Dex +0, Con +0, Int +4, Wis +2, Cha +2
-> HP 5/12
+> Willy the Wizard<br>
+>
+> PF2e Stats<br>
+> Str +0, Dex +0, Con +0, Int +4, Wis +2, Cha +2<bR>
+> HP 5/12<br>
 > AC 13

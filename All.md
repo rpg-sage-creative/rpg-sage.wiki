@@ -712,6 +712,24 @@ Usage:
 
 When displaying the Dice results, the success/failure should be displayed as normal. Instead of showing the AC, however, the results will include `??` where the AC should otherwise be.
 
+<br>
+
+## Game System Stats
+
+If your character is for DnD5e, Pathfinder, or Starfinder, RPG Sage has some convenient stats display tweaks for you. By setting your `gameSystem`, you can tell RPG Sage how to treat and display basic abilities, saving throws, hit points, and more!
+
+For instance:
+```
+sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" maxHp="12" ac="13"
+```
+Instead of listing all those stats out one at a time, RPG Sage will display them in a format you are familiar with:
+> Willy the Wizard<br>
+>
+> PF2e Stats<br>
+> Str +0, Dex +0, Con +0, Int +4, Wis +2, Cha +2<bR>
+> HP 5/12<br>
+> AC 13
+
 # Pathbuilder Stats
 
 When using a linked Pathbuilder import, you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
