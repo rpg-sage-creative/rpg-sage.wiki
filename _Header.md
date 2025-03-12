@@ -1,5 +1,0 @@
-[Wiki Home](./Home)
-| [Feature Guide](./Feature-Guide)
-| [Quick Start](./Quick-Start)
-| [E20 Demo](./Demo-E20 "Essence 20 Demo")
-| [One-Page Wiki](./All "All wiki pages in one document")
