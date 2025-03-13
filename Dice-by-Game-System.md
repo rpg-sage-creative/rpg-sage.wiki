@@ -1,4 +1,4 @@
-# Game Specific Dice
+# Dice by Game System
 
 While you can use the basic dice engine for any system (all you need is to roll and maybe test results), you are likely used to seeing certain syntax in your rolls.
 Additionally, there are a number of tests and other bits of math that are performed with almost every roll of many games.

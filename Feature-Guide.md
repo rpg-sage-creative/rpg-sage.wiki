@@ -12,7 +12,7 @@ You can, of course, include modifiers to die rolls (even more dice types) and ev
 
 Additionally, we have customized dice for multiple games that automate things like Pathfinder 2e MAP *(Multi Attack Penalty)*, critical success, and even deadly or fatal weapon damage!
 
-You can read more about [Dice Basics](./Dice) as well as our [Dice by Game](./Dice-by-Game) features.
+You can read more about [Dice Basics](./Dice) as well as our [Dice by Game](./Dice-by-Game-System) features.
 
 <br>
 
@@ -40,7 +40,7 @@ Players will generally post their dialog by using the `pc::` command; posting as
 ### NPC Dialog for Game Masters
 Game masters will generally post their dialog by using the `npc::` command. Because there are generally many NPCs to a Game Master (as opposed to one PC per Player) you must include the name of the NPC you are posting as, such as `npc::Mayor Cogsgrove::`. For convenience, there is a built in NPC called "Game Master" that GMs can post as by simply using the `gm::` dialog command.
 
-You can read more about [Dialog](./Dialog.md).
+You can read more about [Dialog Commands](./Dialog.md).
 
 <br>
 

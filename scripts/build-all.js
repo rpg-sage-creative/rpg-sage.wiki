@@ -1,0 +1,72 @@
+const { readFileSync, writeFileSync } = require("fs");
+
+const fileNames = [
+    "Channel-Management",
+    "Channel-Options",
+    "Character-Management",
+    "Character-Options",
+    "Manual-Stats",
+    "Pathbuilder-Stats",
+    "Using-Stats-in-Dice-Rolls",
+    "Color-Management",
+    "Dialog",
+    "Dice",
+    "Dice-Output",
+    "Dice-by-Game-System",
+    "Dice-Macros",
+    "Emoji-Management",
+    "Game-Management",
+    "Game-Options",
+    "Map-Management",
+    // "Pathfinder-2e",
+    // "Pathfinder-Society",
+    "Pathfinder-Starfinder",
+    "Post-Currency",
+    "Server-Management",
+    "Server-Options",
+    "RPG-Sage-Admin-Tiers",
+    "User-Management",
+    "User-Options",
+    "Weather-Generator",
+];
+
+function readFile(fileName) {
+    return readFileSync(`./${fileName}.md`).toString().trim();
+}
+
+// start all with Home
+let all = readFile("Home");
+
+// add each file in order
+fileNames.forEach(fileName => {
+    // read file
+    const file = readFile(fileName);
+
+    // page header tester
+    const titleRegex = new RegExp(`#\\s+${fileName.replace(/-/g, "\\s(?:\\/\\s+)?")}`, "i");
+
+    all += "\n\n";
+    
+    // if we don't have the page's header, add it
+    if (!titleRegex.test(file)) {
+        all += `# ${fileName.replace(/-/g, " ")}\n`;
+    }
+
+    // append file to all
+    all += file
+        // cleanup page header / related first
+        .replace(/\[Wiki Home\]\(\.\/Home\)\s*<br>(\s*Related Topics.*?\n)?/g, '')
+});
+
+// file links to all files
+fileNames.forEach(fileName => {
+    all = all.replace(new RegExp(`\\(\\.\\/${fileName}\\)`, "ig"), `(./All#${fileName.toLowerCase()})`);
+});
+
+// cleanup extra new lines
+all = all.replace(/\n{3,}/g, '\n\n');
+
+// cleanup anchored links
+all = all.replace(/\.\/[a-z-]+#/ig, './All#');
+
+writeFileSync("./All.md", all);

@@ -11,7 +11,7 @@ You can read more about Inviting RPG Sage [here](./Invite-RPG-Sage).
 ### Message Commands
 
 These commands are those you send into chat in a Channel with RPG Sage and wait for RPG Sage to reply.
-Click these links to learn about Message Command [prefixes](./Command-Prefix) and [permissions](./Sage-Admin-Tiers).
+Click these links to learn about Message Command [prefixes](./Command-Prefix) and [permissions](./RPG-Sage-Admin-Tiers).
 
 ![Message Command Example](https://rpgsage.io/images/docs/message-command-sage-help.jpg)
 
@@ -170,7 +170,7 @@ Targeted Attack/Damage rolls If the attack fails, the damage will not be rolled.
 [1d20+1>10 attack; 2d6+3 damage]
 ```
 
-Click these links to learn about Dice [basics](./Dice) and [game specific options](./Dice-by-Game).
+Click these links to learn about Dice [basics](./Dice) and [game specific options](./Dice-by-Game-System).
 
 ## Ready for More?
 

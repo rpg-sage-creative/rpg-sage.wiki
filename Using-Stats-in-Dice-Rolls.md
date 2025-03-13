@@ -2,7 +2,7 @@
 <br>
 Related Topics: [Character Management](./Character-Management), [Manual Stats](./Manual-Stats), [Pathbuilder Stats](./Pathbuilder-Stats).
 
-# Stats in Dice Syntax
+# Using Stats in Dice Rolls
 `[1d20 + {character::statkey:default}]`
 
 `character`

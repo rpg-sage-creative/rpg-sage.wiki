@@ -1,3 +1,8 @@
+[Wiki Home](./Home)
+| [Feature Guide](./Feature-Guide)
+| [Quick Start](./Quick-Start)
+| [E20 Demo](./Demo-E20 "Essence 20 Demo")
+| [One-Page Wiki](./All "All wiki pages in one document")
 
 ### Welcome to the RPG Sage Wiki.
 
@@ -5,7 +10,7 @@ RPG Sage is a Play-by-Post Discord bot designed to evoke the feel of a JRPG by u
 
 ![Simple GM and PC Example](https://img.rpgsage.io/etc/SageDialog-SimpleGMnPC.png)
 
-First time? Get started with [Invite RPG Sage](./Invite-RPG-Sage), [Command Prefix](./Command-Prefix), [Admin Tiers](./Sage-Admin-Tiers), and [Direct Messages](./DM).
+First time? Get started with [Invite RPG Sage](./Invite-RPG-Sage), [Command Prefix](./Command-Prefix), [Admin Tiers](./All#rpg-sage-admin-tiers), and [Direct Messages](./DM).
 
 Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Start), and [Essence 20 Demo](./Demo-E20).
 
@@ -28,7 +33,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 
 [Dice Commands](./All#dice)
 - [Dice Output](./All#dice-output)
-- [Dice by Game](./All#dice-by-game)
+- [Dice by Game System](./All#dice-by-game-system)
 - [Dice Macros](./All#dice-macros)
 
 [Emoji Management](./All#emoji-management)
@@ -39,28 +44,40 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 [Map Management](./All#map-management) *(prototype)*
 
 [Pathfinder / Starfinder Commands](./All#pathfinder-starfinder)
- - [Pathfinder 2e](./All#pathfinder-2e)
- - [Pathfinder Society](./All#pathfinder-society)
+ <!-- - [Pathfinder 2e](./Pathfinder-2e) -->
+ <!-- - [Pathfinder Society](./Pathfinder-Society) -->
 
 [Post Currency](./All#post-currency)
 
 [Server Management](./All#server-management)
 - [Server Options](./All#server-options)
-- [Admin Tiers](./All#sage-admin-tiers)
+- [Admin Tiers](./All#rpg-sage-admin-tiers)
 
 [User Management](./All#user-management)
 - [User Options](./All#user-options)
 
-[Weather Generator](./All#weather)
+[Weather Generator](./All#weather-generator)
 
 <br>
+
+# @TODO List
+
+1. Replace the guides at https://rpgsage.io with links to or copies of the Wiki documents here.
+
+2. Reformat to work better as a wiki *(vs previous docs page)*
+
+3. Work with community to find better layout and wording for the wiki. *(It needs to be easier to understand for the majority of users.)*
+
+4. Add more images!
+
+*Add new tasks or missing content to this list as needed*
 
 # Channel Management
 
 These commands let a Server Owner or "SageAdmin" manage channels.
 These commands also let a "GameAdmin" or GameMaster manage game channels.
 
-### View Channel Details
+## View Channel Details
 
 This command displays information about the the current Channel.
 It lists things like the Channel type, the Game it is a part of, dice settings, search settings, and more.
@@ -70,7 +87,7 @@ Example:
 sage! channel details
 ```
 
-### Update a Channel
+## Update a Channel
 
 This command allows you to change a Channel's settings.
 You only need to include the settings you want to change.
@@ -294,7 +311,7 @@ sage! npc details name="Gobbo the Goblin"
 sage! minion details charName="Gobbo the Goblin" name="Sluggo"
 ```
 
-*Note: In a Game, where a Player can have only 1 PC, they do not have to provide the name when viewing their PC's details.*
+*Note: In a Game, where a Player has only 1 PC, they do not have to provide the name when viewing their PC's details.*
 
 Examples:
 ```
@@ -307,7 +324,7 @@ sage! companion details name="Stan the Squire"
 
 This command allows you to change the named Character's settings.
 Much like creating a Character, you only need to include the settings you want to change.
-Character Options are detailed [here](./Character-Options).
+Character Options are detailed [here](./All#character-options).
 
 Examples:
 ```
@@ -385,14 +402,16 @@ sage! gm auto off #main-ic #lore-dump
 
 ## Character Stats
 
-In addition to the basic settings, you can track stats and other information on your Character using the Stats command.
+In addition to the basic settings, you can track stats and other information on your Character using the Update command.
 Manual Stats are detailed [here](./All#manual-stats).
 
 Examples:
 ```
-sage! pc stats name="Bob the Fighter" init="+1"
-sage! pc stats name="Bob the Fighter" conditions="unconscious"
+sage! pc update name="Bob the Fighter" init="+1"
+sage! pc update name="Bob the Fighter" conditions="unconscious"
 ```
+
+***
 
 ## Importing Characters
 
@@ -434,6 +453,17 @@ Essence 20 Example:
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
+### Link to Character Sheet
+
+Once you have imported a character, you can turn on a link in character dialog back to the post containing the imported character sheet, or turn it off again.
+```
+sage! pc update name="Bob the Fighter" sheeturl=on
+sage! pc update name="Bob the Fighter" sheeturl=off
+```
+> [!NOTE]
+> When it is turned on, the link will appear as small emoji will at the end of each dialog post/embed looking something like this: [✎](#link-to-character-sheet)
+
+***
 
 ## Character Lists
 
@@ -477,7 +507,6 @@ sage! minion list charName="Gobbo the Goblin"
 ```
 
 # Character Options
-
 These options are used during [Character Management](./All#character-management).
 
 >  *Note: multiple options can be set at the same time*
@@ -593,7 +622,7 @@ sage! pc create name="Mal" token="https://img.rpgsage.io/253330271678627841/char
 
 # Manual Stats
 
-When managing your Character, you can save pretty much any information you want as a "stat" by using the `pc stats` command.
+When managing your Character, you can save pretty much any information you want as a "stat" by using the `pc update` command.
 These stats are visible when you view your character details.
 They are also accessible in your dice rolls (and most importantly, macros).
 
@@ -607,17 +636,17 @@ Stats are set using the format `key="value"`.
 
 Common Examples:
 ```
-sage! pc stats name="Bardok" level="2"
-sage! pc stats name="Bardok" hp="10" maxHp="20"
-sage! pc stats name="Bardok" mod.dex="+3" dexterity="16"
-sage! pc stats name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
+sage! pc update name="Bardok" level="2"
+sage! pc update name="Bardok" hp="10" maxHp="20"
+sage! pc update name="Bardok" mod.dex="+3" dexterity="16"
+sage! pc update name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
 ```
 
 Removing / Unsetting a Stat is done by setting the stat to an empty value.
 Unset Example:
 ```
-sage! pc stats name="Bardok" level=""
-sage! pc stats name="Bardok" proficiency.Stealth=""
+sage! pc update name="Bardok" level=""
+sage! pc update name="Bardok" proficiency.Stealth=""
 ```
 
 <br>
@@ -625,7 +654,7 @@ sage! pc stats name="Bardok" proficiency.Stealth=""
 ## Simple Dice Example: Initiative
 
 ```
-sage! pc stats name="Bob the Fighter" init="+1"
+sage! pc update name="Bob the Fighter" init="+1"
 ```
 
 You can now roll init with:
@@ -661,7 +690,7 @@ You can now roll init with:
 
 ### Note: Fun With Macros
 
-> By default, *your* Macros are global to *you*, meaning *you* can access them on any server using RPG Sage. By creating the above `init` macro that specifically targets `pc`, you have made a single macro that you can use to roll initiative for every single one of your characters on every single server you play on ... assuming you set their `init` value using `sage! pc stats ...`
+> By default, *your* Macros are global to *you*, meaning *you* can access them on any server using RPG Sage. By creating the above `init` macro that specifically targets `pc`, you have made a single macro that you can use to roll initiative for every single one of your characters on every single server you play on ... assuming you set their `init` value using `sage! pc update ...`
 
 <br>
 
@@ -681,7 +710,7 @@ Yup, you read that right.
 
 We will expand on this topic later, but for now, know that you can do things like:
 ```
-sage! pc stats name="Rogue" dex="+4" level="3" prof.simple="+2" mod.dagger="{Rogue::dex}+{Rogue::level}+{Rogue::prof.simple}"
+sage! pc update name="Rogue" dex="+4" level="3" prof.simple="+2" mod.dagger="{Rogue::dex}+{Rogue::level}+{Rogue::prof.simple}"
 ```
 ... and roll ...
 ```
@@ -702,7 +731,7 @@ When setting your character's stats, you may want to keep values hidden. For ins
 
 Example:
 ```
-sage! npc stats name="Gobbo" ac="||15||"
+sage! npc update name="Gobbo" ac="||15||"
 ```
 
 Usage:
@@ -913,7 +942,7 @@ Beyond the basics of Perception, Saving Throws (Fortitude, Reflex, Will), Abilit
 
 Class DC
 > `classDC`
-<br> This functions much like the skill proficiencies, you can access parts using the prefixes `prof`, `mod`, `proficiency`, etc. The key difference is that without a prefix you will get the DC value (10 + level + key ability modifier + proficiency modifier).
+<br> This now functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. The key difference is that without a prefix you will get the DC value (that is, 10 + level + key ability modifier + proficiency modifier).
 
 Casting Proficiency Modifiers
 - `castingArcane`
@@ -974,7 +1003,7 @@ The character's total AC
 <br>
  just the proficiency bonus for `ac`
 
-# Stats in Dice Syntax
+# Using Stats in Dice Rolls
 `[1d20 + {character::statkey:default}]`
 
 `character`
@@ -1046,6 +1075,10 @@ Example:
 ```
 sage! color get type="Dice"
 ```
+You may also specify multiples:
+```
+sage! color get Dice GameMaster
+```
 
 ## Set Color
 
@@ -1053,12 +1086,20 @@ Example:
 ```
 sage! color set type="GameMaster" color="#FF00FF"
 ```
+You may also specify multiples:
+```
+sage! color set Dice="#FF0000" GameMaster="#FF00FF"
+```
 
 ## Unset (Reset) Color
 
 Example:
 ```
 sage! color unset type="GameMaster"
+```
+You may also specify multiples:
+```
+sage! color unset Dice GameMaster
 ```
 
 ## List All Colors
@@ -1075,7 +1116,6 @@ Example:
 sage! color sync
 ```
 
-# Dialog Commands
 # Dialog Basics
 
 RPG Sage allows you to post content using a character's name and image, instead of your own.
@@ -1244,6 +1284,10 @@ You can delete a dialog message you posted by reacting to it with ❌. A Game Ma
 
 You can pin a message in a channel in a Game you are a GM or Player of by reacting to it with 📌. Removing the reaction will unpin the message as long as nobody else has pinned it.
 
+# Requesting Post Details
+
+You can react to a message with ❓ and Sage will look up the information about the dialog and send you a DM with the Character, User, Game, and Server.
+
 > Note: This emoji can be changed by changing the emoji used for `CommandPin`. See [Emoji Management](./All#emoji-management) for more information on changing emoji.
 
 # Dialog Macros
@@ -1270,7 +1314,24 @@ angrybob::"Why are you adventurer's always riding through my field!?"
 happybob::"Won't you come in for dinner?"
 ```
 
-# Dice Commands
+### Table of Contents
+- [Dice Basics](./All#dice-basics)
+- [Dice Tests](./All#dice-tests)
+- [Dice Groups](./All#dice-groups)
+- [Dice Overrides](./All#dice-basics)
+- [Dice Manipulation](./All#dice-manipulation)
+  - [Drop / Keep](./All#drop--keep)
+  - [Fixed Results](./All#fixed-results)
+  - [No Sort](./All#no-sort)
+- [Table Roller](./All#table-roller)
+- [Random Selection](./All#random-selection)
+- [Simple Math](./All#simple-math)
+
+### Related Topics
+- [Dice Output](./All#dice-output)
+- [Dice by Game System](./All#dice-by-game-system)
+
+<br>
 
 # Dice Basics
 
@@ -1390,7 +1451,7 @@ Because you can set different Dice options at different levels (Server, Game, Ch
 [dnd5e 1d20 ac 10 attack]
 [pf2e 1d20 dc 10 check]
 ```
-You can read more about Dice options by Game System [here](./All#dice-by-game).
+You can read more about Dice options by Game System [here](./All#dice-by-game-system).
 
 ### Dice Output Examples:
 ```
@@ -1401,8 +1462,8 @@ You can read more about Dice options by Dice Output [here](./All#dice-output).
 
 ### Combination Examples:
 ```
-[xxs pf2e 1d20 dc 10 check]
-[xxl dnd5e 1d20 ac 10 attack]
+[pf2e xxs 1d20 dc 10 check]
+[dnd5e xxl 1d20 ac 10 attack]
 ```
 
 <br>
@@ -1719,7 +1780,7 @@ These rolls bring us the following totals:
 'slashing', ` 18 ` ⟵ [3] 1d10 + [4] 1d6 fire + [5, 6] 2d6 holy
 ```
 
-# Game Specific Dice
+# Dice by Game System
 
 While you can use the basic dice engine for any system (all you need is to roll and maybe test results), you are likely used to seeing certain syntax in your rolls.
 Additionally, there are a number of tests and other bits of math that are performed with almost every roll of many games.
@@ -1811,12 +1872,12 @@ By default this is simply x2 damage, but RPG Sage has multiple methods of determ
 ### Fortune and Misfortune (+/-)
 If your roll has Fortune, you may roll `[+2d20]` to tell RPG Sage to roll twice and take the higher of the two dice. Likewise, if you have Misfortune, you may use `[-2d20]` to roll twice and take the lower of the two dice.
 
-### Multi Attack Penalty (MAP)
-If you are rolling the same attack multiple times, you can simplify your roll by combining the multiple roll modifier `2#` with `MAP-5`.
-You can, of course, roll more than twice and change the MAP to another value (most likely 4).
+### Multi Attack Penalty (MAP; and now AGILE)
+If you are rolling the same attack multiple times, you can simplify your roll by combining the multiple roll modifier `2#` (can be any number, MAP will cap at two increments) with `MAP`. By default, `MAP` implies -5, but you may change that to any number `X` by using `MAP-X`. As `MAP` defaults to a -5 modifier, you can also use `AGILE` to default to a -4 modifier.
 ```
-[2MAP-5#1d20 ac 10; 1d6 damage]
+[2MAP#1d20 ac 10; 1d6 damage]
 [3MAP-4#1d20 ac 10; 1d6 damage]
+[2AGILE#1d20 ac 10; 1d6 damage]
 ```
 
 ### Graded Success and Failure
@@ -1835,6 +1896,27 @@ RPG Sage looks at the input of your dice to see if it can find any of these when
 [1d20 + 10 ac 10 greater striking longsword; 1d8 slashing]
 [1d20 + 10 ac 10 major striking longsword; 1d8 slashing]
 ```
+
+## Starfinder 1e
+
+### Armor Class (AC/EAC/KAC)
+This shortcut tells the dice to do a test to see if the roll meets or exceeds (the "ac", "eac", or "kac" is treated as ">=") the value given.
+```
+[1d20 + 5 ac 10]
+[1d20 + 5 eac 10]
+[1d20 + 5 kac 10]
+```
+
+### Difficulty Class (DC)
+This shortcut tells the dice to do a test to see if the roll meets or exceeds (the "dc" is treated as ">=") the value given.
+```
+[1d20 + 5 dc 10]
+```
+
+### Critical Success / Failure
+Skills do not have automatic success/failure conditions by roll, and so rolling against a DC will simply show success/failure based on `>=`. Saving throws, however auto succeeed on a natural 20 and auto fail on a natural 1. If your dice roll has a DC and "save", "fort", "ref", or "will" in the text then RPG Sage will know it is a Saving Throw and look for a 20 or a 1 and change the result accordingly.
+
+If your attack roll has a target AC and your result is a critical hit, RPG Sage will adjust your damage accordingly. Critical hits happen only when you roll a natural 20 *and* your attack also hits the target's AC. By default critical damage is simply x2 damage, but RPG Sage has multiple methods of determining critical hit damage.
 
 ## Quest RPG
 
@@ -2078,6 +2160,10 @@ Example:
 ```
 sage! emoji get type="DieSuccess"
 ```
+You may also specify multiples:
+```
+sage! emoji get DieSuccess DieFailure
+```
 
 ## Set Emoji
 
@@ -2085,12 +2171,20 @@ Example:
 ```
 sage! emoji set type="DieFailure" emoji="😭"
 ```
+You may also specify multiples:
+```
+sage! emoji set DieFailure="😭" DieSuccess="👍"
+```
 
 ## Unset (Reset) Emoji
 
 Example:
 ```
 sage! emoji unset type="DieFailure"
+```
+You may also specify multiples:
+```
+sage! emoji unset DieSuccess DieFailure
 ```
 
 ## List All Emoji
@@ -2268,7 +2362,6 @@ Characters created outside a Game cannot be accessed from within one.
 *"Used within a Game" simply means the command was used in a Channel that belongs to a Game.*
 You can read about Character Management [here](./All#character-management).
 
-
 <br>
 
 # Dice Notifications *(aka Pings)*
@@ -2405,7 +2498,7 @@ Example:
 ```
 sage! game create name="Dragon Story" gmCharName="Dragon Master"
 ```
-> This command can *only* be used to set the name of the GM Character when creating a **new** Game. To update the GM Character's name, you must instead use the `sage!gm update` command found [here](./Character-Management#update-a-character).
+> This command can *only* be used to set the name of the GM Character when creating a **new** Game. To update the GM Character's name, you must instead use the `sage!gm update` command found [here](./All#update-a-character).
 
 <br>
 
@@ -2521,7 +2614,7 @@ sage! game update remove=" #old-ic #old-ooc "
 sage! game update remove=" @RemovedPlayer @RemovedGameMaster "
 ```
 
-# Maps *(prototype)*
+# Map Management
 
 <img src="https://rpgsage.io/images/docs/map/map-overview-dark.png" width="50%" style="float:right;" />
 
@@ -2738,7 +2831,6 @@ size=1x1
 position=5,2
 ```
 
-
 # Pathfinder / Starfinder
 
 These commands are for Paizo's Pathfinder and Starfinder Games.
@@ -2877,41 +2969,6 @@ sage? orc ax
 sage? magic missile staff
 ```
 
-# Pathfinder Society *(PF2e)*
-
-Join the Organized Play program [here](https://paizo.com/organizedplay)!
-
-## Scenario Randomizers
-
-We started experimenting with providing some randomization for Society Scenarios.
-In addition to randomizing the different options, it will calculate the proper Tier of play.
-The only one currently available, is for S1-01.
-
-To use the command, include the level of each PC present, up to 7 PCs.
-*(PFS Guidelines now recommend against 7 player tables.)*
-
-Examples:
-```
-sage! pfs s1-01 1, 2, 1, 3
-sage! pfs s1-01 1, 1, 1, 1, 2, 2, 2
-```
-
-## Tier Calculator
-
-This command uses the given mininum level, maximum level, and player levels to provide the resulting Tier of play.
-*(This was written early in PFS 2e, and may not be valid for current play.)*
-
-Format:
-```
-sage! pfs tier minLevel-maxLevel pcLevel, pcLevel, pcLevel, pcLevel, pcLevel, pcLevel
-```
-
-Examples:
-```
-sage! pfs tier 1-4 1, 2, 2, 2
-sage! pfs tier 3-6 3, 3, 5, 5, 6, 6
-```
-
 # Post Currency
 
 Add / Update Currency:
@@ -2989,7 +3046,6 @@ Examples:
 sage! server update gameSystem="pf2e" diceCrit="rolltwice"
 sage! server update diceoutput="L" dicepost="post"
 ```
-
 
 # Server Options
 These options are used during [Server Management](./All#server-management).
@@ -3116,6 +3172,7 @@ Examples:
 sage! server update gameSystem="vtm5e"
 sage! server update gameSystem="pf2e"
 ```
+
 # RPG Sage Admin Tiers
 
 By default, administrative/configuration commands are only usable by the Server Owner. To enable other users to help manage RPG Sage on your server, the Server Owner can add users to one of the following RPG Sage admin tiers.
@@ -3187,7 +3244,6 @@ sage! user update dialogPostType="post"
 sage! user update sagePostType="embed"
 ```
 
-
 # User Options
 These options are used during [User Management](./All#user-management).
 
@@ -3242,7 +3298,6 @@ sage! user update orgPlayId="123456"
 ```
 
 > Note: This is currently a convenience, but also will be linked to characters that you give a PFS char number to in the future to help GMs with reporting.
-
 
 # Weather Generator
 

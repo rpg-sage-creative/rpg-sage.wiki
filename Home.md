@@ -10,7 +10,7 @@ RPG Sage is a Play-by-Post Discord bot designed to evoke the feel of a JRPG by u
 
 ![Simple GM and PC Example](https://img.rpgsage.io/etc/SageDialog-SimpleGMnPC.png)
 
-First time? Get started with [Invite RPG Sage](./Invite-RPG-Sage), [Command Prefix](./Command-Prefix), [Admin Tiers](./Sage-Admin-Tiers), and [Direct Messages](./DM).
+First time? Get started with [Invite RPG Sage](./Invite-RPG-Sage), [Command Prefix](./Command-Prefix), [Admin Tiers](./RPG-Sage-Admin-Tiers), and [Direct Messages](./DM).
 
 Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Start), and [Essence 20 Demo](./Demo-E20).
 
@@ -33,7 +33,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 
 [Dice Commands](./Dice)
 - [Dice Output](./Dice-Output)
-- [Dice by Game](./Dice-by-Game)
+- [Dice by Game System](./Dice-by-Game-System)
 - [Dice Macros](./Dice-Macros)
 
 [Emoji Management](./Emoji-Management)
@@ -44,19 +44,19 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 [Map Management](./Map-Management) *(prototype)*
 
 [Pathfinder / Starfinder Commands](./Pathfinder-Starfinder)
- - [Pathfinder 2e](./Pathfinder-2e)
- - [Pathfinder Society](./Pathfinder-Society)
+ <!-- - [Pathfinder 2e](./Pathfinder-2e) -->
+ <!-- - [Pathfinder Society](./Pathfinder-Society) -->
 
 [Post Currency](./Post-Currency)
 
 [Server Management](./Server-Management)
 - [Server Options](./Server-Options)
-- [Admin Tiers](./Sage-Admin-Tiers)
+- [Admin Tiers](./RPG-Sage-Admin-Tiers)
 
 [User Management](./User-Management)
 - [User Options](./User-Options)
 
-[Weather Generator](./Weather)
+[Weather Generator](./Weather-Generator)
 
 <br>
 

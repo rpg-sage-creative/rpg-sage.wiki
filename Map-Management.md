@@ -1,4 +1,4 @@
-# Maps *(prototype)*
+# Map Management
 
 <img src="https://rpgsage.io/images/docs/map/map-overview-dark.png" width="50%" style="float:right;" />
 
