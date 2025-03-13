@@ -1,0 +1,6 @@
+{
+    "name": "rpg-sage.wiki",
+    "scripts": {
+        "build": "node scripts/build-all.js"
+    }
+}
