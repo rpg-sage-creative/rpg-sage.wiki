@@ -46,7 +46,7 @@ fileNames.forEach(fileName => {
     const titleRegex = new RegExp(`#\\s+${fileName.replace(/-/g, "\\s(?:\\/\\s+)?")}`, "i");
 
     all += "\n\n";
-    
+
     // if we don't have the page's header, add it
     if (!titleRegex.test(file)) {
         all += `# ${fileName.replace(/-/g, " ")}\n`;
@@ -63,13 +63,13 @@ fileNames.forEach(fileName => {
 
 // file links to all files
 fileNames.forEach(fileName => {
-    all = all.replace(new RegExp(`\\(\\.\\/${fileName}\\)`, "ig"), `(./All#${fileName.toLowerCase()})`);
+    all = all.replace(new RegExp(`\\(\\.\\/${fileName}\\)`, "ig"), `(./One-Page-Wiki#${fileName.toLowerCase()})`);
 });
 
 // cleanup extra new lines
 all = all.replace(/\n{3,}/g, '\n\n');
 
 // cleanup anchored links
-all = all.replace(/\.\/[a-z-]+#/ig, './All#');
+all = all.replace(/\.\/[a-z-]+#/ig, './One-Page-Wiki#');
 
-writeFileSync("./All.md", all);
+writeFileSync("./One-Page-Wiki.md", all);

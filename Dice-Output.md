@@ -1,4 +1,4 @@
-[Wiki Home](./Home) | [Feature Guide](./Feature-Guide) | [Quick Start](./Quick-Start) | [E20 Demo](./Demo-E20 "Essence 20 Demo") | [One-Page Wiki](./All "All wiki pages in one document")
+[Wiki Home](./Home) | [Feature Guide](./Feature-Guide) | [Quick Start](./Quick-Start) | [E20 Demo](./Demo-E20 "Essence 20 Demo") | [One-Page Wiki](./One-Page-Wiki "All wiki pages in one document")
 <br>
 Related Topics: [Dice Command](./Dice), [Dice Output](./Dice-Output), [Dice by Game System](./Dice-by-Game-System), [Dice Macros](./Dice-Macros)
 
@@ -11,7 +11,7 @@ RPG Sage's Dice can be configured to be as concise or verbose as you want. These
 The output types are: `XXS`, `XS`, `S`, `M`, `L`, `XL`, `XXL`, and `ROLLEM`.
 
 The *small* and *medium* types all use a single line for any given dice "group" (a single []) while the *large* types use multiple lines.
-The `ROLLEM` type is for users that are familiar/comfortable with the way Rollem's output looks. 
+The `ROLLEM` type is for users that are familiar/comfortable with the way Rollem's output looks.
 
 ### Default Type
 
