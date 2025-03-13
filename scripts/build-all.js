@@ -56,6 +56,8 @@ fileNames.forEach(fileName => {
     all += file
         // cleanup page header / related first
         .replace(/\[Wiki Home\]\(\.\/Home\)\s*<br>(\s*Related Topics.*?\n)?/g, '')
+        .replace(/#+\s+Table\s+of\s+Contents(\n\s*-[^\n]+)+/i, "")
+        ;
 });
 
 // file links to all files

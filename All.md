@@ -1314,19 +1314,6 @@ angrybob::"Why are you adventurer's always riding through my field!?"
 happybob::"Won't you come in for dinner?"
 ```
 
-### Table of Contents
-- [Dice Basics](./All#dice-basics)
-- [Dice Tests](./All#dice-tests)
-- [Dice Groups](./All#dice-groups)
-- [Dice Overrides](./All#dice-basics)
-- [Dice Manipulation](./All#dice-manipulation)
-  - [Drop / Keep](./All#drop--keep)
-  - [Fixed Results](./All#fixed-results)
-  - [No Sort](./All#no-sort)
-- [Table Roller](./All#table-roller)
-- [Random Selection](./All#random-selection)
-- [Simple Math](./All#simple-math)
-
 ### Related Topics
 - [Dice Output](./All#dice-output)
 - [Dice by Game System](./All#dice-by-game-system)
