@@ -55,7 +55,8 @@ fileNames.forEach(fileName => {
     // append file to all
     all += file
         // cleanup page header / related first
-        .replace(/\[Wiki Home\]\(\.\/Home\)\s*<br>(\s*Related Topics.*?\n)?/g, '')
+        .replace(/\[Wiki Home\].*?\n?<br>\n?(\s*Related Topics[^\n]+)?/, '')
+        // remove toc from sub pages
         .replace(/#+\s+Table\s+of\s+Contents(\n\s*-[^\n]+)+/i, "")
         ;
 });

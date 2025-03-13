@@ -507,6 +507,7 @@ sage! minion list charName="Gobbo the Goblin"
 ```
 
 # Character Options
+
 These options are used during [Character Management](./All#character-management).
 
 >  *Note: multiple options can be set at the same time*
@@ -1314,12 +1315,6 @@ angrybob::"Why are you adventurer's always riding through my field!?"
 happybob::"Won't you come in for dinner?"
 ```
 
-### Related Topics
-- [Dice Output](./All#dice-output)
-- [Dice by Game System](./All#dice-by-game-system)
-
-<br>
-
 # Dice Basics
 
 ### Simple Rolls
@@ -1914,7 +1909,6 @@ This shortcut tells the dice to do a test to see if the roll meets or exceeds (t
 ```
 
 # Dice Macros
-# Dice Macro Management
 
 Dice Macro Categories are helpful in grouping related macros together, but they also serve a special function for Pathfinder 2e players using imported characters.
 Macros with the same category name as an imported Pathfinder 2e character name will show up in the imported character's sheet so that you can select then and roll them with the click of a button.

@@ -1,3 +1,9 @@
+[Wiki Home](./Home) | [Feature Guide](./Feature-Guide) | [Quick Start](./Quick-Start) | [E20 Demo](./Demo-E20 "Essence 20 Demo") | [One-Page Wiki](./All "All wiki pages in one document")
+<br>
+Related Topics: [Character Management](./Character-Management), [Character Options](./Character-Options), [Manual Stats](./Manual-Stats), [Pathbuilder Stats](./Pathbuilder-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md)
+
+# Character Options
+
 These options are used during [Character Management](./Character-Management).
 
 >  *Note: multiple options can be set at the same time*
