@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=./One-Page-Wiki" />
+Please use the new [One-Page Wiki](./One-Page-Wiki)!
