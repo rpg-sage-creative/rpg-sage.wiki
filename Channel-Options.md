@@ -20,6 +20,8 @@ sage! channel update dialogPost="post"
 sage! channel update dialogPost="unset"
 ```
 
+> NOTE: The `embed` option uses Discord embeds to show your content, but RPG Sage has no way of knowing if you have embeds turned on or off! If you plan on using embeds, you will need to ensure they are turned on in your Discord settings. As of this edit, they are in Settings > Chat > Embeds and Link Previews.
+
 <br>
 
 ### `diceCrit=""` *(DnD5e and PF2e only)*
@@ -78,6 +80,8 @@ Examples:
 sage! channel update dicepost="post"
 sage! channel update dicepost="unset"
 ```
+
+> NOTE: The `embed` option uses Discord embeds to show your content, but RPG Sage has no way of knowing if you have embeds turned on or off! If you plan on using embeds, you will need to ensure they are turned on in your Discord settings. As of this edit, they are in Settings > Chat > Embeds and Link Previews.
 
 <br>
 

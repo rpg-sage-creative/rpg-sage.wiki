@@ -20,6 +20,8 @@ sage! user update dialogPostType="post"
 sage! user update dialogPostType="unset"
 ```
 
+> NOTE: The `embed` option uses Discord embeds to show your content, but RPG Sage has no way of knowing if you have embeds turned on or off! If you plan on using embeds, you will need to ensure they are turned on in your Discord settings. As of this edit, they are in Settings > Chat > Embeds and Link Previews.
+
 <br>
 
 ### `sagePostType=""`
@@ -37,6 +39,8 @@ Examples:
 sage! user update sagePostType="post"
 sage! user update sagePostType="unset"
 ```
+
+> NOTE: The `embed` option uses Discord embeds to show your content, but RPG Sage has no way of knowing if you have embeds turned on or off! If you plan on using embeds, you will need to ensure they are turned on in your Discord settings. As of this edit, they are in Settings > Chat > Embeds and Link Previews.
 
 <br>
 
