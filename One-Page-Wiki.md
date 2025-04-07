@@ -1924,84 +1924,55 @@ Read more about Importing Characters [here](./One-Page-Wiki#importing-characters
 
 > Note: Dice Macros are set on you, as a User of RPG Sage. Therefore they are usable by you on any Server you are on, in any Game or Channel you might be in. They cannot be used by anybody else. *Future updates will drastically change accessbility of Dice Macros.*
 
-## Dice Macro Lifecycle
+## Dice Macro Control
 
-These commands are used to create, view, update, and delete a Dice Macro.
-
-### Setting a Dice Macro
-***
-
-Creating a Dice Macro requires a `name`.
-If your macro simply rolls dice, then it also requires `dice`.
-If your macro is rolling on a table, then if instead requires `table`.
-Any Dice Macro can optionally have a `cat` *(short for `category`).*
-
-Examples:
+To manage your dice macros, start with the following message command:
 ```
-sage! macro set name="BobScythe" dice="[1d20+3 atk; 1d10 S dmg]"
-sage! macro set name="BobScythe" cat="Bob the Farmer" dice="[1d20+3 atk; 1d10 S dmg]"
-sage! macro set name="TableRoll" table="https://url_to_tsv_table_content"
-```
-
-Usage:
-```
-[BobScythe]
-```
-
-Dice Macros allow for the use of arguments, making your rolls more dynamic.
-See more about Dice Arguments [here](./One-Page-Wiki#dice-arguments).
-
-Example:
-```
-sage! macro set name="BobDagger" category="Bob the Farmer" dice="[1d20+2 {ac} atk; 1d4 {type:P} dmg]"
-```
-
-Usage:
-```
-[BobDagger ac=10]
-[BobDagger type=S]
-[BobDagger ac=10 type=S]
+sage! macro list
 ```
 
 ### View a Dice Macro
 ***
 
-Example:
-```
-sage! macro details name="BobScythe"
-```
+You will first select the type of macro you wish to manage/view:
+> Character, User, Game, Server, Global
+
+You will then select from your categories and then macros. If you have more than 25 macros or categories, they will be paged via additional dropdown/select fields.
+
+### Dice Macro Control Buttons
+***
+
+The "default" buttons are:
+- Roll (rolls the macro with no args)
+- Prompt Roll (if the macro has args, you will be prompted to input them)
+- Close (closes the control)
+- "..." (switches the set of command buttons to "management")
+
+The "management" buttons are:
+- New (creates a new macro)
+- Edit (edits the current macro)
+- Delete (deletes the current macro or category)
+- "..." (switches the set of command buttons to "other")
+
+The "other" buttons are:
+- Reset (restarts the control at macro tier selection)
+- "..." (switches the set of command buttons to "default")
+
+### Setting a Dice Macro
+***
+
+Clicking "New" or "Edit" pops up a modal dialog with the fields for dice macros:
+> Name, Category *(optional)*, and Dice
 
 ### Moving a Dice Macro
 ***
 
-This changes the Dice Macro's `category`.
-
-Example:
-```
-sage! macro move name="BobScythe" category="Bob the Farmer"
-```
+This feature hasn't been implemented in the new control yet, but you can edit a macro's category to move it within the tier.
 
 ### Deleting Dice Macros
 ***
 
-You can delete one by `name`, multiple by `category`, or all completely.
-
-Examples:
-```
-sage! macro delete all
-sage! macro delete category="Bob the Farmer"
-sage! macro delete name="BobScythe"
-```
-
-## Listing Dice Macros
-
-You can list all your Dice Macros, grouped by `category`, or you can list all the Dice Macros in a given `category`.
-
-Examples:
-```
-sage! macro list
-sage! macro list category="Bob the Farmer"
-```
+Click the red Delete button and confirm via the following prompt.
 
 # Dice Macro Arguments
 
