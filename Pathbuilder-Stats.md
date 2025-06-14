@@ -8,7 +8,7 @@ When using a linked Pathbuilder import, you can get a bunch of info. Some of it 
 
 ## Stats and Prefixes
 
-When using most stats, such as Perception, lores, saving throws, and skills ... referencing the name will return the total modifier (which should include level, proficiency, and stat mods). If you want other info, you can use the following prefixes: `dc`, `mod`, `prof`, `proficiency`
+When using most stats, such as Perception, lores, saving throws, and skills ... referencing the name will return the total modifier (which should include level, proficiency, and stat mods). If you want other info, you can use the following prefixes to: `dc`, `ext`,  `label`,  `labeled`, `mod`,  `p`, `prof`, `proficiency`
 
 <br>
 
@@ -28,22 +28,86 @@ Example: for a character with +12 Reflex
 
 <br>
 
+### `ext`
+***
+
+*(extended breakdown of stat, level and proficiency)*
+
+Example: for a level 3 character trained in Medicine (+3 Wis)
+```
+[1d20 + {char::ext.medicine}]
+```
+... becomes ...
+```
+[1d20 + Medicine +3 Wis +3 Lvl +2 Trained ]
+```
+
+<br>
+
+### `label`
+***
+
+*(shortened proficiency description)*
+
+Example: for a character Trained in Medicine
+```
+[1d20 {char::label.medicine}]
+```
+... becomes ...
+```
+[1d20 Medicine (T) ]
+```
+
+<br>
+
+### `labeled`
+***
+
+*(basic modifier followed by shortened proficiency description)*
+
+Example: for a level 3 character trained in Medicine (+3 Wis)
+```
+[1d20 {char::labeled.medicine}]
+```
+... becomes ...
+```
+[1d20 +8 Medicine (T) ]
+```
+
+<br>
+
 ### `mod`
 ***
 
-*(basic modifier to a roll for skills, lores, and saving throws)*
+*(basic modifier to a roll for skills, lores, and saving throws; redundant in most cases)*
 
-Example: for a character with +7 Medicine
+Example: for a level 3 character trained in Medicine (+3 Wis)
 ```
 [1d20 + {char::mod.medicine}]
 ```
-... same as ...
+...same as...
 ```
 [1d20 + {char::medicine}]
 ```
 ... becomes ...
 ```
-[1d20 + 7]
+[1d20 + 8]
+```
+
+<br>
+
+### `p`
+***
+
+*(just the first letter of the proficiency rank description)*
+
+Example: for a character trained in Medicine
+```
+[1d20 {char::p.medicine}]
+```
+... becomes ...
+```
+[1d20 (T)]
 ```
 
 <br>
@@ -185,7 +249,7 @@ Beyond the basics of Perception, Saving Throws (Fortitude, Reflex, Will), Abilit
 
 Class DC
 > `classDC`
-<br> This now functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. The key difference is that without a prefix you will get the DC value (that is, 10 + level + key ability modifier + proficiency modifier).
+<br> This now functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. The key difference is that without a prefix you will get the DC value (that is, 10 + level + key ability modifier + proficiency modifier). This is a rare case where it *is*  necessary to use `mod` if you want use to modifier in rolls.
 
 Casting Proficiency Modifiers
 - `castingArcane`
@@ -245,3 +309,11 @@ The character's total AC
 `prof.ac`
 <br>
  just the proficiency bonus for `ac`
+ 
+<br>
+
+## Derived Stats
+ 
+`cantrip.rank` 
+<br>
+ The rank cantrips and focus spells will be heightened to; equivalent to ½ `level` rounded up
