@@ -161,7 +161,7 @@ Will
 
 ## Attribute Scores
 
-Attribute scores work a little differently than the other stats. The value returned for the unabbreviated attribute is the full score (u`3 - 18`), while `mod` and `dc` etc are based on on the modifier (`±4`). That is, you can access an full attribute score only with its full name.
+Attribute scores work a little differently than the other stats. The value returned for the unabbreviated attribute is the full score (`3 - 18`), while `mod` and `dc` etc are based on on the modifier (`±4`). That is, you can access an full attribute score only with its full name.
 
 > [!NOTE]
 > Before the remaster, an 'attribute score' was referred to as an 'ability score'. In some cases, the previous terminology may still be used.
