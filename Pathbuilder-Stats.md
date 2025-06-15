@@ -159,13 +159,28 @@ Will
 
 <br>
 
-## Ability Scores
+## Attribute Scores
 
-Ability scores work a little differently than the other stats. The value returned normally is the fully ability score, while the mod and dc values are based on the modifier. Prof and Proficiency don't return anything. You can access an ability score with its' full name or the three letter abbreviation.
+Attribute scores work a little differently than the other stats. The value returned for the unabbreviated attribute is the full score (u`3 - 18`), while `mod` and `dc` etc are based on on the modifier (`±4`). That is, you can access an full attribute score only with its full name.
+
+> [!NOTE]
+> Before the remaster, an 'attribute score' was referred to as an 'ability score'. In some cases, the previous terminology may still be used.
+
 
 Basic Example using Strength 14
 ```
 [1d20 + {char::strength}]
+```
+... becomes ...
+```
+[1d20 + 14]
+```
+
+<br>
+
+`mod` Example using Strength 14
+```
+[1d20 + {char::mod.Strength}]
 ```
 ... same as ...
 ```
@@ -173,7 +188,7 @@ Basic Example using Strength 14
 ```
 ... becomes ...
 ```
-[1d20 + 14]
+[1d20 + 2]
 ```
 
 <br>
@@ -185,71 +200,18 @@ Basic Example using Strength 14
 ... becomes ...
 ```
 [1d20 dc 12]
-```
-
-<br>
-
-`mod` Example using Strength 14
-```
-[1d20 + {char::mod.str}]
-```
-... becomes ...
-```
-[1d20 + 2]
-```
-
-### Note About Ability Scores
-
-Changes in Pathfinder 2e Remaster have made us realize we should address the consistency in accessing ability scores and ability score modifiers. Using `strength` and `str` to get the full value while requiring the `mod` prefix against either `strength` or `str` to get the modifier will likely lead to confusion we weren't expecting when we originally wrote this. ***Therefore, it is highly suggested that you access ability scores in the following way so that a future change doesn't break your dice.***
-
-Full name will get the full ability score:
-```
-[1d20 + {char::strength}]
-```
-... becomes ...
-```
-[1d20 + 14]
-```
-
-<br>
-
-Three letter abbreviation will get the ability modifier:
-```
-[1d20 + {char::str}]
-```
-... becomes ...
-```
-[1d20 + 2]
-```
-
-<br>
-
-`dc` will add 10 to whichever value is returned:
-```
-[1d20 dc {char::dc.strength}]
-```
-... becomes ...
-```
-[1d20 dc 24]
-```
-... while ...
-```
-[1d20 dc {char::dc.str}]
-```
-... becomes ...
-```
-[1d20 dc 12]
-```
-
-<br>
+``` 
+*that is*, `10` plus the `mod` value `2`.
 
 ## Extended Pathbuilder Stats
 
-Beyond the basics of Perception, Saving Throws (Fortitude, Reflex, Will), Ability Scores (Str, Dex, Con, Int, Will, Cha), and all the skill and lore options, you can also access the following "stats". Please note that while you can access these values by name, currently the prefix options for these will not "math" correctly *(as of v1.6.1)*.
+Beyond the basics of Perception, Saving Throws (Fortitude, Reflex, Will), Attribute Scores (Str, Dex, Con, Int, Will, Cha), and all the skill and lore options, you can also access the following "stats". Please note that while you can access these values by name, currently the prefix options for these will not "math" correctly *(as of v1.6.1)*.
 
 Class DC
-> `classDC`
-<br> This now functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. The key difference is that without a prefix you will get the DC value (that is, 10 + level + key ability modifier + proficiency modifier). This is a rare case where it *is*  necessary to use `mod` if you want use to modifier in rolls.
+- `classDC`
+This functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. 
+> [!NOTE] 
+> The key difference is that without a prefix you will get the DC value (that is, 10 + level + key attribute modifier + proficiency modifier). This is a rare case where it *is* necessary to use `mod` if you want use to modifier in rolls.
 
 Casting Proficiency Modifiers
 - `castingArcane`
