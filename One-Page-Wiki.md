@@ -127,7 +127,7 @@ sage! channel update dialogPost="unset"
 
 <br>
 
-### `diceCrit=""` *(DnD5e and PF2e only)*
+### `diceCrit=""` *(DnD5e and PF2e/SF2e only)*
 ***
 
 This sets how Critical Hit damage is calculated.
@@ -233,6 +233,7 @@ Valid `gameSystem` values:
 - `PF2E` Pathfinder 2e
 - `QUEST` Quest RPG
 - `SF1E` Starfinder
+- `SF2E` Starfinder 2e
 - `VTM5E` Vampire: The Masquerade (5e)
 - `NONE` *(default)*
 
@@ -2405,7 +2406,7 @@ sage! game update dialogTo=" #dialog-only "
 
 <br>
 
-### `diceCrit=""` *(DnD5e and PF2e only)*
+### `diceCrit=""` *(DnD5e and PF2e/SF2e only)*
 ***
 
 This sets how Critical Hit damage is calculated.
@@ -2512,6 +2513,7 @@ Valid `gameSystem` values:
 - `PF2E` Pathfinder 2e
 - `QUEST` Quest RPG
 - `SF1E` Starfinder
+- `SF2E` Starfinder 2e
 - `VTM5E` Vampire: The Masquerade (5e)
 - `NONE` *(default)*
 
@@ -3071,7 +3073,7 @@ sage! server update dialogPost="unset"
 
 <br>
 
-### `diceCrit=""` *(DnD5e and PF2e only)*
+### `diceCrit=""` *(DnD5e and PF2e/SF2e only)*
 ***
 
 This sets how Critical Hit damage is calculated.
@@ -3165,6 +3167,7 @@ Valid `gameSystem` values:
 - `PF2E` Pathfinder 2e
 - `QUEST` Quest RPG
 - `SF1E` Starfinder
+- `SF2E` Starfinder 2e
 - `VTM5E` Vampire: The Masquerade (5e)
 - `NONE` *(default)*
 
