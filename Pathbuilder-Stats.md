@@ -1,6 +1,6 @@
 [Wiki Home](./Home) | [Feature Guide](./Feature-Guide) | [Quick Start](./Quick-Start) | [E20 Demo](./Demo-E20 "Essence 20 Demo") | [One-Page Wiki](./One-Page-Wiki "All wiki pages in one document")
 <br>
-Related Topics: [Character Management](./Character-Management), [Character Options](./Character-Options), [Manual Stats](./Manual-Stats), [Pathbuilder Stats](./Pathbuilder-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md)
+Related Topics: [Character Management](./Character-Management), [Character Options](./Character-Options), [Custom Sheet Templates](./Custom-Sheet-Templates.md), [Manual Stats](./Manual-Stats), [Pathbuilder Stats](./Pathbuilder-Stats), [Stats in Dice](./Using-Stats-in-Dice-Rolls.md)
 
 # Pathbuilder Stats
 
@@ -200,7 +200,7 @@ Basic Example using Strength 14
 ... becomes ...
 ```
 [1d20 dc 12]
-``` 
+```
 *that is*, `10` plus the `mod` value `2`.
 
 ## Extended Pathbuilder Stats
@@ -209,8 +209,8 @@ Beyond the basics of Perception, Saving Throws (Fortitude, Reflex, Will), Attrib
 
 Class DC
 - `classDC`
-This functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc. 
-> [!NOTE] 
+This functions much like all other proficiencies, in that you can access parts using the prefixes: `prof`, `mod`, `proficiency`, etc.
+> [!NOTE]
 > The key difference is that without a prefix you will get the DC value (that is, 10 + level + key attribute modifier + proficiency modifier). This is a rare case where it *is* necessary to use `mod` if you want use to modifier in rolls.
 
 Casting Proficiency Modifiers
@@ -218,6 +218,7 @@ Casting Proficiency Modifiers
 - `castingDivine`
 - `castingOccult`
 - `castingPrimal`
+- `casting`  *(highest of the 4 previous casting stats)*
 
 Armor Proficiency Modifiers
 - `heavy`
@@ -271,11 +272,11 @@ The character's total AC
 `prof.ac`
 <br>
  just the proficiency bonus for `ac`
- 
+
 <br>
 
 ## Derived Stats
- 
-`cantrip.rank` 
+
+`cantrip.rank`
 <br>
  The rank cantrips and focus spells will be heightened to; equivalent to ½ `level` rounded up
