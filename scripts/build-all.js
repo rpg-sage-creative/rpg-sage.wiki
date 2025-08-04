@@ -7,6 +7,7 @@ const fileNames = [
     "Channel-Options",
     "Character-Management",
     "Character-Options",
+    "Custom-Sheet-Templates",
     "Manual-Stats",
     "Pathbuilder-Stats",
     "Using-Stats-in-Dice-Rolls",
