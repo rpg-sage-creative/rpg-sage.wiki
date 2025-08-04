@@ -711,6 +711,7 @@ sage! pc update customSheet.template="{stats.template}
 > - If you have a gameSystem set to one with a simple sheet, the simple sheet will always display first (as `Stats {gameSystem}`)
 > - Custom sheet stats are displayed under `Custom Stats` (unless you change it with `customSheet.template.title`)
 > - All other stats are listed under `Other Stats` when there is a simple sheet or a custom sheet or simply `Stats` when neither are present.
+> - All templates (and their titles) are listed last under `Templates`
 
 To change "Custom Stats":
 ```
