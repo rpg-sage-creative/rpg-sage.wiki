@@ -23,6 +23,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 
 [Character Management](./One-Page-Wiki#character-management)
 - [Character Options](./One-Page-Wiki#character-options)
+- [Custom Sheet Templates](./One-Page-Wiki#custom-sheet-templates)
 - [Manual Stats](./One-Page-Wiki#manual-stats)
 - [Pathbuilder Stats](./One-Page-Wiki#pathbuilder-stats)
 - [Using Stats in Dice Rolls](./One-Page-Wiki#using-stats-in-dice-rolls)
