@@ -159,7 +159,10 @@ This is a convenience for characters using the 6 ability stats common to d20 gam
 
 ## Currency
 
-If you are storing your character's currency in stats that match the commonly used denominations, then you can get a summary of all their currency usign the two following stats:
+If you are storing your character's currency in stats that match the commonly used denominations, then you can get a summary of all their currency usign the two stats below. You can set your currency values using the incrementer update options of `=`, `+=`, `-=`, `++`, and `--`, for example:
+```
+sage! pc update gp+=2 sp+=34 cp=123
+```
 
 `currency.raw`
 <br>
