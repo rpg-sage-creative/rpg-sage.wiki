@@ -140,3 +140,35 @@ Instead of listing all those stats out one at a time, RPG Sage will display them
 > Str +0, Dex +0, Con +0, Int +4, Wis +2, Cha +2<bR>
 > HP 5/12<br>
 > AC 13
+
+## Derived Stats
+
+There are some stats that alter the value of another stat to make your life a little easier.
+
+`half.dn.XZY`
+<br/>
+This gets the value for `XYZ`, divides it by two, then rounds *down*.
+
+`half.up.XZY`
+<br/>
+This gets the value for `XYZ`, divides it by two, then rounds *up*.
+
+`mod.ABILITY`
+<br>
+This is a convenience for characters using the 6 ability stats common to d20 games: Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma. The logic assumes that the stat is stored as the full value (generally between 3 adn 18). The `mod.ABILITY` stat will look up the ability's value and get the modifier, using the standard formula: `floor(({abilityValue}-10)/2)`. A shorter way of accessing this ability modifier is to use the 3-letter abbreviation, thus `str` is the same as `mod.strength`.
+
+## Currency
+
+If you are storing your character's currency in stats that match the commonly used denominations, then you can get a summary of all their currency usign the two following stats:
+
+`currency.raw`
+<br>
+This represents that current values of their currency as they are stored, and they should be listed in in order from biggest to smallest denomiations.
+
+`currency`
+<br>
+For readability, this represents a "simplified" value of your currency by rolling values up to the highest denomination. Example: Instead of listing your currency as 1 gp, 23 sp, 456 cp (as `currency.raw` might) `currency` would list that same total value as `7 gp 8 sp 6 cp`
+
+> NOTE: This feature is currently only functional for games with currency that matches Dungeons & Dragons (cp, sp, ep, gp, pp), Pathfinder (cp, sp, gp, pp), and Starfinder (credits, upb).
+
+*This feature will be expanded over time.*

@@ -271,7 +271,7 @@ The character's total AC
 
 `prof.ac`
 <br>
- just the proficiency bonus for `ac`
+just the proficiency bonus for `ac`
 
 <br>
 
@@ -279,4 +279,17 @@ The character's total AC
 
 `cantrip.rank`
 <br>
- The rank cantrips and focus spells will be heightened to; equivalent to ½ `level` rounded up
+The rank cantrips and focus spells will be heightened to; equivalent to ½ `level` rounded up
+
+`conditions`
+<br>
+This derived stat is created by checking the character for all known conditions and then listing them as a comma separated list. Conditions that cause other conditions (such as prone causing off-guard) will include the other conditions in parentheses.
+> Toggled conditions (such as prone) are set as on/off by using the increment updater format of `prone++` or `prone--`. Valued conditions (such as dying) are set with their numerical value and can be set like any other numerical stat using `=`, `+=`, `-=`, `++`, or `--`
+
+`dc.XYZ`
+<br>
+This gets the value for `XYZ` and then adds 10 to it.
+
+`ogac`
+<br>
+This is the off-guard AC, calculated by getting the `ac` value and subtracting 2.

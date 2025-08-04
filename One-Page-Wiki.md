@@ -857,6 +857,38 @@ Instead of listing all those stats out one at a time, RPG Sage will display them
 > HP 5/12<br>
 > AC 13
 
+## Derived Stats
+
+There are some stats that alter the value of another stat to make your life a little easier.
+
+`half.dn.XZY`
+<br/>
+This gets the value for `XYZ`, divides it by two, then rounds *down*.
+
+`half.up.XZY`
+<br/>
+This gets the value for `XYZ`, divides it by two, then rounds *up*.
+
+`mod.ABILITY`
+<br>
+This is a convenience for characters using the 6 ability stats common to d20 games: Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma. The logic assumes that the stat is stored as the full value (generally between 3 adn 18). The `mod.ABILITY` stat will look up the ability's value and get the modifier, using the standard formula: `floor(({abilityValue}-10)/2)`. A shorter way of accessing this ability modifier is to use the 3-letter abbreviation, thus `str` is the same as `mod.strength`.
+
+## Currency
+
+If you are storing your character's currency in stats that match the commonly used denominations, then you can get a summary of all their currency usign the two following stats:
+
+`currency.raw`
+<br>
+This represents that current values of their currency as they are stored, and they should be listed in in order from biggest to smallest denomiations.
+
+`currency`
+<br>
+For readability, this represents a "simplified" value of your currency by rolling values up to the highest denomination. Example: Instead of listing your currency as 1 gp, 23 sp, 456 cp (as `currency.raw` might) `currency` would list that same total value as `7 gp 8 sp 6 cp`
+
+> NOTE: This feature is currently only functional for games with currency that matches Dungeons & Dragons (cp, sp, ep, gp, pp), Pathfinder (cp, sp, gp, pp), and Starfinder (credits, upb).
+
+*This feature will be expanded over time.*
+
 # Pathbuilder Stats
 
 When using a linked Pathbuilder import, you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
@@ -1125,7 +1157,7 @@ The character's total AC
 
 `prof.ac`
 <br>
- just the proficiency bonus for `ac`
+just the proficiency bonus for `ac`
 
 <br>
 
@@ -1133,7 +1165,20 @@ The character's total AC
 
 `cantrip.rank`
 <br>
- The rank cantrips and focus spells will be heightened to; equivalent to ½ `level` rounded up
+The rank cantrips and focus spells will be heightened to; equivalent to ½ `level` rounded up
+
+`conditions`
+<br>
+This derived stat is created by checking the character for all known conditions and then listing them as a comma separated list. Conditions that cause other conditions (such as prone causing off-guard) will include the other conditions in parentheses.
+> Toggled conditions (such as prone) are set as on/off by using the increment updater format of `prone++` or `prone--`. Valued conditions (such as dying) are set with their numerical value and can be set like any other numerical stat using `=`, `+=`, `-=`, `++`, or `--`
+
+`dc.XYZ`
+<br>
+This gets the value for `XYZ` and then adds 10 to it.
+
+`ogac`
+<br>
+This is the off-guard AC, calculated by getting the `ac` value and subtracting 2.
 
 # Using Stats in Dice Rolls
 `[1d20 + {character::statkey:default}]`
