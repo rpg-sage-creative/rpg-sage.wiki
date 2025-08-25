@@ -41,7 +41,7 @@ The following are the main columns needed to drive the import. For more detail o
 * `token` - the url for the image on the left side of Dialog.
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
 
-The other ciolumns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatcially know what `dc.fort` is.
+The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatcially know what `dc.fort` is.
 
 ## Exporting a tsv from Google Sheets
 
