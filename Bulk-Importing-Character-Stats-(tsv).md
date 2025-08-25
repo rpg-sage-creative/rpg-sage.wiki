@@ -65,3 +65,9 @@ This process will publish a special, read-only version of your character list wh
 ![image](https://github.com/user-attachments/assets/6ee5d9be-ef09-4014-8159-2cae48efc971)
 
 5.  Another box will appear with the generated link. Copy this entire URL.
+
+### Troubleshooting
+
+**Changes I make aren't showing up in Sage!**
+
+If you find that edits to the sheet aren't showing up in Sage when you import, the TSV export from Google Sheets may be cached by Sage or Google. To get around this add an arbitrary `&key=value` entry to the end of the URL so it is seen as a new page.
