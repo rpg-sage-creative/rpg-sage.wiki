@@ -14,19 +14,19 @@ You can create a tsv format table and import that into your sage game to create 
 
 Examples:
 ```
-sage! npc import tsv="https://docs.google.com/spreadsheets/d/18bgzJcd6K5qkDnqCap8GWW_sNYS-wjwwzkgT31mm7MA/edit?usp=drivesdk"
+sage! npc import tsv="https://docs.google.com/spreadsheets/d/e/2PACX-1vTCgOp_fdkA10iuinkZC1Lf04YwKpXnWgX1Ty7FURklOUsj2-rasvwbGd_cK4oLAQLgm72OEFF2aHDW/pub?gid=878177464&single=true&output=tsv"
 ```
 
 
 ## Creating a character list
 
-The table must have one heading row and then one or more character rows. It must be in [TSV (Tab seperated values)](https://en.wikipedia.org/wiki/Tab-separated_values) format.
+The table must have one heading row and then one or more character rows. It must be in [TSV (Tab separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) format.
 
-The heading row should have the name of each column, which may be chosen from the options listed below, or may be custom stats. The `type`, `charName` and `gameSystem` columns must be present.
+The heading row should have the name of each column, which may be chosen from the options listed below, or may be custom stats. The `type`, `name` and `gameSystem` columns must be present.
 
-Each following row represents a character that will be created or updated when the list is imported. Each row must have a value for the mandatory cilumns above and may have a value for any other defined column.
+Each following row represents a character that will be created or updated when the list is imported. Each row must have a value for the mandatory columns above and may have a value for any other defined column.
 
-TSV Example: https://docs.google.com/spreadsheets/d/18bgzJcd6K5qkDnqCap8GWW_sNYS-wjwwzkgT31mm7MA/edit?usp=drivesdk
+TSV Example: https://docs.google.com/spreadsheets/d/1-zW-vbxOqQ7Ldd8gS8WKvUgXKCdpXluAwgmuVxwxKyM/edit?usp=sharing
 
 
 ## Column list
@@ -35,11 +35,13 @@ The following are the main columns needed to drive the import. For more detail o
 
 * `alias` - a short name used for accessing the character without needing to type their entire name.
 * `avatar` - the url for the image on the right side of Dialog when using an embeds to display Dialog.
-* `charName` - (required) the name of the parent character, either the character itself for an npc or pc, or the parent character of a minion or companion.
+* `charName` -  the name of the parent character of a minion or companion.
+* `color` - the color to be used for the sidebar on embeds
 * `gameSystem` - (required) the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. 
-* `name` - the display name of the character.
+* `name` -(required) the display name of the character.
 * `token` - the url for the image on the left side of Dialog.
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
+* `user` - for pcs and their companions - assigns the discord id of the player
 
 The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatcially know what `dc.fort` is.
 
