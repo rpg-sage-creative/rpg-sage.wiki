@@ -22,7 +22,7 @@ sage! npc import tsv="https://docs.google.com/spreadsheets/d/e/2PACX-1vTCgOp_fdk
 
 The table must have one heading row and then one or more character rows. It must be in [TSV (Tab separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) format.
 
-The heading row should have the name of each column, which may be chosen from the options listed below, or may be other stats. The `type`, `name` and `gameSystem` columns must be present.
+The heading row should have the name of each column, which may be chosen from the options listed below, or may be other stats. The `type`, and `name` columns must be present.
 
 Each following row represents a character that will be created or updated when the list is imported. Each row must have a value for the mandatory columns above and may have a value for any other defined column.
 
@@ -37,7 +37,7 @@ The following are the main columns needed to drive the import. For more detail o
 * `avatar` - the url for the image on the right side of Dialog when using an embeds to display Dialog.
 * `charName` -  the name of the parent character of a minion or companion.
 * `color` - the color to be used for the sidebar on embeds
-* `gameSystem` - (required) the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. 
+* `gameSystem` - the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. 
 * `name` -(required) the display name of the character.
 * `token` - the url for the image on the left side of Dialog.
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
