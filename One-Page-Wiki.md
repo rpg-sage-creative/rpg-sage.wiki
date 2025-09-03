@@ -27,6 +27,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 - [Manual Stats](./One-Page-Wiki#manual-stats)
 - [Pathbuilder Stats](./One-Page-Wiki#pathbuilder-stats)
 - [Using Stats in Dice Rolls](./One-Page-Wiki#using-stats-in-dice-rolls)
+- [Bulk Import via TSV](./Bulk-Importing-Character-Stats-(tsv).md)
 
 [Color Management](./One-Page-Wiki#color-management)
 
@@ -875,7 +876,10 @@ This is a convenience for characters using the 6 ability stats common to d20 gam
 
 ## Currency
 
-If you are storing your character's currency in stats that match the commonly used denominations, then you can get a summary of all their currency usign the two following stats:
+If you are storing your character's currency in stats that match the commonly used denominations, then you can get a summary of all their currency usign the two stats below. You can set your currency values using the incrementer update options of `=`, `+=`, `-=`, `++`, and `--`, for example:
+```
+sage! pc update gp+=2 sp+=34 cp=123
+```
 
 `currency.raw`
 <br>
@@ -1221,6 +1225,74 @@ Refers to the stat/data you are trying to grab. Examples:
 
 ## Default Value
 If the value isn't found, your `{char::stat}` will show up in your roll as part of the description. Setting a default value of 0 will avoid that. Ex: `{char::stat:0}`
+
+# Bulk Importing Character Stats (tsv)
+
+Do you have a bunch of NPCs or PCs you'd like to set up quickly in sage? Need the monsters to be able to speak too? Well Sage has a bulk import function to help with that!
+
+<br>
+
+## TSV Import
+
+You can create a tsv format table and import that into your sage game to create or update characters:
+
+Examples:
+```
+sage! npc import tsv="https://docs.google.com/spreadsheets/d/e/2PACX-1vTCgOp_fdkA10iuinkZC1Lf04YwKpXnWgX1Ty7FURklOUsj2-rasvwbGd_cK4oLAQLgm72OEFF2aHDW/pub?gid=878177464&single=true&output=tsv"
+```
+
+## Creating a character list
+
+The table must have one heading row and then one or more character rows. It must be in [TSV (Tab separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) format.
+
+The heading row should have the name of each column, which may be chosen from the options listed below, or may be other stats. The `type`, and `name` columns must be present.
+
+Each following row represents a character that will be created or updated when the list is imported. Each row must have a value for the mandatory columns above and may have a value for any other defined column.
+
+TSV Example: https://docs.google.com/spreadsheets/d/1-zW-vbxOqQ7Ldd8gS8WKvUgXKCdpXluAwgmuVxwxKyM/edit?usp=sharing
+
+## Column list
+
+The following are the main columns needed to drive the import. For more detail on each column, see the [Character Options](./One-Page-Wiki#character-options) and [Channel Options](./One-Page-Wiki#channel-options) pages.
+
+* `alias` - a short name used for accessing the character without needing to type their entire name.
+* `avatar` - the url for the image on the right side of Dialog when using an embeds to display Dialog.
+* `charName` -  the name of the parent character of a minion or companion.
+* `color` - the color to be used for the sidebar on embeds
+* `gameSystem` - the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. 
+* `name` -(required) the display name of the character.
+* `token` - the url for the image on the left side of Dialog.
+* `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
+* `user` - for pcs and their companions - assigns the discord id of the player
+
+The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is.
+
+## Exporting a tsv from Google Sheets
+
+This process will publish a special, read-only version of your character list which you can use to import into Sage.
+
+1.  Navigate to the tab you wish to import (a google sheets document may contain multiple tabs which you might use for different games or scenes)
+2.  In the Google Sheets top menu, go to **`File > Share > Publish to web`**.
+
+![image](https://github.com/user-attachments/assets/0e2e48f1-aea8-49b9-b3a3-0c080b05271d)
+
+3.  A new window will pop up. Configure the following settings:
+    * In the first dropdown menu under "Link", instead of "Entire Document", select the current tab/sheet.
+    * In the second dropdown menu, instead of "Web page", select **`Tab-separated values (.tsv)`**.
+
+![image](https://github.com/user-attachments/assets/2342e894-17c2-4c1b-b2a7-937c10adac34)
+
+4.  Click the green **Publish** button. A confirmation box will ask if you are sure; click **OK**.
+
+![image](https://github.com/user-attachments/assets/6ee5d9be-ef09-4014-8159-2cae48efc971)
+
+5.  Another box will appear with the generated link. Copy this entire URL.
+
+### Troubleshooting
+
+**Changes I make aren't showing up in Sage!**
+
+If you find that edits to the sheet aren't showing up in Sage when you import, the TSV export from Google Sheets may be cached by Sage or Google. To get around this add an arbitrary `&key=value` entry to the end of the URL so it is seen as a new page.
 
 # Color Management
 

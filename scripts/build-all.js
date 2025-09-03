@@ -11,6 +11,7 @@ const fileNames = [
     "Manual-Stats",
     "Pathbuilder-Stats",
     "Using-Stats-in-Dice-Rolls",
+    "Bulk-Importing-Character-Stats-(tsv)",
     "Color-Management",
     "Dialog",
     "Dice",
@@ -46,8 +47,8 @@ fileNames.forEach(fileName => {
     const file = readFile(fileName);
 
     // page header tester
-    const titleRegex = new RegExp(`#\\s+${fileName.replace(/-/g, "\\s(?:\\/\\s+)?")}`, "i");
-
+    const cleanFileName = fileName.replace(/[\(\)]/g, char => `\\${char}`).replace(/-/g, "\\s(?:\\/\\s+)?");
+    const titleRegex = new RegExp(`#\\s+${cleanFileName}`, "i");
     all += "\n\n";
 
     // if we don't have the page's header, add it

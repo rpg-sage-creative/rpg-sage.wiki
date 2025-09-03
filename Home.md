@@ -27,6 +27,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 - [Manual Stats](./Manual-Stats)
 - [Pathbuilder Stats](./Pathbuilder-Stats)
 - [Using Stats in Dice Rolls](./Using-Stats-in-Dice-Rolls)
+- [Bulk Import via TSV](./Bulk-Importing-Character-Stats-(tsv).md)
 
 [Color Management](./Color-Management)
 
