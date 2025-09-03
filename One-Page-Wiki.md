@@ -27,7 +27,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 - [Manual Stats](./One-Page-Wiki#manual-stats)
 - [Pathbuilder Stats](./One-Page-Wiki#pathbuilder-stats)
 - [Using Stats in Dice Rolls](./One-Page-Wiki#using-stats-in-dice-rolls)
-- [Bulk Import via TSV](./Bulk-Importing-Character-Stats-(tsv).md)
+- [Bulk Import via TSV](./One-Page-Wiki#bulk-import-via-tsv)
 
 [Color Management](./One-Page-Wiki#color-management)
 
@@ -1225,6 +1225,8 @@ Refers to the stat/data you are trying to grab. Examples:
 
 ## Default Value
 If the value isn't found, your `{char::stat}` will show up in your roll as part of the description. Setting a default value of 0 will avoid that. Ex: `{char::stat:0}`
+
+# Bulk Import via TSV
 
 # Bulk Importing Character Stats (tsv)
 

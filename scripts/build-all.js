@@ -11,7 +11,7 @@ const fileNames = [
     "Manual-Stats",
     "Pathbuilder-Stats",
     "Using-Stats-in-Dice-Rolls",
-    "Bulk-Importing-Character-Stats-(tsv)",
+    "Bulk-Import-via-TSV",
     "Color-Management",
     "Dialog",
     "Dice",
