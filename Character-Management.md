@@ -114,34 +114,96 @@ These commands allow you to turn Auto Dialog on and off.
 
 ### Auto Dialog On
 
-This command turns on Auto Dialog for the given Character in the given Channel (or the current Channel if one isn't given).
-You can specify more than one Channel.
-You can specify `dialogPostType=` if you wish.
+This command turns Auto Dialog *on*.
+- If the command is for PC and no PC is given then the primary PC is used.
+- If no channel is given then the current channel is used.
+  - You can specify more than one Channel.
+- You can specify `dialogPostType=` if you wish.
+  - `Post`
+  - `Embed`
 
-Valid `dialogPostType` values:
-- `Post`
-- `Embed`
-
-Examples:
+Primary PC in current channel:
 ```
 sage! pc auto on
 sage! pc auto on dialogPostType="Post"
-sage! npc auto on name="Gobbo the Goblin" #goblin-campfire
+```
+
+Primary PC in specific channel(s):
+```
+sage! pc auto on #main-ic
+sage! pc auto on #main-ic #hero-campfire
+sage! pc auto on #main-ic dialogPostType="Post"
+```
+
+Specific PC in current channel:
+```
+sage! pc auto on name="Wiz Bob"
+sage! pc auto on name="Wiz Bob" dialogPostType="Post"
+```
+
+Specific PC in specific channel(s):
+```
+sage! pc auto on name="Wiz Bob" #main-ic
+sage! pc auto on name="Wiz Bob" #main-ic #hero-campfire
+sage! pc auto on name="Wiz Bob" #main-ic dialogPostType="Post"
+```
+
+GM and NPC examples:
+```
+sage! gm auto on
 sage! gm auto on #main-ic #lore-dump
+
+sage! npc auto on name="Gobbo the Goblin"
+sage! npc auto on name="Gobbo the Goblin" #goblin-campfire
 ```
 
 > NOTE: The `embed` option uses Discord embeds to show your content, but RPG Sage has no way of knowing if you have embeds turned on or off! If you plan on using embeds, you will need to ensure they are turned on in your Discord settings. As of this edit, they are in Settings > Chat > Embeds and Link Previews.
 
 ### Auto Dialog Off
 
-This command turns off Auto Dialog for the given Character in the given Channel (or the current Channel if one isn't given).
-You can specify more than one Channel.
+This command turns Auto Dialog *off*.
+- If the command is for PC and no PC is given, then the primary PC is used.
+- If no channel is given, then the current channel is used.
+  - You can specify more than one Channel.
 
-Examples:
+Primary PC in current channel:
 ```
 sage! pc auto off
-sage! npc auto off name="Gobbo the Goblin" #goblin-campfire
+```
+
+Primary PC in specific channel(s):
+```
+sage! pc auto off #main-ic
+sage! pc auto off #main-ic #hero-campfire
+```
+
+Specific PC in current channel:
+```
+sage! pc auto off name="Wiz Bob"
+```
+
+Specific PC in specific channel(s):
+```
+sage! pc auto off name="Wiz Bob" #main-ic
+sage! pc auto off name="Wiz Bob" #main-ic #hero-campfire
+```
+Current Channel Examples:
+```
+sage! pc auto off
+sage! pc auto off name="Wiz Bob"
+
+sage! gm auto off
+
+sage! npc auto off name="Gobbo the Goblin"
+```
+
+GM and NPC examples:
+```
+sage! gm auto off
 sage! gm auto off #main-ic #lore-dump
+
+sage! npc auto off name="Gobbo the Goblin"
+sage! npc auto off name="Gobbo the Goblin" #goblin-campfire
 ```
 
 ## Character Stats
