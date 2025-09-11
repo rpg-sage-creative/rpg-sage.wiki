@@ -37,13 +37,13 @@ The following are the main columns needed to drive the import. For more detail o
 * `avatar` - the url for the image on the right side of Dialog when using an embeds to display Dialog.
 * `charName` -  the name of the parent character of a minion or companion.
 * `color` - the color to be used for the sidebar on embeds
-* `gameSystem` - the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. 
+* `gameSystem` - the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. Defaults to the `Game`'s system but can be overridden to `none`
 * `name` -(required) the display name of the character.
 * `token` - the url for the image on the left side of Dialog.
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
 * `user` - for pcs and their companions - assigns the discord id of the player
 
-The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is.
+The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is. Imported characters that have a `maxHP` value have their `hp` value set to the max.
 
 ## Exporting a tsv from Google Sheets
 
