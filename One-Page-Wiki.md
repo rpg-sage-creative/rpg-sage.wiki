@@ -3518,6 +3518,8 @@ Example:
 ```
 sage! user update dialogPostType="post"
 sage! user update sagePostType="embed"
+sage! user update dmOnDelete="yes"
+sage! user update dmOnEdit="no"
 ```
 
 # User Options
@@ -3544,6 +3546,44 @@ sage! user update dialogPostType="unset"
 ```
 
 > NOTE: The `embed` option uses Discord embeds to show your content, but RPG Sage has no way of knowing if you have embeds turned on or off! If you plan on using embeds, you will need to ensure they are turned on in your Discord settings. As of this edit, they are in Settings > Chat > Embeds and Link Previews.
+
+<br>
+
+### `dmOnDelete=""`
+***
+
+This tells RPG Sage if it should DM you the details about messages you delete using RPG Sage commands.
+
+Valid `dmOnDelete` values:
+- `true`
+- `false`
+- `yes`
+- `no`
+
+<br>
+
+Examples:
+```
+sage! user update dmOnDelete="yes"
+sage! user update dmOnDelete="false"
+```
+
+### `dmOnEdit=""`
+***
+
+This tells RPG Sage if it should DM you the details about messages you edit using RPG Sage commands.
+
+Valid `dmOnEdit` values:
+- `true`
+- `false`
+- `yes`
+- `no`
+
+Examples:
+```
+sage! user update dmOnEdit="true"
+sage! user update dmOnEdit="no"
+```
 
 <br>
 

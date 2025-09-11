@@ -24,6 +24,44 @@ sage! user update dialogPostType="unset"
 
 <br>
 
+### `dmOnDelete=""`
+***
+
+This tells RPG Sage if it should DM you the details about messages you delete using RPG Sage commands.
+
+Valid `dmOnDelete` values:
+- `true`
+- `false`
+- `yes`
+- `no`
+
+<br>
+
+Examples:
+```
+sage! user update dmOnDelete="yes"
+sage! user update dmOnDelete="false"
+```
+
+### `dmOnEdit=""`
+***
+
+This tells RPG Sage if it should DM you the details about messages you edit using RPG Sage commands.
+
+Valid `dmOnEdit` values:
+- `true`
+- `false`
+- `yes`
+- `no`
+
+Examples:
+```
+sage! user update dmOnEdit="true"
+sage! user update dmOnEdit="no"
+```
+
+<br>
+
 ### `sagePostType=""`
 ***
 

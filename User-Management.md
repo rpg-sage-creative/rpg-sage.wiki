@@ -24,5 +24,7 @@ Example:
 ```
 sage! user update dialogPostType="post"
 sage! user update sagePostType="embed"
+sage! user update dmOnDelete="yes"
+sage! user update dmOnEdit="no"
 ```
 
