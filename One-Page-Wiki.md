@@ -3529,6 +3529,23 @@ These options are used during [User Management](./One-Page-Wiki#user-management)
 
 <br>
 
+### `dialogDiceBehavior=""`
+***
+
+This determines if RPG Sage treats `[]` as regular dice and `[[]]` as inline dice (default behavior), or the reverse.
+
+Valid `dialogDiceBehavior` values:
+- `DEFAULT` normal behavior is that `[]` send separate results and `[[]]` provide results in the dialog *default*
+- `INLINE` inline behavior is that `[[]]` send separate results and `[]` provide results in the dialog
+
+Examples:
+```
+sage! user update dialogDiceBehavior="inline"
+sage! user update dialogDiceBehavior="default"
+```
+
+<br>
+
 ### `dialogPostType=""`
 ***
 
@@ -3555,10 +3572,8 @@ sage! user update dialogPostType="unset"
 This tells RPG Sage if it should DM you the details about messages you delete using RPG Sage commands.
 
 Valid `dmOnDelete` values:
-- `true`
-- `false`
-- `yes`
-- `no`
+- `TRUE` or `YES`
+- `FALSE` or `NO` *default*
 
 <br>
 
@@ -3574,15 +3589,32 @@ sage! user update dmOnDelete="false"
 This tells RPG Sage if it should DM you the details about messages you edit using RPG Sage commands.
 
 Valid `dmOnEdit` values:
-- `true`
-- `false`
-- `yes`
-- `no`
+- `TRUE` or `YES` *default*
+- `FALSE` or `NO`
 
 Examples:
 ```
 sage! user update dmOnEdit="true"
 sage! user update dmOnEdit="no"
+```
+
+<br>
+
+### `moveDirectionOutputType=""`
+***
+
+This determines how RPG Sage's displays movement directions when it parses your input in dialog / maps.
+If you move a map token using `[n n n ne e e]` or include it in a dialog post, RPG Sage converts it to arrows to make it more readable.
+This setting determines how those arrows are displayed to you.
+
+Valid `moveDirectionOutputType` values:
+- `COMPACT` counts the same direction to reduce arrows, as: 3️⃣⬆️ ↗️ 2️⃣➡️ *(default)*
+- `VERBOSE` displays each direction as an arrow, using no numbers, as ⬆️ ⬆️ ⬆️ ↗️ ➡️ ➡️
+
+Examples:
+```
+sage! user update moveDirectionOutputType="verbose"
+sage! user update moveDirectionOutputType="compact"
 ```
 
 <br>
