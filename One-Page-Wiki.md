@@ -1609,7 +1609,7 @@ You can react to a message with ❓ and Sage will look up the information about 
 
 These commands are for managing Advanced Dialog commands, known as Dialog Macros, that make repeat Dialog easier to use.
 
-Dialog Macros allow you to take a long Dialog command and shorten it. Any valid Dialog is valid when creating an Dialog Macro ... meaning in addition to requiring the type (`npc`, `pc`, `enemy`, `familiar`) and name, you can include any part of a Dialog Post Command in a Dialog Macro, even content!
+Dialog Macros allow you to take a long Dialog command and shorten it. Any valid Dialog is valid when creating an Dialog Macro ... meaning in addition to requiring the type (`npc`, `pc`, `enemy`, `familiar`, etc) and name, you can include any part of a Dialog Post Command in a Dialog Macro, even content!
 
 > Dialog Macros were originally created as RPG Sage's first form of alias. Dialog Macros have expanded in functionality and aliases have been added directly to characters. An upcoming update will change these commands from their current `alias` to something more fitting.
 
@@ -1618,8 +1618,9 @@ Management Examples:
 sage! alias delete name="AngryBob"
 sage! alias details name="AngryBob"
 sage! alias list
-sage! alias set name="AngryBob" value="enemy::Farmer Bob::"
-sage! alias set name="HappyBob" value="ally::Farmer Bob::"
+sage! alias set name="AngryBob" for="enemy::Farmer Bob::{text}"
+sage! alias set name="HappyBob" for="ally::Farmer Bob::{text}"
+sage! alias set name="BobSpeaks" for="npc::Farmer Bob::**'{text}'** says Bob."
 ```
 
 Usage Examples:
@@ -1627,6 +1628,8 @@ Usage Examples:
 angrybob::"Why are you adventurer's always riding through my field!?"
 
 happybob::"Won't you come in for dinner?"
+
+bobspeaks::Hey there!
 ```
 
 # Dice Basics
