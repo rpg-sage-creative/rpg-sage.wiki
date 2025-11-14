@@ -259,6 +259,25 @@ Essence 20 Example:
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
+
+### Exporting Characters as TSV
+
+You can export a single character or a group of characters to TSV.
+For more info on importing characters from TSV, see [Bulk Import via TSV](./Bulk-Import-via-TSV)
+
+To export a single PC or NPC, use:
+```
+sage! pc export name=""
+sage! npc export name=""
+```
+*the name argument can also be their alias*
+
+To export all PCs or NPCs of a Game:
+```
+sage! pc export
+sage! npc export
+```
+
 ### Link to Character Sheet
 
 Once you have imported a character, you can turn on a link in character dialog back to the post containing the imported character sheet, or turn it off again.

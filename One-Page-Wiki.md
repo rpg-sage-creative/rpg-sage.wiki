@@ -524,6 +524,25 @@ Essence 20 Example:
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
+
+### Exporting Characters as TSV
+
+You can export a single character or a group of characters to TSV.
+For more info on importing characters from TSV, see [Bulk Import via TSV](./One-Page-Wiki#bulk-import-via-tsv)
+
+To export a single PC or NPC, use:
+```
+sage! pc export name=""
+sage! npc export name=""
+```
+*the name argument can also be their alias*
+
+To export all PCs or NPCs of a Game:
+```
+sage! pc export
+sage! npc export
+```
+
 ### Link to Character Sheet
 
 Once you have imported a character, you can turn on a link in character dialog back to the post containing the imported character sheet, or turn it off again.
@@ -1323,13 +1342,13 @@ The following are the main columns needed to drive the import. For more detail o
 * `avatar` - the url for the image on the right side of Dialog when using an embeds to display Dialog.
 * `charName` -  the name of the parent character of a minion or companion.
 * `color` - the color to be used for the sidebar on embeds
-* `gameSystem` - the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. 
+* `gameSystem` - the Game System, which determines how RPG Sage handles certain features, such as Dice and Search. Defaults to the `Game`'s system but can be overridden to `none`
 * `name` -(required) the display name of the character.
 * `token` - the url for the image on the left side of Dialog.
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
 * `user` - for pcs and their companions - assigns the discord id of the player
 
-The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is.
+The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is. Imported characters that have a `maxHP` value have their `hp` value set to the max.
 
 ## Exporting a tsv from Google Sheets
 
