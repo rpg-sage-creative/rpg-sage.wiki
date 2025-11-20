@@ -4,7 +4,7 @@ Related Topics: [Character Management](./Character-Management), [Character Optio
 
 # Pathbuilder Stats
 
-When using a linked Pathbuilder import, you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
+When using a linked Pathbuilder import (detailed [here](./Importing-Characters)), you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
 
 ## Stats and Prefixes
 
