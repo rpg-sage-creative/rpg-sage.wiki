@@ -169,4 +169,4 @@ Output:
 
 In the previous examples, you saw dialog stat usage as `{char::stat.bar}` or `{char::stat.dots}`. This is done to highlight that a GM can show the bars and dots of characters by referencing their names/aliases. A player usually only needs `{stat.bar}` or `{stat.dots}` to reference their acting character.
 
-In addition to displaying these in dialog, it is also worth nothing that these can be added to stat templates, such as `displayName.template` or `dialogFooter.template` allowing them to automatically be appending to the display name or footer of each dialog post for a character.
+In addition to displaying these in dialog, it is also worth noting that these can be added to stat templates, such as `displayName.template` or `dialogFooter.template` allowing them to automatically be appending to the display name or footer of each dialog post for a character.
