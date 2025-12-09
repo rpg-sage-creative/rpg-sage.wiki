@@ -34,7 +34,7 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 
 [Dialog Commands](./Dialog)
 
-[Dice Commands](./Dice)
+[Dice Commands](./Dice#dice-basics)
 - [Dice Output](./Dice-Output)
 - [Dice by Game System](./Dice-by-Game-System)
 - [Dice Macros](./Dice-Macros)
