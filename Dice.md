@@ -4,6 +4,13 @@ Related Topics: [Dice Command](./Dice), [Dice Output](./Dice-Output), [Dice by G
 
 # Dice Basics
 
+RPG Sage offers the ability to simulate rolling dice using random number generation.
+The basic structure of a die roll requires dice in the `XdY` format inside square brackets `[]`.
+When RPG Sage finds a message from you that includes dice, it will generate the required numbers and the post the results of your rolls.
+By default, these results are posted in the same channel you rolled them in, but that can be changed by your GM or admin.
+When you are posting dialog in character, dice inside your dialog are read and posted after your dialog post.
+If you wish to have the dice results inside your dialog, then you can use double brackets `[[]]` to tell RPG Sage to put the results in the dialog post (this is the "inline" option).
+
 ### Table of Contents
 - [Dice Basics](./Dice#dice-basics)
 - [Dice Tests](./Dice#dice-tests)

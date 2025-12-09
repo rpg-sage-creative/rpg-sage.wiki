@@ -977,8 +977,7 @@ For readability, this represents a "simplified" value of your currency by rollin
 
 # Pathbuilder Stats
 
-When using a linked Pathbuilder import, you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
-
+When using a linked Pathbuilder import (detailed [here](./One-Page-Wiki#importing-characters)), you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
 ## Stats and Prefixes
 
 When using most stats, such as Perception, lores, saving throws, and skills ... referencing the name will return the total modifier (which should include level, proficiency, and stat mods). If you want other info, you can use the following prefixes to: `dc`, `ext`,  `label`,  `labeled`, `mod`,  `p`, `prof`, `proficiency`
@@ -1365,14 +1364,18 @@ This bar uses the following character strings to represent the horizontal bar:
 
 Additionally, you can create your own bars by stringing together your choice of characters, ascii, or emoji.
 While you can use custom Discord emoji, such as :heart:, these examples will use regular emoji for readability.
-To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, representing 0%, < 50%, < 100%, and 100%. You can have more than 4 value breakpoints. Ex:
+To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, but you can have more. The first is 0%, last is 100%, and the other values are used to calculate breakpoints based on percentage of `maxstat`. Ex:
 ```
 sage! npc update name="BadGuy" hp.bar.values=" 🤍🤍🤍🤍🤍 , 🩷🤍🤍🤍🤍 ,🩷🩷🤍🤍🤍 , 🩷🩷🩷🤍🤍 , 🩷🩷🩷🩷🤍 , 🩷🩷🩷🩷🩷 "
+```
+*Leading and trailing spaces will be stripped out, so you can have spaces around your commas for readability.*
+
+Optionally, you can specify a value for when the `stat` percentage is invalid by adding another value at the end after two commas.
+```
 sage! npc update name="BadGuy" hp.bar.values=" 🤍🤍🤍🤍🤍 , 🩷🤍🤍🤍🤍 ,🩷🩷🤍🤍🤍 , 🩷🩷🩷🤍🤍 , 🩷🩷🩷🩷🤍 , 🩷🩷🩷🩷🩷 ,, 💔💔💔💔💔"
 ```
-*leading and trailing spaces will be stripped out, so you can have spaces around your commas for readability*
 
-HP "Bar" output and corresponding % range:
+HP "Bar" example output and corresponding % range:
 - 🤍🤍🤍🤍🤍 0%
 - 🩷🤍🤍🤍🤍 < 25%
 - 🩷🩷🤍🤍🤍 < 50%
@@ -1382,6 +1385,11 @@ HP "Bar" output and corresponding % range:
 - 💔💔💔💔💔 invalid
   - optional, defaults to simple `?` if missing
   - requires two commas before it
+
+If you create custom bar emoji consisting of multiple emoji that look like a single image/emoji, you need to remove any spaces between the pieces that make up the whole. Ex:
+```
+sage! npc update name="BadGuy" hp.bar.values=" :l-no::no::no::r-no: , :l-yes::no::no::r-no: ,:l-yes::yes::no::r-no: , :l-yes::yes::yes::r-no: , :l-yes::yes::yes::r-yes: "
+```
 
 While they are called bars, you can use single emoji to just as easily create "gauges":
 ```
@@ -1470,7 +1478,7 @@ Output:
 
 In the previous examples, you saw dialog stat usage as `{char::stat.bar}` or `{char::stat.dots}`. This is done to highlight that a GM can show the bars and dots of characters by referencing their names/aliases. A player usually only needs `{stat.bar}` or `{stat.dots}` to reference their acting character.
 
-In addition to displaying these in dialog, it is also worth nothing that these can be added to stat templates, such as `displayName.template` or `dialogFooter.template` allowing them to automatically be appending to the display name or footer of each dialog post for a character.
+In addition to displaying these in dialog, it is also worth noting that these can be added to stat templates, such as `displayName.template` or `dialogFooter.template` allowing them to automatically be appending to the display name or footer of each dialog post for a character.
 
 # Bulk Import via TSV
 
@@ -1817,6 +1825,13 @@ bobspeaks::Hey there!
 ```
 
 # Dice Basics
+
+RPG Sage offers the ability to simulate rolling dice using random number generation.
+The basic structure of a die roll requires dice in the `XdY` format inside square brackets `[]`.
+When RPG Sage finds a message from you that includes dice, it will generate the required numbers and the post the results of your rolls.
+By default, these results are posted in the same channel you rolled them in, but that can be changed by your GM or admin.
+When you are posting dialog in character, dice inside your dialog are read and posted after your dialog post.
+If you wish to have the dice results inside your dialog, then you can use double brackets `[[]]` to tell RPG Sage to put the results in the dialog post (this is the "inline" option).
 
 ### Simple Rolls
 ```
