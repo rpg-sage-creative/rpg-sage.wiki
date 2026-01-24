@@ -225,7 +225,8 @@ In addition to creating your characters stats manually, you might be able to imp
 Currently, this feature is in early stages and limited in what you can import, but it will continue to expand over time.
 
 Slash Command:
-This only supports Pathbuilder2e and Essence 20 form fillable PDFs:
+
+The Slash Command only supports Pathbuilder2e and Essence 20 form fillable PDFs:
 <a name="pathbuilder2e-import"></a>
 #### [Pathbuilder 2e](https://pathbuilder2e.com/?referer=rpg-sage) JSON Export
 - ☰ » Export Character 
