@@ -307,7 +307,7 @@ Essence 20 Example:
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
 
-Uploaded Files Example; 
+Uploaded Files Example:
 
 Type the following, uploading the downloaded file with updates in the same post:
 ```
