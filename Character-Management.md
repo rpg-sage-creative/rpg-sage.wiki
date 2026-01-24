@@ -224,28 +224,75 @@ sage! pc update name="Bob the Fighter" conditions="unconscious"
 In addition to creating your characters stats manually, you might be able to import your character.
 Currently, this feature is in early stages and limited in what you can import, but it will continue to expand over time.
 
-This command currently only works with:
-- Pathbuilder 2e Export to JSON
-- Essence 20 form fillable PDF downloaded from Renegade Game Studios
-
 Slash Command:
+This only supports Pathbuilder2e and Essence 20 form fillable PDFs:
+
+#### [Pathbuilder 2e](https://pathbuilder2e.com/) 
+- ☰ » Export Character 
+- Export to JSON File
+- *Note the JSON `ID`*
 ```
 /sage-import pathbuilder-2e id:
-/sage-import essence20 pdf:
 ```
 Options:
 ```
 /sage-import pathbuilder-2e id: pin: attach:
+```
+> [!TIP]
+> [Starbuilder 2e](https://starbuilder2e.com/app.html) uses the same JSON ID system as Pathbuilder2e for Starfinder 2e PCs
+
+#### Essence 20 PDF 
+- Essence 20 form fillable PDF downloaded from Renegade Game Studios
+```
+/sage-import essence20 pdf:
+```
+Options:
+```
 /sage-import essence20 pdf: pin: attach:
 ```
+<a name="optional-import-parameters"></a>
+> [!NOTE]
+> `pin` *(optional)*
+> <br>
+> If this value is set to `true` then the imported character will be pinned in the channel.
+> 
+> `attach` *(optional)*
+> <br>
+> If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
+ 
+#### Pathmuncher JSON
+- [Hephaistos 2e](https://sf2e.hephaistos.online/) 
+  - &DownArrowBar; (save) » **{ }** Pathmuncher
+  - *download and save the `.json` file* 
+- Any Apps supporting Pathmuncher JSON exports
+- Saved Pathbuilder2e/Starbuilder2e JSON files
 
-`pin` *(optional)*
-<br>
-If this value is set to `true` then the imported character will be pinned in the channel.
+Type the following, uploading the downloaded file in the same post:
+```
+sage!import pathbuilder-2e
+```
+Including options:
+```
+sage!import pathbuilder-2e pin= attach=
+```
+> [!NOTE]
+> `pin=` & `attach=` are [optional import parameters](#optional-import-parameters).
+#### Starfinder 2e PDFs from Demiplane
+- Starfinder 2e PCs via Demiplane form fillable PDF download 
+> [!WARNING]
+> This command was provided as a temporary solution an may be subject to change.
 
-`attach` *(optional)*
-<br>
-If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
+Type the following, uploading the downloaded file in the same post:
+```
+sage!import sf2e
+```
+Including options:
+```
+sage!import sf2e pin= attach=
+```
+> [!NOTE]
+> Again `pin=` & `attach=` are [optional import parameters](#optional-import-parameters).
+
 
 ### Reimporting Characters
 
@@ -259,6 +306,11 @@ Essence 20 Example:
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
+Uploaded Files; type the following, uploading the downloaded file with updates in the same post:
+```
+sage! reimport 
+```
+
 
 ### Exporting Characters as TSV
 
