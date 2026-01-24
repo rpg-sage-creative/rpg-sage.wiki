@@ -227,7 +227,7 @@ Currently, this feature is in early stages and limited in what you can import, b
 Slash Command:
 This only supports Pathbuilder2e and Essence 20 form fillable PDFs:
 
-#### [Pathbuilder 2e](https://pathbuilder2e.com/) 
+#### [Pathbuilder 2e](https://pathbuilder2e.com/) JSON Export
 - ☰ » Export Character 
 - Export to JSON File
 - *Note the JSON `ID`*
@@ -260,7 +260,7 @@ Options:
 > <br>
 > If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
  
-#### Pathmuncher JSON
+#### Pathmuncher JSON Files
 - [Hephaistos 2e](https://sf2e.hephaistos.online/) 
   - &DownArrowBar; (save) » **{ }** Pathmuncher
   - *download and save the `.json` file* 
