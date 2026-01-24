@@ -227,7 +227,7 @@ Currently, this feature is in early stages and limited in what you can import, b
 Slash Command:
 This only supports Pathbuilder2e and Essence 20 form fillable PDFs:
 <a name="pathbuilder2e-import"></a>
-#### [Pathbuilder 2e](https://pathbuilder2e.com/) JSON Export
+#### [Pathbuilder 2e](https://pathbuilder2e.com/?referer=rpg-sage) JSON Export
 - ☰ » Export Character 
 - Export to JSON File
 - *Note the JSON `ID`*
@@ -239,7 +239,7 @@ Options:
 /sage-import pathbuilder-2e id: pin: attach:
 ```
 > [!TIP]
-> [Starbuilder 2e](https://starbuilder2e.com/app.html) uses the same JSON ID system as Pathbuilder2e for Starfinder 2e PCs
+> [Starbuilder 2e](https://starbuilder2e.com/app.html?referer=rpg-sage) uses the same JSON ID system as Pathbuilder2e for Starfinder 2e PCs
 
 #### Essence 20 PDF 
 - Essence 20 form fillable PDF downloaded from Renegade Game Studios
@@ -262,7 +262,7 @@ Options:
  
 <a name="pathmuncher-import"></a><a name="pathmuncher"></a>
 #### Pathmuncher JSON Files
-- <a name="hephaistos2e-import"></a>[Hephaistos 2e](https://sf2e.hephaistos.online/)
+- <a name="hephaistos2e-import"></a>[Hephaistos 2e](https://sf2e.hephaistos.online/?referer=rpg-sage)
   - &DownArrowBar; (save) » **{ }** Pathmuncher
   - *download and save the `.json` file* 
 - Any Apps supporting Pathmuncher JSON exports
