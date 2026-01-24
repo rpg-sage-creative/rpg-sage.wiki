@@ -226,7 +226,7 @@ Currently, this feature is in early stages and limited in what you can import, b
 
 Slash Command:
 This only supports Pathbuilder2e and Essence 20 form fillable PDFs:
-
+<a name="pathbuilder2e-import"></a>
 #### [Pathbuilder 2e](https://pathbuilder2e.com/) JSON Export
 - ☰ » Export Character 
 - Export to JSON File
@@ -260,8 +260,9 @@ Options:
 > <br>
 > If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
  
+<a name="pathmuncher-import"></a><a name="pathmuncher"></a>
 #### Pathmuncher JSON Files
-- [Hephaistos 2e](https://sf2e.hephaistos.online/) 
+- <a name="hephaistos2e-import"></a>[Hephaistos 2e](https://sf2e.hephaistos.online/)
   - &DownArrowBar; (save) » **{ }** Pathmuncher
   - *download and save the `.json` file* 
 - Any Apps supporting Pathmuncher JSON exports
@@ -277,8 +278,9 @@ sage!import pathbuilder-2e pin= attach=
 ```
 > [!NOTE]
 > `pin=` & `attach=` are [optional import parameters](#optional-import-parameters).
+
 #### Starfinder 2e PDFs from Demiplane
-- Starfinder 2e PCs via Demiplane form fillable PDF download 
+- <a name="demiplane-sf2e-import"></a>Starfinder 2e PCs via Demiplane form fillable PDF download 
 > [!WARNING]
 > This command was provided as a temporary solution an may be subject to change.
 
@@ -298,16 +300,18 @@ sage!import sf2e pin= attach=
 
 You can update an imported character sheet by replying to it with the id or pdf you wish to replace it with.
 
-Pathbuilder 2e Example:
+Pathbuilder 2e Example: <a name="pathbuilder2e-reimport"></a>
+
 ```
 sage! reimport id="123456"
 ```
-Essence 20 Example:
+Essence 20 Example: <a name="essence20-reimport"></a>
+
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
 
-Uploaded Files Example:
+Uploaded Files Example:<a name="upload-reimport"></a>
 
 Type the following, uploading the downloaded file with updates in the same post:
 ```
