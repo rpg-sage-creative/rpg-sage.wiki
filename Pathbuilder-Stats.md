@@ -4,7 +4,7 @@ Related Topics: [Character Management](./Character-Management), [Character Optio
 
 # Pathbuilder Stats
 
-When using a linked Pathbuilder import (detailed [here](./Character-Management#pathbuilder2e-import)), you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
+When using a linked Pathbuilder import (detailed [here](./Character-Management#importing-characters)), you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
 ## Stats and Prefixes
 
 When using most stats, such as Perception, lores, saving throws, and skills ... referencing the name will return the total modifier (which should include level, proficiency, and stat mods). If you want other info, you can use the following prefixes to: `dc`, `ext`,  `label`,  `labeled`, `mod`,  `p`, `prof`, `proficiency`
