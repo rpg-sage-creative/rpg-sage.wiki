@@ -306,11 +306,14 @@ Essence 20 Example:
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
-Uploaded Files; type the following, uploading the downloaded file with updates in the same post:
+
+Uploaded Files Example; 
+Type the following, uploading the downloaded file with updates in the same post:
 ```
 sage! reimport 
 ```
-
+> [!TIP]
+> Don't forget to start off by replying to the original CharSheet first!
 
 ### Exporting Characters as TSV
 
