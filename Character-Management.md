@@ -282,7 +282,7 @@ sage!import pathbuilder-2e pin= attach=
 #### Starfinder 2e PDFs from Demiplane
 - <a name="demiplane-sf2e-import"></a>Starfinder 2e PCs via Demiplane form fillable PDF download 
 > [!WARNING]
-> This command was provided as a temporary solution an may be subject to change.
+> This command was provided as a temporary solution & may be subject to change.
 
 Type the following, uploading the downloaded file in the same post:
 ```
