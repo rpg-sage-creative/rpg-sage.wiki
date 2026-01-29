@@ -490,41 +490,101 @@ sage! pc update name="Bob the Fighter" conditions="unconscious"
 In addition to creating your characters stats manually, you might be able to import your character.
 Currently, this feature is in early stages and limited in what you can import, but it will continue to expand over time.
 
-This command currently only works with:
-- Pathbuilder 2e Export to JSON
-- Essence 20 form fillable PDF downloaded from Renegade Game Studios
-
 Slash Command:
+
+The Slash Command only supports Pathbuilder2e and Essence 20 form fillable PDFs:
+<a name="pathbuilder2e-import"></a>
+#### [Pathbuilder 2e](https://pathbuilder2e.com/?referer=rpg-sage) JSON Export
+- ☰ » Export Character 
+- Export to JSON File
+- *Note the JSON `ID`*
 ```
 /sage-import pathbuilder-2e id:
-/sage-import essence20 pdf:
 ```
 Options:
 ```
 /sage-import pathbuilder-2e id: pin: attach:
+```
+> [!TIP]
+> [Starbuilder 2e](https://starbuilder2e.com/app.html?referer=rpg-sage) uses the same JSON ID system as Pathbuilder2e for Starfinder 2e PCs
+
+#### Essence 20 PDF 
+- Essence 20 form fillable PDF downloaded from Renegade Game Studios
+```
+/sage-import essence20 pdf:
+```
+Options:
+```
 /sage-import essence20 pdf: pin: attach:
 ```
+<a name="optional-import-parameters"></a>
+> [!NOTE]
+> `pin` *(optional)*
+> <br>
+> If this value is set to `true` then the imported character will be pinned in the channel.
+> 
+> `attach` *(optional)*
+> <br>
+> If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
+ 
+<a name="pathmuncher-import"></a><a name="pathmuncher"></a>
+#### Pathmuncher JSON Files
+- <a name="hephaistos2e-import"></a>[Hephaistos 2e](https://sf2e.hephaistos.online/?referer=rpg-sage)
+  - &DownArrowBar; (save) » **{ }** Pathmuncher
+  - *download and save the `.json` file* 
+- Any Apps supporting Pathmuncher JSON exports
+- Saved Pathbuilder2e/Starbuilder2e JSON files
 
-`pin` *(optional)*
-<br>
-If this value is set to `true` then the imported character will be pinned in the channel.
+Type the following, uploading the downloaded file in the same post:
+```
+sage!import pathbuilder-2e
+```
+Including options:
+```
+sage!import pathbuilder-2e pin= attach=
+```
+> [!NOTE]
+> `pin=` & `attach=` are [optional import parameters](#optional-import-parameters).
 
-`attach` *(optional)*
-<br>
-If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
+#### Starfinder 2e PDFs from Demiplane
+- <a name="demiplane-sf2e-import"></a>Starfinder 2e PCs via Demiplane form fillable PDF download 
+> [!WARNING]
+> This command was provided as a temporary solution & may be subject to change.
+
+Type the following, uploading the downloaded file in the same post:
+```
+sage!import sf2e
+```
+Including options:
+```
+sage!import sf2e pin= attach=
+```
+> [!NOTE]
+> Again `pin=` & `attach=` are [optional import parameters](#optional-import-parameters).
 
 ### Reimporting Characters
 
 You can update an imported character sheet by replying to it with the id or pdf you wish to replace it with.
 
-Pathbuilder 2e Example:
+Pathbuilder 2e Example: <a name="pathbuilder2e-reimport"></a>
+
 ```
 sage! reimport id="123456"
 ```
-Essence 20 Example:
+Essence 20 Example: <a name="essence20-reimport"></a>
+
 ```
 sage! reimport pdf="https://url_to_updated_character.pdf"
 ```
+
+Uploaded Files Example:<a name="upload-reimport"></a>
+
+Type the following, uploading the downloaded file with updates in the same post:
+```
+sage! reimport 
+```
+> [!TIP]
+> Don't forget to start off by replying to the original CharSheet first!
 
 ### Exporting Characters as TSV
 
@@ -977,7 +1037,7 @@ For readability, this represents a "simplified" value of your currency by rollin
 
 # Pathbuilder Stats
 
-When using a linked Pathbuilder import (detailed [here](./One-Page-Wiki#importing-characters)), you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
+When using a linked [Pathbuilder2e import](./One-Page-Wiki#pathbuilder2e-import) (detailed [here](./One-Page-Wiki#importing-characters)), you can get a bunch of info. Some of it is direct from the imported character, some from the sheet, and some you can manually set/override.
 ## Stats and Prefixes
 
 When using most stats, such as Perception, lores, saving throws, and skills ... referencing the name will return the total modifier (which should include level, proficiency, and stat mods). If you want other info, you can use the following prefixes to: `dc`, `ext`,  `label`,  `labeled`, `mod`,  `p`, `prof`, `proficiency`
