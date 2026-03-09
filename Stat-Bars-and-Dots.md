@@ -157,8 +157,8 @@ To do so, you provide the "off" and "on" emoji separated by a comma. Optionally,
 
 Example:
 ```
-sage! pc update name="SpeedRacer" flags=1 flags.dots.value=" 🏴, 🏁 "
-sage! pc update name="SpeedRacer" laps=3 maxlaps=5 laps.dots.value=" 🏴, 🏳️ , 🚩"
+sage! pc update name="SpeedRacer" flags=1 flags.dots.values=" 🏴, 🏁 "
+sage! pc update name="SpeedRacer" laps=3 maxlaps=5 laps.dots.values=" 🏴, 🏳️ , 🚩"
 ```
 
 Output:
