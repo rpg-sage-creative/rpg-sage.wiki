@@ -7,6 +7,8 @@ These commands are for Paizo's Pathfinder 2e Game.
 
 These commands are meant to provide a quick way to see a list of various things in Pathfinder 2e.
 
+> NOTE: These commands have been disabled due to the data being terribly out of date. When we can get the data updated, we will turn these back on.
+
 ### List Gods by Domain
 
 This command lets you list gods that have the given Domain.

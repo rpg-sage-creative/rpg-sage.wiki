@@ -113,7 +113,7 @@ sage! encounter builder
 
 These commands will search content loaded by RPG Sage as well as Archives of Nethys and return the top 10 hits (as well as a count of total hits). Results that RPG Sage can display directly in the channel will hae a numeric emoji that you can react with to see the item. Results that have an AoN url will have an AoN Icon as well as a link to the page with the results. There will also be a link at the bottom of the list that takes you to the AoN search page with your query loaded so that you can see the full results.
 
-*Note: This command only works in channels set to use one of the PF/SF games.*
+*Note: This command only works in channels set to use one of the PF/SF games. PF1e has been disabled due to speed/timeout issues.*
 
 ### Find
 
