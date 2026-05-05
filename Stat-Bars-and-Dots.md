@@ -138,7 +138,7 @@ sage! pc update name="SpaceWizzard" charges=3 charges.max=4 grenades=1
 ```
 
 Output Examples:
-> `{SpaceWizzard::charges.hexes}` becomes ⬢⬢⬢⬡
+> `{SpaceWizzard::charges.hexes}` becomes ⬢⬢⬢⬡<br>
 > `{SpaceWizzard::grenades.str}` becomes ★
 
 ### Value Dots (letters)
