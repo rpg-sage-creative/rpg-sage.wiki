@@ -160,7 +160,7 @@ sage! pc update name="Wizzard" mana=2 mana.max=5
 ```
 
 Output Examples:
-> `{Wizzard::heropoints.letters}` becomes 🅗ⒽⒽ
+> `{Wizzard::heropoints.letters}` becomes 🅗ⒽⒽ<br>
 > `{Wizzard::mana.az}` becomes 🅜🅜ⓂⓂⓂ
 
 ### Value Dots (spell slots)
@@ -175,8 +175,8 @@ sage! pc update name="Wizzard" spells.2nd=1 spells.2nd.max=2
 ```
 
 Output Examples:
-> `{Wizzard::cantrips.slots}` becomes 🅒🅒🅒🅒
-> `{Wizzard::first.slots}` becomes ❶❶❶
+> `{Wizzard::cantrips.slots}` becomes 🅒🅒🅒🅒<br>
+> `{Wizzard::first.slots}` becomes ❶❶❶<br>
 > `{Wizzard::spells.2nd.slots}` becomes ❷②
 
 ### Value Dots (custom)
@@ -191,7 +191,7 @@ sage! pc update name="SpeedRacer" laps=3 laps.max=5 laps.dots.values=" 🏴, �
 ```
 
 Output:
-> `{SpeedRacer::flags.dots}` becomes 🏁
+> `{SpeedRacer::flags.dots}` becomes 🏁<br>
 > `{SpeedRacer::laps.dots}` becomes 🏳️🏳️🏳️🏴🏴
 
 ## Bars and Dots in Dialog
