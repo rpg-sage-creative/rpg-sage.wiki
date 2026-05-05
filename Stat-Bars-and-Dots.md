@@ -9,9 +9,9 @@ Value bars are used to render how "full" something is as a percentage.
 Value bars assume that 0 is the lowest ("empty") value.
 The classic, most common example, is hit points (health bar).
 
-For value bars to work, your character must have two related stats `stat` and `maxstat`, ex:
+For value bars to work, your character must have two related stats `stat` and `stat.max`, ex:
 ```
-sage! npc update name="BadGuy" hp="20" maxHp="20"
+sage! npc update name="BadGuy" hp="20" hp.max="20"
 ```
 
 Showing the value bar in a dialog post is as simple as including `{stat.bar}` in your dialog, ex:
@@ -32,7 +32,7 @@ The default value bar is a series of ascii characters that represents a vertical
 - `▕▇` < 100%
 - `▕█` 100% (full/max)
 - `▕?` invalid
-  - shown when either `stat` or `maxstat` aren't numbers or produce an invalid result
+  - shown when either `stat` or `stat.max` aren't numbers or produce an invalid result
 
 ### HorizontalBar
 
@@ -55,7 +55,7 @@ This bar uses the following character strings to represent the horizontal bar:
 
 Additionally, you can create your own bars by stringing together your choice of characters, ascii, or emoji.
 While you can use custom Discord emoji, such as :heart:, these examples will use regular emoji for readability.
-To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, but you can have more. The first is 0%, last is 100%, and the other values are used to calculate breakpoints based on percentage of `maxstat`. Ex:
+To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, but you can have more. The first is 0%, last is 100%, and the other values are used to calculate breakpoints based on percentage of `stat.max`. Ex:
 ```
 sage! npc update name="BadGuy" hp.bar.values=" 🤍🤍🤍🤍🤍 , 🩷🤍🤍🤍🤍 ,🩷🩷🤍🤍🤍 , 🩷🩷🩷🤍🤍 , 🩷🩷🩷🩷🤍 , 🩷🩷🩷🩷🩷 "
 ```
@@ -114,9 +114,9 @@ gm:: Don't forget you can reroll using a heropoint: {Wizzard::heropoints.dots}
 Which displays as:
 > Don't forget you can reroll using a heropoint: ●●●
 
-If you want to show usage of a resource with dots, you need to include a `maxstat` as well, ex:
+If you want to show usage of a resource with dots, you need to include a `stat.max` as well, ex:
 ```
-sage! pc update name="Wizzard" heropoints="1" maxheropoints="3"
+sage! pc update name="Wizzard" heropoints="1" heropoints.max="3"
 ```
 This changes the above output to:
 > Don't forget you can reroll using a heropoint: ●○○
@@ -130,18 +130,18 @@ For quick, simple ascii character representation of resources, RPG Sage has the 
 - `△,▲` as `triangles`
 
 For our Pathfinder and Starfinder (and other) players:
-- `Ⓗ,🅗` as `heropoints`
 - `Ⓕ,🅕` as `focuspoints`
+- `Ⓗ,🅗` as `heropoints`
 - `Ⓜ,🅜` as `manapoints`
 - `Ⓢ,🅢` as `staminapoints`
 
 Some Examples:
 ```
-sage! pc update name="Wizzard" heropoints="1" maxheropoints="3" heropoints.dots.values="heropoints"
+sage! pc update name="Wizzard" heropoints="1" heropoints.max="3" heropoints.dots.values="heropoints"
 
-sage! pc update name="Wizzard" mana=2 maxmana=5 mana.dots.values="manapoints"
+sage! pc update name="Wizzard" mana=2 mana.max=5 mana.dots.values="manapoints"
 
-sage! pc update name="SpaceWizzard" spells=3 maxspells=4 spells.dots.values="hexes"
+sage! pc update name="SpaceWizzard" spells=3 spells.max=4 spells.dots.values="hexes"
 
 ```
 
@@ -158,7 +158,7 @@ To do so, you provide the "off" and "on" emoji separated by a comma. Optionally,
 Example:
 ```
 sage! pc update name="SpeedRacer" flags=1 flags.dots.values=" 🏴, 🏁 "
-sage! pc update name="SpeedRacer" laps=3 maxlaps=5 laps.dots.values=" 🏴, 🏳️ , 🚩"
+sage! pc update name="SpeedRacer" laps=3 laps.max=5 laps.dots.values=" 🏴, 🏳️ , 🚩"
 ```
 
 Output:

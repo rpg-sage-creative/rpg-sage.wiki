@@ -776,7 +776,7 @@ sage! pc create name="Mal" token="https://img.rpgsage.io/253330271678627841/char
 
 You can customize certain aspects of your character's output using templates.
 A template is a value that lets you setup what you want to say and put in where you want values from your character to be.
-A simple template that shows your character's name and hit points and max hit points could be: `{name} ({hp}/{maxHp} HP)`.
+A simple template that shows your character's name and hit points and max hit points could be: `{name} ({hp}/{hp.max} HP)`.
 
 The value in braces `{name}` is the key (or name) of the stat/value of your character, usually one you set using the update command but it can also be an imported stat you can access in dice/macros (see Manual Stats, Pathbuilder Stats, and Stats in Dice for more).
 
@@ -798,7 +798,7 @@ By adding a display name template, you can alter the way your character's name i
 
 Setting Display Name Template:
 ```
-sage! pc update displayName.template="{name} ({hp}/{maxHp} HP)"
+sage! pc update displayName.template="{name} ({hp}/{hp.max} HP)"
 ```
 
 > **NOTE:** If you do not include `{name}` in the template then the character's name will *NOT* be displayed.
@@ -807,7 +807,7 @@ sage! pc update displayName.template="{name} ({hp}/{maxHp} HP)"
 
 You can set a template that will be added to the bottom of every dialog you post.
 ```
-sage! pc update dialogFooter.template="{hp}/{maxHp} Hit Points; {heroPoints}/3 Hero Points"
+sage! pc update dialogFooter.template="{hp}/{hp.max} Hit Points; {heroPoints}/3 Hero Points"
 ```
 
 Related to this, are the `sheet.url` and `sheet.link` values, below.
@@ -845,7 +845,7 @@ This was done to make it a little easier to organize your custom sheets.
 Example Custom Sheet Template:
 ```
 sage! pc update stats.template="S {str} / D {dex} / Co {con} / I {int} / W {wis} / Ch {cha}"
-sage! pc update hp.template="{hp}/{maxHp} HP" ac.template="{ac} AC ({ogac} Off-guard)"
+sage! pc update hp.template="{hp}/{hp.max} HP" ac.template="{ac} AC ({ogac} Off-guard)"
 sage! pc update customSheet.template="{stats.template}
 {ac.template} {hp.template}"
 ```
@@ -870,7 +870,7 @@ They are also accessible in your dice rolls (and most importantly, macros).
 ## Basic Example
 
 Stats are set using the format `key="value"`.
-- `key` can only have letters, numbers and periods
+- `key` can only have letters, numbers, and periods
 - `value` can be anything, as long as it is quoted
 
 *Mobile devices often use curly quotes and it can be easy to get mismatched quote characters.*
@@ -878,7 +878,7 @@ Stats are set using the format `key="value"`.
 Common Examples:
 ```
 sage! pc update name="Bardok" level="2"
-sage! pc update name="Bardok" hp="10" maxHp="20"
+sage! pc update name="Bardok" hp="10" hp.max="20"
 sage! pc update name="Bardok" mod.dex="+3" dexterity="16"
 sage! pc update name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
 ```
@@ -990,7 +990,7 @@ If your character is for DnD5e, Pathfinder, or Starfinder, RPG Sage has some con
 
 For instance:
 ```
-sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" maxHp="12" ac="13"
+sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" hp.max="12" ac="13"
 ```
 Instead of listing all those stats out one at a time, RPG Sage will display them in a format you are familiar with:
 > Willy the Wizard<br>
@@ -1362,7 +1362,7 @@ Refers to the stat/data you are trying to grab. Examples:
 - `level`
 - `ac`
 - `hp`
-- `maxhp`
+- `hp.max`
 
 ## Default Value
 If the value isn't found, your `{char::stat}` will show up in your roll as part of the description. Setting a default value of 0 will avoid that. Ex: `{char::stat:0}`
@@ -1378,9 +1378,9 @@ Value bars are used to render how "full" something is as a percentage.
 Value bars assume that 0 is the lowest ("empty") value.
 The classic, most common example, is hit points (health bar).
 
-For value bars to work, your character must have two related stats `stat` and `maxstat`, ex:
+For value bars to work, your character must have two related stats `stat` and `stat.max`, ex:
 ```
-sage! npc update name="BadGuy" hp="20" maxHp="20"
+sage! npc update name="BadGuy" hp="20" hp.max="20"
 ```
 
 Showing the value bar in a dialog post is as simple as including `{stat.bar}` in your dialog, ex:
@@ -1401,7 +1401,7 @@ The default value bar is a series of ascii characters that represents a vertical
 - `▕▇` < 100%
 - `▕█` 100% (full/max)
 - `▕?` invalid
-  - shown when either `stat` or `maxstat` aren't numbers or produce an invalid result
+  - shown when either `stat` or `stat.max` aren't numbers or produce an invalid result
 
 ### HorizontalBar
 
@@ -1424,7 +1424,7 @@ This bar uses the following character strings to represent the horizontal bar:
 
 Additionally, you can create your own bars by stringing together your choice of characters, ascii, or emoji.
 While you can use custom Discord emoji, such as :heart:, these examples will use regular emoji for readability.
-To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, but you can have more. The first is 0%, last is 100%, and the other values are used to calculate breakpoints based on percentage of `maxstat`. Ex:
+To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, but you can have more. The first is 0%, last is 100%, and the other values are used to calculate breakpoints based on percentage of `stat.max`. Ex:
 ```
 sage! npc update name="BadGuy" hp.bar.values=" 🤍🤍🤍🤍🤍 , 🩷🤍🤍🤍🤍 ,🩷🩷🤍🤍🤍 , 🩷🩷🩷🤍🤍 , 🩷🩷🩷🩷🤍 , 🩷🩷🩷🩷🩷 "
 ```
@@ -1483,9 +1483,9 @@ gm:: Don't forget you can reroll using a heropoint: {Wizzard::heropoints.dots}
 Which displays as:
 > Don't forget you can reroll using a heropoint: ●●●
 
-If you want to show usage of a resource with dots, you need to include a `maxstat` as well, ex:
+If you want to show usage of a resource with dots, you need to include a `stat.max` as well, ex:
 ```
-sage! pc update name="Wizzard" heropoints="1" maxheropoints="3"
+sage! pc update name="Wizzard" heropoints="1" heropoints.max="3"
 ```
 This changes the above output to:
 > Don't forget you can reroll using a heropoint: ●○○
@@ -1499,18 +1499,18 @@ For quick, simple ascii character representation of resources, RPG Sage has the 
 - `△,▲` as `triangles`
 
 For our Pathfinder and Starfinder (and other) players:
-- `Ⓗ,🅗` as `heropoints`
 - `Ⓕ,🅕` as `focuspoints`
+- `Ⓗ,🅗` as `heropoints`
 - `Ⓜ,🅜` as `manapoints`
 - `Ⓢ,🅢` as `staminapoints`
 
 Some Examples:
 ```
-sage! pc update name="Wizzard" heropoints="1" maxheropoints="3" heropoints.dots.values="heropoints"
+sage! pc update name="Wizzard" heropoints="1" heropoints.max="3" heropoints.dots.values="heropoints"
 
-sage! pc update name="Wizzard" mana=2 maxmana=5 mana.dots.values="manapoints"
+sage! pc update name="Wizzard" mana=2 mana.max=5 mana.dots.values="manapoints"
 
-sage! pc update name="SpaceWizzard" spells=3 maxspells=4 spells.dots.values="hexes"
+sage! pc update name="SpaceWizzard" spells=3 spells.max=4 spells.dots.values="hexes"
 
 ```
 
@@ -1527,7 +1527,7 @@ To do so, you provide the "off" and "on" emoji separated by a comma. Optionally,
 Example:
 ```
 sage! pc update name="SpeedRacer" flags=1 flags.dots.values=" 🏴, 🏁 "
-sage! pc update name="SpeedRacer" laps=3 maxlaps=5 laps.dots.values=" 🏴, 🏳️ , 🚩"
+sage! pc update name="SpeedRacer" laps=3 laps.max=5 laps.dots.values=" 🏴, 🏳️ , 🚩"
 ```
 
 Output:
@@ -1581,7 +1581,7 @@ The following are the main columns needed to drive the import. For more detail o
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
 * `user` - for pcs and their companions - assigns the discord id of the player
 
-The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is. Imported characters that have a `maxHP` value have their `hp` value set to the max.
+The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is. Imported characters that have a `hp.max` value have their `hp` value set to the max.
 
 ## Exporting a tsv from Google Sheets
 

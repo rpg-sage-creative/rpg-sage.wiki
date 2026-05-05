@@ -43,7 +43,7 @@ The following are the main columns needed to drive the import. For more detail o
 * `type` - (required) Character type: gm, npc, enemy, ally, pc, alt, companion, familiar, hireling, minion
 * `user` - for pcs and their companions - assigns the discord id of the player
 
-The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is. Imported characters that have a `maxHP` value have their `hp` value set to the max.
+The other columns are normal stats for the game system, which are handled as normal. e.g. For pf2e if a value for `fort` is defined, then Sage will automatically know what `dc.fort` is. Imported characters that have a `hp.max` value have their `hp` value set to the max.
 
 ## Exporting a tsv from Google Sheets
 

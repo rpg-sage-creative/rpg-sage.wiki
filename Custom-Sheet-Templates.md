@@ -6,7 +6,7 @@ Related Topics: [Character Management](./Character-Management), [Character Optio
 
 You can customize certain aspects of your character's output using templates.
 A template is a value that lets you setup what you want to say and put in where you want values from your character to be.
-A simple template that shows your character's name and hit points and max hit points could be: `{name} ({hp}/{maxHp} HP)`.
+A simple template that shows your character's name and hit points and max hit points could be: `{name} ({hp}/{hp.max} HP)`.
 
 The value in braces `{name}` is the key (or name) of the stat/value of your character, usually one you set using the update command but it can also be an imported stat you can access in dice/macros (see Manual Stats, Pathbuilder Stats, and Stats in Dice for more).
 
@@ -28,7 +28,7 @@ By adding a display name template, you can alter the way your character's name i
 
 Setting Display Name Template:
 ```
-sage! pc update displayName.template="{name} ({hp}/{maxHp} HP)"
+sage! pc update displayName.template="{name} ({hp}/{hp.max} HP)"
 ```
 
 > **NOTE:** If you do not include `{name}` in the template then the character's name will *NOT* be displayed.
@@ -37,7 +37,7 @@ sage! pc update displayName.template="{name} ({hp}/{maxHp} HP)"
 
 You can set a template that will be added to the bottom of every dialog you post.
 ```
-sage! pc update dialogFooter.template="{hp}/{maxHp} Hit Points; {heroPoints}/3 Hero Points"
+sage! pc update dialogFooter.template="{hp}/{hp.max} Hit Points; {heroPoints}/3 Hero Points"
 ```
 
 Related to this, are the `sheet.url` and `sheet.link` values, below.
@@ -75,7 +75,7 @@ This was done to make it a little easier to organize your custom sheets.
 Example Custom Sheet Template:
 ```
 sage! pc update stats.template="S {str} / D {dex} / Co {con} / I {int} / W {wis} / Ch {cha}"
-sage! pc update hp.template="{hp}/{maxHp} HP" ac.template="{ac} AC ({ogac} Off-guard)"
+sage! pc update hp.template="{hp}/{hp.max} HP" ac.template="{ac} AC ({ogac} Off-guard)"
 sage! pc update customSheet.template="{stats.template}
 {ac.template} {hp.template}"
 ```

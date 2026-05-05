@@ -11,7 +11,7 @@ They are also accessible in your dice rolls (and most importantly, macros).
 ## Basic Example
 
 Stats are set using the format `key="value"`.
-- `key` can only have letters, numbers and periods
+- `key` can only have letters, numbers, and periods
 - `value` can be anything, as long as it is quoted
 
 *Mobile devices often use curly quotes and it can be easy to get mismatched quote characters.*
@@ -19,7 +19,7 @@ Stats are set using the format `key="value"`.
 Common Examples:
 ```
 sage! pc update name="Bardok" level="2"
-sage! pc update name="Bardok" hp="10" maxHp="20"
+sage! pc update name="Bardok" hp="10" hp.max="20"
 sage! pc update name="Bardok" mod.dex="+3" dexterity="16"
 sage! pc update name="Bardok" prof.Stealth="+2" proficiency.Stealth="Trained"
 ```
@@ -131,7 +131,7 @@ If your character is for DnD5e, Pathfinder, or Starfinder, RPG Sage has some con
 
 For instance:
 ```
-sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" maxHp="12" ac="13"
+sage!pc create name="Willy the Wizard" gameSystem="pf2e" str="+0" dex="+0" con="+0" int="+4" wis="+2" cha="+2" hp="5" hp.max="12" ac="13"
 ```
 Instead of listing all those stats out one at a time, RPG Sage will display them in a format you are familiar with:
 > Willy the Wizard<br>

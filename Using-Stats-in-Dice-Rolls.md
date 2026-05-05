@@ -39,7 +39,7 @@ Refers to the stat/data you are trying to grab. Examples:
 - `level`
 - `ac`
 - `hp`
-- `maxhp`
+- `hp.max`
 
 ## Default Value
 If the value isn't found, your `{char::stat}` will show up in your roll as part of the description. Setting a default value of 0 will avoid that. Ex: `{char::stat:0}`
