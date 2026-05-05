@@ -1422,7 +1422,7 @@ This bar uses the following character strings to represent the horizontal bar:
 
 ### Custom Value Bars
 
-Additionally, you can create your own bars by stringing together your choice of characters, ascii, or emoji.
+Additionally, you can create your own bars by stringing together your choice of characters, ascii/unicode, or emoji.
 While you can use custom Discord emoji, such as :heart:, these examples will use regular emoji for readability.
 To do so, you need to provide a series of comma separated values for your character's `stat.bar.values`. You are required to have at least 4 values, but you can have more. The first is 0%, last is 100%, and the other values are used to calculate breakpoints based on percentage of `stat.max`. Ex:
 ```
@@ -1490,38 +1490,67 @@ sage! pc update name="Wizzard" heropoints="1" heropoints.max="3"
 This changes the above output to:
 > Don't forget you can reroll using a heropoint: ●○○
 
-For quick, simple ascii character representation of resources, RPG Sage has the following predfined off/on pairs of "shapes" are available for use with `stat.dots.values`:
-- `◇,◆` as `diamonds`
-- `○,●` as `dots`
-- `♡,♥` as `hearts`
-- `⬡,⬢` as `hexes`
-- `▫,▪` as `squares`
-- `△,▲` as `triangles`
+### Value Dots (shapes)
 
-For our Pathfinder and Starfinder (and other) players:
-- `Ⓕ,🅕` as `focuspoints`
-- `Ⓗ,🅗` as `heropoints`
-- `Ⓜ,🅜` as `manapoints`
-- `Ⓢ,🅢` as `staminapoints`
+In addition to `stat.dots`, RPG Sage has other shapes available (and 3 letter shortcuts):
+- `◇,◆` as `stat.diamonds` (or `stat.dia` for short)
+- `○,●` as `stat.dots` (or `stat.dot` for short)
+- `♡,♥` as `stat.hearts` (or `stat.hrt` for short)
+- `⬡,⬢` as `stat.hexes` (or `stat.hex` for short)
+- `▫,▪` as `stat.squares` (or `stat.sqr` for short)
+- `☆,★` as `stat.stars` (or `stat.str` for short)
+- `△,▲` as `stat.triangles` (or `stat.tri` for short)
 
 Some Examples:
 ```
-sage! pc update name="Wizzard" heropoints="1" heropoints.max="3" heropoints.dots.values="heropoints"
+sage! pc update name="SpaceWizzard" charges=3 charges.max=4 grenades=1
+```
 
-sage! pc update name="Wizzard" mana=2 mana.max=5 mana.dots.values="manapoints"
+Output Examples:
+> `{SpaceWizzard::charges.hexes}` becomes ⬢⬢⬢⬡
+> `{SpaceWizzard::grenades.str}` becomes ★
 
-sage! pc update name="SpaceWizzard" spells=3 spells.max=4 spells.dots.values="hexes"
+### Value Dots (letters)
+
+If you would prefer to see your dots as letters, then you simply use `stat.letters` (or `stat.az` for short). This will use the first letter of `stat` (if you have multiple parts, such as `prefix.stat.az` then it is the first letter of the part before `az`). As implied by "az", all letters A-Z are available (uppercase only).
+
+For our Pathfinder and Starfinder (and other) players:
+- `Ⓕ,🅕` as `focuspoints.letters` (or `focuspoints.az` for short)
+- `Ⓗ,🅗` as `heropoints.letters` (or `heropoints.az` for short)
+- `Ⓜ,🅜` as `manapoints.letters` (or `manapoints.az` for short)
+- `Ⓢ,🅢` as `staminapoints.letters` (or `staminapoints.az` for short)
+
+Some Examples:
+```
+sage! pc update name="Wizzard" heropoints="1" heropoints.max="3"
+
+sage! pc update name="Wizzard" mana=2 mana.max=5
 
 ```
 
 Output Examples:
-> `{Wizzard::heropoints.dots}` becomes 🅗ⒽⒽ
-> `{Wizzard::mana.dots}` becomes 🅜🅜ⓂⓂⓂ
-> `{SpaceWizzard::spells.dots}` becomes ⬢⬢⬢⬡
+> `{Wizzard::heropoints.letters}` becomes 🅗ⒽⒽ
+> `{Wizzard::mana.az}` becomes 🅜🅜ⓂⓂⓂ
 
-### Custom Value Dots
+### Value Dots (spell slots)
 
-As with bars, dots can be customized using your choice of letters,ascii, or emoji.
+By using the "slots" option, you can show spell slots as circled numbers 1-10 (much like circled letters above). When determining what number to use, RPG Sage will look for a number (1), a word (first), and also an "nth" (1st). Cantrips will use the circled C.
+
+Some Examples:
+```
+sage! pc update name="Wizzard" cantrips=4
+sage! pc update name="Wizzard" first=3
+sage! pc update name="Wizzard" spells.2nd=1 spells.2nd.max=2
+```
+
+Output Examples:
+> `{Wizzard::cantrips.slots}` becomes 🅒🅒🅒🅒
+> `{Wizzard::first.slots}` becomes ❶❶❶
+> `{Wizzard::spells.2nd.slots}` becomes ❷②
+
+### Value Dots (custom)
+
+As with bars, dots can be customized using your choice of letters, ascii/unicode, or emoji.
 To do so, you provide the "off" and "on" emoji separated by a comma. Optionally, you can provide an "unknown" emoji in case your stat isn't a number, but unlike bars you only need 1 comma.
 
 Example:
