@@ -206,6 +206,18 @@ sage! npc auto off name="Gobbo the Goblin"
 sage! npc auto off name="Gobbo the Goblin" #goblin-campfire
 ```
 
+### Auto Dialog For Player as GM
+
+To help GMs setup a Game, or assist with users less familiar with RPG Sage, it is possible for a GM to setup auto dialog (on or off) for a player.
+
+GM setting up a Player's PC:
+```
+sage! pc auto on  name="Wiz Bob" user=" @User " #main-ic
+sage! pc auto off name="Wiz Bob" user=" @User " #main-ic
+```
+> It is recommended that you use quotes and spaces for user to ensure that Discord creates a proper mention of the user.
+
+
 ## Character Stats
 
 In addition to the basic settings, you can track stats and other information on your Character using the Update command.
@@ -229,7 +241,7 @@ Slash Command:
 The Slash Command only supports Pathbuilder2e and Essence 20 form fillable PDFs:
 <a name="pathbuilder2e-import"></a>
 #### [Pathbuilder 2e](https://pathbuilder2e.com/?referer=rpg-sage) JSON Export
-- ☰ » Export Character 
+- ☰ » Export Character
 - Export to JSON File
 - *Note the JSON `ID`*
 ```
@@ -242,7 +254,7 @@ Options:
 > [!TIP]
 > [Starbuilder 2e](https://starbuilder2e.com/app.html?referer=rpg-sage) uses the same JSON ID system as Pathbuilder2e for Starfinder 2e PCs
 
-#### Essence 20 PDF 
+#### Essence 20 PDF
 - Essence 20 form fillable PDF downloaded from Renegade Game Studios
 ```
 /sage-import essence20 pdf:
@@ -256,16 +268,16 @@ Options:
 > `pin` *(optional)*
 > <br>
 > If this value is set to `true` then the imported character will be pinned in the channel.
-> 
+>
 > `attach` *(optional)*
 > <br>
 > If this value is set to `true` then the imported character will be attached as a markdown formatted .txt file instead of being posted as an interactive character sheet.
- 
+
 <a name="pathmuncher-import"></a><a name="pathmuncher"></a>
 #### Pathmuncher JSON Files
 - <a name="hephaistos2e-import"></a>[Hephaistos 2e](https://sf2e.hephaistos.online/?referer=rpg-sage)
   - &DownArrowBar; (save) » **{ }** Pathmuncher
-  - *download and save the `.json` file* 
+  - *download and save the `.json` file*
 - Any Apps supporting Pathmuncher JSON exports
 - Saved Pathbuilder2e/Starbuilder2e JSON files
 
@@ -281,7 +293,7 @@ sage!import pathbuilder-2e pin= attach=
 > `pin=` & `attach=` are [optional import parameters](#optional-import-parameters).
 
 #### Starfinder 2e PDFs from Demiplane
-- <a name="demiplane-sf2e-import"></a>Starfinder 2e PCs via Demiplane form fillable PDF download 
+- <a name="demiplane-sf2e-import"></a>Starfinder 2e PCs via Demiplane form fillable PDF download
 > [!WARNING]
 > This command was provided as a temporary solution & may be subject to change.
 
@@ -316,7 +328,7 @@ Uploaded Files Example:<a name="upload-reimport"></a>
 
 Type the following, uploading the downloaded file with updates in the same post:
 ```
-sage! reimport 
+sage! reimport
 ```
 > [!TIP]
 > Don't forget to start off by replying to the original CharSheet first!
