@@ -140,10 +140,13 @@ A url to override the avatar image (the image to the left of the poster's name).
 
 ## `embedUrl` *(optional)*
 A url to override the embed image (the image to the right of content in an embed).
+- this value should start with `embedUrl=`, ex: `embedUrl=https://myimages.com/mychar_portrait.png`
+  - the url can be escaped with <> characters, ex: `embedUrl=<https://myimages.com/mychar_portrait.png>`
 - this value can just be a url, ex: `https://myimages.com/mychar_portrait.png`
   - the url can be escaped with <> characters, ex: `<https://myimages.com/mychar_portrait.png>`
-- this value can start with `embedUrl=`, ex: `embedUrl=https://myimages.com/mychar_portrait.png`
-  - the url can be escaped with <> characters, ex: `embedUrl=<https://myimages.com/mychar_portrait.png>`
+  - *legacy deprecated functionality; may one day be removed*
+
+> NOTE: The default advanced dialog option of including a url without avatarUrl= or embedUrl= should be considered deprecated and to be eventually removed. Because this was the default way of including images in Advanced Dialog commands, we have left it in for now.
 
 ## `content`
 The content you want to post as your dialog.
