@@ -102,11 +102,11 @@ gm::Bob defeated Gobbo and had honor aplenty.
 
 # Advanced Dialog
 
-All Dialog commands are made up of the following parts: `type`, `name`, `display name`, `style`, `color`, `avatar`, `content`
+All Dialog commands are made up of the following parts: `type`, `name`, `display name`, `style`, `color`, `avatarUrl`, `embedUrl`, `content`
 
 These parts are combined in Dialog commands in the following format:
 ```
-type::name::(display name)::style::color::avatar::content
+type::name::(display name)::style::color::avatarUrl::embedUrl::content
 ```
 
 ## `type`
@@ -133,8 +133,17 @@ The style of post to use for the dialog: `post` or `embed`
 The color to override the Dialog embed color with.
 - expects hex value 0x000000 or #FFFFFF
 
-## `avatar` *(optional)*
-A url to override the avatar image in the embed.
+## `avatarUrl` *(optional)*
+A url to override the avatar image (the image to the left of the poster's name).
+- this value must start with `avatarUrl=`, ex: `avatarUrl=https://myimages.com/mychar_token.png`
+  - the url can be escaped with <> characters, ex: `avatarUrl=<https://myimages.com/mychar_token.png>`
+
+## `embedUrl` *(optional)*
+A url to override the embed image (the image to the right of content in an embed).
+- this value can just be a url, ex: `https://myimages.com/mychar_portrait.png`
+  - the url can be escaped with <> characters, ex: `<https://myimages.com/mychar_portrait.png>`
+- this value can start with `embedUrl=`, ex: `embedUrl=https://myimages.com/mychar_portrait.png`
+  - the url can be escaped with <> characters, ex: `embedUrl=<https://myimages.com/mychar_portrait.png>`
 
 ## `content`
 The content you want to post as your dialog.
