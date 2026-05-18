@@ -1858,18 +1858,18 @@ The color to override the Dialog embed color with.
 
 ## `avatarUrl` *(optional)*
 A url to override the avatar image (the image to the left of the poster's name).
-- this value must start with `avatarUrl=`, ex: `avatarUrl=https://myimages.com/mychar_token.png`
-  - the url can be escaped with <> characters, ex: `avatarUrl=<https://myimages.com/mychar_token.png>`
+- this value must start with `avatar=`, ex: `avatar=https://myimages.com/mychar_token.png`
+  - the url can be escaped with <> characters, ex: `avatar=<https://myimages.com/mychar_token.png>`
 
 ## `embedUrl` *(optional)*
 A url to override the embed image (the image to the right of content in an embed).
-- this value should start with `embedUrl=`, ex: `embedUrl=https://myimages.com/mychar_portrait.png`
-  - the url can be escaped with <> characters, ex: `embedUrl=<https://myimages.com/mychar_portrait.png>`
+- this value should start with `embed=`, ex: `embed=https://myimages.com/mychar_portrait.png`
+  - the url can be escaped with <> characters, ex: `embed=<https://myimages.com/mychar_portrait.png>`
 - this value can just be a url, ex: `https://myimages.com/mychar_portrait.png`
   - the url can be escaped with <> characters, ex: `<https://myimages.com/mychar_portrait.png>`
   - *legacy deprecated functionality; may one day be removed*
 
-> NOTE: The default advanced dialog option of including a url without avatarUrl= or embedUrl= should be considered deprecated and to be eventually removed. Because this was the default way of including images in Advanced Dialog commands, we have left it in for now.
+> NOTE: The default advanced dialog option of including a url without avatar= or embed= should be considered deprecated and to be eventually removed. Because this was the default way of including images in Advanced Dialog commands, we have left it in for now.
 
 ## `content`
 The content you want to post as your dialog.
