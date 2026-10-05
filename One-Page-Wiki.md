@@ -3215,7 +3215,6 @@ But, we assure you that we already have planned improvements that will make it m
 ### Note about image storage.
 RPG Sage doesn't store any images used in the creation of maps.
 Therefore, you will need to make sure that they are all public urls that will be available until you are no longer using the map.
-The simplest way to do this is to post the image(s) into a discord channel and then grab the url from the uploaded image(s).
 
 # Importing a Map
 
