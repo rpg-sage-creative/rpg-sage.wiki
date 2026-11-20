@@ -61,6 +61,12 @@ Still new? Check out [Feature Guide](./Feature-Guide), [Quick Start](./Quick-Sta
 
 [Weather Generator](./Weather-Generator)
 
+# Privileged Intent Review
+
+Every year, RPG Sage has to provide reasons for why it has access to "privileged" information. I kept forgetting what I put in previous years, so I finally saved the text and images for the future!
+
+[Privileged Intent Review](./PrivilegedIntentsReview.md)
+
 <br>
 
 # @TODO List
