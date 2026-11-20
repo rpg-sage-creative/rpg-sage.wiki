@@ -29,7 +29,7 @@ https://rpgsage.app/privacy.html
 
 Why do you need the Guild Members intent?
 ```
-When playing games in Discord, especially RPG games, if can be frustrating to wait on a player that has left the server without letting you know. RPG Sage uses this privileged intent to let you know when a user in your Game is no longer a part of the server, and provides you with a quick mechanism for removing them from your Game.
+When playing games in Discord, especially RPG games, it can be frustrating to wait on a player that has left the server without letting you know. RPG Sage uses this privileged intent to let you know when a user in your Game is no longer a part of the server, and provides you with a quick mechanism for removing them from your Game.
 ```
 
 Please provide links to screenshots and/or videos that demonstrate your use case
